@@ -1,0 +1,47 @@
+{
+  "stage": 2,
+  "slug": "native-hip-specialized",
+  "tag": "stage/02-native-hip-specialized",
+  "title": "native-hip-specialized",
+  "source_archive": "native-hip-specialized.zip",
+  "source_archive_sha256": "511b7cfa484770e51c59e0ea3776539948578406f8b7903983e528eadd3e3f10",
+  "source_archive_bytes": 1828624,
+  "source_archive_entries": 8,
+  "included_files": [
+    "requirements.txt",
+    "submission/csrc/build.sh",
+    "submission/csrc/conv2d.hip",
+    "submission/csrc/unet.hip",
+    "submission/main.py",
+    "submission/weights/export.py"
+  ],
+  "excluded_files": [
+    {
+      "path": "submission/csrc/libunet.so",
+      "reason": "compiled artifact or model weight (source-only archive)"
+    },
+    {
+      "path": "submission/weights/model.npz",
+      "reason": "compiled artifact or model weight (source-only archive)"
+    }
+  ],
+  "verification": {
+    "source": "repro/early_chain/early_chain_results.json",
+    "build_ok": true,
+    "variants": [
+      "orig",
+      "src"
+    ],
+    "mask_equal": true,
+    "public400_mean6_ms": {
+      "original": 1087.1337831667915,
+      "source": 1120.9141539999716
+    },
+    "note": "batch 32; pure native HIP U-Net; no torch"
+  },
+  "history_400_or_recorded_ms": "1,040",
+  "reproduced_original_ms": "1,087.1",
+  "reproduced_source_ms": "1,120.9",
+  "dice_320": "0.434674",
+  "dice_split": "旧公开 1280/320"
+}
