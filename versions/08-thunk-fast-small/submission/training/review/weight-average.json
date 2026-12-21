@@ -1,0 +1,9 @@
+{
+  "recipe": {
+    "hflip_only": 0.75,
+    "dropout": 0.25
+  },
+  "threshold": 0.6,
+  "input_weights": "unpacked FP32 folded model exports",
+  "head_bias_delta": -0.4054651081081642
+}
