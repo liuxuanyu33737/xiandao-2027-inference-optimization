@@ -1,0 +1,88 @@
+{
+  "job": "1478088",
+  "threshold_probability": 0.4077931913638798,
+  "threshold_logit_float32": -0.3730957508087158,
+  "model_sha256": "0b92199cd6d5a752e327c79eb3231d9957b4f4b3dacfeb2881daeb32159e7b72",
+  "old_model_sha256": "0b92199cd6d5a752e327c79eb3231d9957b4f4b3dacfeb2881daeb32159e7b72",
+  "weights_match_old": true,
+  "cw_metrics": {
+    "epoch": 10,
+    "cal": [
+      0.7134259488687359,
+      0.466,
+      0.7132163755689048
+    ],
+    "score": [
+      0.7071940004561967,
+      0.406,
+      0.7062198662339109
+    ],
+    "audit": 0.7000075616126011
+  },
+  "old_threshold_source": "[REMOTE_WORK_ROOT]/repro/full_20261220/01_student_train/submission/THRESHOLD.json",
+  "baseline_cw": {
+    "val_shape": [
+      320,
+      128,
+      128
+    ],
+    "val_dice": 0.7072117204372899,
+    "val_ms": 146.956122,
+    "public_cold_ms": 97.93453099999999,
+    "public_warmup_ms": 42.464462,
+    "public_times_ms": [
+      44.130441999999995,
+      43.374537,
+      43.030415,
+      43.568728,
+      46.064644,
+      43.812619999999995
+    ],
+    "public_mean3_ms": 43.511798,
+    "public_mean6_ms": 43.99689766666666,
+    "public_median6_ms": 43.690674,
+    "public_hashes": [
+      "982c8512f8bb2ff8a6f909ea90c60f198c4b936ea08d6e2ca94079d3310b68f2",
+      "982c8512f8bb2ff8a6f909ea90c60f198c4b936ea08d6e2ca94079d3310b68f2",
+      "982c8512f8bb2ff8a6f909ea90c60f198c4b936ea08d6e2ca94079d3310b68f2",
+      "982c8512f8bb2ff8a6f909ea90c60f198c4b936ea08d6e2ca94079d3310b68f2",
+      "982c8512f8bb2ff8a6f909ea90c60f198c4b936ea08d6e2ca94079d3310b68f2",
+      "982c8512f8bb2ff8a6f909ea90c60f198c4b936ea08d6e2ca94079d3310b68f2"
+    ],
+    "public_same_mask": true,
+    "public_mask_sha256": "982c8512f8bb2ff8a6f909ea90c60f198c4b936ea08d6e2ca94079d3310b68f2"
+  },
+  "final_student": {
+    "val_shape": [
+      320,
+      128,
+      128
+    ],
+    "val_dice": 0.7072117204372899,
+    "val_ms": 53.730858,
+    "public_cold_ms": 43.290047,
+    "public_warmup_ms": 44.170922,
+    "public_times_ms": [
+      44.100271,
+      43.281057,
+      45.146498,
+      42.924515,
+      43.754079999999995,
+      45.853111999999996
+    ],
+    "public_mean3_ms": 44.175942,
+    "public_mean6_ms": 44.176588833333334,
+    "public_median6_ms": 43.9271755,
+    "public_hashes": [
+      "982c8512f8bb2ff8a6f909ea90c60f198c4b936ea08d6e2ca94079d3310b68f2",
+      "982c8512f8bb2ff8a6f909ea90c60f198c4b936ea08d6e2ca94079d3310b68f2",
+      "982c8512f8bb2ff8a6f909ea90c60f198c4b936ea08d6e2ca94079d3310b68f2",
+      "982c8512f8bb2ff8a6f909ea90c60f198c4b936ea08d6e2ca94079d3310b68f2",
+      "982c8512f8bb2ff8a6f909ea90c60f198c4b936ea08d6e2ca94079d3310b68f2",
+      "982c8512f8bb2ff8a6f909ea90c60f198c4b936ea08d6e2ca94079d3310b68f2"
+    ],
+    "public_same_mask": true,
+    "public_mask_sha256": "982c8512f8bb2ff8a6f909ea90c60f198c4b936ea08d6e2ca94079d3310b68f2",
+    "final_public_sha256": "7306422f06d99abbf5af75172a6ead305d10765447cd6ec024768125d0869f54"
+  }
+}

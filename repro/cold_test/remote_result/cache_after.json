@@ -1,0 +1,472 @@
+[
+  {
+    "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/BUILD_MENTOR12.md",
+    "pages": 0,
+    "res": 0
+  },
+  {
+    "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/THRESHOLD.json",
+    "pages": 0,
+    "res": 0
+  },
+  {
+    "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/__init__.py",
+    "pages": 0,
+    "res": 0
+  },
+  {
+    "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/_dec_entry.abi3.so",
+    "pages": 0,
+    "res": 0
+  },
+  {
+    "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/bin/infer_worker",
+    "pages": 0,
+    "res": 0
+  },
+  {
+    "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/attention.hip",
+    "pages": 0,
+    "res": 0
+  },
+  {
+    "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/attention_weights.inc",
+    "pages": 0,
+    "res": 0
+  },
+  {
+    "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/build.sh",
+    "pages": 0,
+    "res": 0
+  },
+  {
+    "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/build_dec_entry.sh",
+    "pages": 0,
+    "res": 0
+  },
+  {
+    "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/build_early.sh",
+    "pages": 0,
+    "res": 0
+  },
+  {
+    "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/build_gpu_transfer.sh",
+    "pages": 0,
+    "res": 0
+  },
+  {
+    "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/build_head_project.sh",
+    "pages": 0,
+    "res": 0
+  },
+  {
+    "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/build_model_features.sh",
+    "pages": 0,
+    "res": 0
+  },
+  {
+    "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/build_native_all.sh",
+    "pages": 0,
+    "res": 0
+  },
+  {
+    "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/build_queue_prefault.sh",
+    "pages": 0,
+    "res": 0
+  },
+  {
+    "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/build_reference.sh",
+    "pages": 0,
+    "res": 0
+  },
+  {
+    "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/build_reference_gpu.sh",
+    "pages": 0,
+    "res": 0
+  },
+  {
+    "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/build_thunk.sh",
+    "pages": 0,
+    "res": 0
+  },
+  {
+    "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/build_under100.sh",
+    "pages": 0,
+    "res": 0
+  },
+  {
+    "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/build_worker.sh",
+    "pages": 0,
+    "res": 0
+  },
+  {
+    "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/conv2d.hip",
+    "pages": 0,
+    "res": 0
+  },
+  {
+    "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/conv2d_dilated.hip",
+    "pages": 0,
+    "res": 0
+  },
+  {
+    "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/conv2d_fp16.hip",
+    "pages": 0,
+    "res": 0
+  },
+  {
+    "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/conv2d_fp16p2.hip",
+    "pages": 0,
+    "res": 0
+  },
+  {
+    "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/conv2d_np.hip",
+    "pages": 0,
+    "res": 0
+  },
+  {
+    "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/conv_mmac.hip",
+    "pages": 0,
+    "res": 0
+  },
+  {
+    "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/dec_entry.c",
+    "pages": 0,
+    "res": 0
+  },
+  {
+    "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/exit_config.inc",
+    "pages": 0,
+    "res": 0
+  },
+  {
+    "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/exit_ops.hip",
+    "pages": 0,
+    "res": 0
+  },
+  {
+    "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/exit_weights.inc",
+    "pages": 0,
+    "res": 0
+  },
+  {
+    "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/exports.map",
+    "pages": 0,
+    "res": 0
+  },
+  {
+    "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/fast_edges.hip",
+    "pages": 0,
+    "res": 0
+  },
+  {
+    "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/generate_head_manifest.py",
+    "pages": 0,
+    "res": 0
+  },
+  {
+    "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/generate_thunk_manifest.py",
+    "pages": 0,
+    "res": 0
+  },
+  {
+    "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/head_project.hip",
+    "pages": 0,
+    "res": 0
+  },
+  {
+    "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/host_early.cpp",
+    "pages": 0,
+    "res": 0
+  },
+  {
+    "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/host_np.inc",
+    "pages": 0,
+    "res": 0
+  },
+  {
+    "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/host_overlap.cpp",
+    "pages": 0,
+    "res": 0
+  },
+  {
+    "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/kmt_copy.hip",
+    "pages": 0,
+    "res": 0
+  },
+  {
+    "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/model_features.hip",
+    "pages": 0,
+    "res": 0
+  },
+  {
+    "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/native/build.sh",
+    "pages": 0,
+    "res": 0
+  },
+  {
+    "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/native/engine.cpp",
+    "pages": 0,
+    "res": 0
+  },
+  {
+    "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/native/engine_reference.cpp",
+    "pages": 0,
+    "res": 0
+  },
+  {
+    "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/native/extract_gpu.sh",
+    "pages": 0,
+    "res": 0
+  },
+  {
+    "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/native/generate.py",
+    "pages": 0,
+    "res": 0
+  },
+  {
+    "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/native/head_manifest.inc",
+    "pages": 0,
+    "res": 0
+  },
+  {
+    "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/native/manifest.inc",
+    "pages": 0,
+    "res": 0
+  },
+  {
+    "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/native/manifest.json",
+    "pages": 0,
+    "res": 0
+  },
+  {
+    "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/native/manifest_reference.inc",
+    "pages": 0,
+    "res": 0
+  },
+  {
+    "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/native/metadata.txt",
+    "pages": 0,
+    "res": 0
+  },
+  {
+    "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/native/overlap_ipc.h",
+    "pages": 0,
+    "res": 0
+  },
+  {
+    "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/native/stream.inc",
+    "pages": 0,
+    "res": 0
+  },
+  {
+    "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/native/thunk_manifest.inc",
+    "pages": 0,
+    "res": 0
+  },
+  {
+    "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/native/writer.inc",
+    "pages": 0,
+    "res": 0
+  },
+  {
+    "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/output_pool.h",
+    "pages": 0,
+    "res": 0
+  },
+  {
+    "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/overlap_entry.c",
+    "pages": 0,
+    "res": 0
+  },
+  {
+    "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/overlap_ipc.h",
+    "pages": 0,
+    "res": 0
+  },
+  {
+    "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/overlap_worker.c",
+    "pages": 0,
+    "res": 0
+  },
+  {
+    "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/prepare_cpu.cpp",
+    "pages": 0,
+    "res": 0
+  },
+  {
+    "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/prepare_light.c",
+    "pages": 0,
+    "res": 0
+  },
+  {
+    "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/queue_prefault.c",
+    "pages": 0,
+    "res": 0
+  },
+  {
+    "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/queue_reference.c",
+    "pages": 0,
+    "res": 0
+  },
+  {
+    "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/readout_values.hip",
+    "pages": 0,
+    "res": 0
+  },
+  {
+    "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/reference_gpu/attention.hip",
+    "pages": 0,
+    "res": 0
+  },
+  {
+    "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/reference_gpu/attention_weights.inc",
+    "pages": 0,
+    "res": 0
+  },
+  {
+    "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/reference_gpu/conv_mmac.hip",
+    "pages": 0,
+    "res": 0
+  },
+  {
+    "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/reference_gpu/fast_edges.hip",
+    "pages": 0,
+    "res": 0
+  },
+  {
+    "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/reference_gpu/generate.py",
+    "pages": 0,
+    "res": 0
+  },
+  {
+    "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/reference_gpu/manifest.inc",
+    "pages": 0,
+    "res": 0
+  },
+  {
+    "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/reference_gpu/manifest.json",
+    "pages": 0,
+    "res": 0
+  },
+  {
+    "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/reference_gpu/metadata.txt",
+    "pages": 0,
+    "res": 0
+  },
+  {
+    "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/reference_gpu/model_features.hip",
+    "pages": 0,
+    "res": 0
+  },
+  {
+    "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/reference_gpu/readout_values.hip",
+    "pages": 0,
+    "res": 0
+  },
+  {
+    "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/stream.inc",
+    "pages": 0,
+    "res": 0
+  },
+  {
+    "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/unet_np.hip",
+    "pages": 0,
+    "res": 0
+  },
+  {
+    "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/lib/head_project.hsaco",
+    "pages": 0,
+    "res": 0
+  },
+  {
+    "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/lib/libhsa_engine.so",
+    "pages": 0,
+    "res": 0
+  },
+  {
+    "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/lib/libhsa_reference.so",
+    "pages": 0,
+    "res": 0
+  },
+  {
+    "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/lib/libprepare_cpu.so",
+    "pages": 0,
+    "res": 0
+  },
+  {
+    "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/lib/model.hsaco",
+    "pages": 0,
+    "res": 0
+  },
+  {
+    "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/lib/model_reference.hsaco",
+    "pages": 0,
+    "res": 0
+  },
+  {
+    "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/lib/transfer.hsaco",
+    "pages": 0,
+    "res": 0
+  },
+  {
+    "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/main.py",
+    "pages": 0,
+    "res": 0
+  },
+  {
+    "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/training/README.md",
+    "pages": 0,
+    "res": 0
+  },
+  {
+    "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/training/boost12_align13.py",
+    "pages": 0,
+    "res": 0
+  },
+  {
+    "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/training/boost12_offset13.py",
+    "pages": 0,
+    "res": 0
+  },
+  {
+    "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/training/models.py",
+    "pages": 0,
+    "res": 0
+  },
+  {
+    "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/training/phase_init.pt",
+    "pages": 0,
+    "res": 0
+  },
+  {
+    "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/training/reproduce.py",
+    "pages": 0,
+    "res": 0
+  },
+  {
+    "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/training/split.json",
+    "pages": 0,
+    "res": 0
+  },
+  {
+    "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/training/student.pt",
+    "pages": 0,
+    "res": 0
+  },
+  {
+    "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/training/teacher_recipe.json",
+    "pages": 0,
+    "res": 0
+  },
+  {
+    "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/weights/model.bin",
+    "pages": 0,
+    "res": 0
+  },
+  {
+    "file": "[REMOTE_WORK_ROOT]/outputs/slurm-1144808/public400.npy",
+    "pages": 0,
+    "res": 0
+  }
+]

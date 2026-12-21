@@ -1,0 +1,6 @@
++ bash csrc/build.sh gfx936  (cwd=[REMOTE_WORK_ROOT]/repro/full_20261220/repro/stages/dec06-fast-small/src/submission)
++ bash csrc/native/extract_gpu.sh  (cwd=[REMOTE_WORK_ROOT]/repro/full_20261220/repro/stages/dec06-fast-small/src/submission)
++ bash csrc/build_under100.sh  (cwd=[REMOTE_WORK_ROOT]/repro/full_20261220/repro/stages/dec06-fast-small/src/submission)
++ bash csrc/build_dec_entry.sh  (cwd=[REMOTE_WORK_ROOT]/repro/full_20261220/repro/stages/dec06-fast-small/src/submission)
+DEC06_FIX 86.07766866666667 87.60847233333332 True True
+DEC06_FIX_WRITTEN [REMOTE_WORK_ROOT]/repro/full_20261220/repro/replay_results.json

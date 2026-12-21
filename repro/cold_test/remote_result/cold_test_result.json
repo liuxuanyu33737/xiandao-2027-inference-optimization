@@ -1,0 +1,575 @@
+{
+  "test": "best-effort cold-start final candidate, public-400, 3 fresh Python processes",
+  "started_at": "2026-12-21T09:17:27.309091+00:00",
+  "slurm_job_id": "1487130",
+  "node": "[NODE-037]",
+  "user": "[SELF_ACCOUNT]",
+  "target_zip": "[REMOTE_WORK_ROOT]/experiments/latency_20261201/sprint13b-cw-1414380.zip",
+  "package": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission",
+  "expected": {
+    "zip_sha256": "a0e345e212a686dcf25d558b71021c405f52cd67bb29f6093cb94123898d6d66",
+    "public_mask_sha256": "982c8512f8bb2ff8a6f909ea90c60f198c4b936ea08d6e2ca94079d3310b68f2",
+    "val320_dice": 0.7072117204372899
+  },
+  "limitations": [
+    "Only extracted final package files and public400.npy are evicted from Linux page cache.",
+    "Python/NumPy runtime, system libraries, DTK, GPU driver and kernel/GPU caches are not cleared.",
+    "A fresh node is chosen in the Slurm script to reduce residual platform caches, but this is not a full-node cold-cache proof.",
+    "This is a diagnostic 3-run assessment starting cold, not the official hidden-set score and not a replacement for the historical 47.395 ms."
+  ],
+  "zip_sha256": "a0e345e212a686dcf25d558b71021c405f52cd67bb29f6093cb94123898d6d66",
+  "meminfo_before": {
+    "MemTotal": "1056110180 kB",
+    "MemFree": "495730952 kB",
+    "MemAvailable": "848527392 kB",
+    "Buffers": "2277716 kB",
+    "Cached": "492942940 kB"
+  },
+  "cache_targets": {
+    "count": 94,
+    "bytes": 43204703
+  },
+  "cache": {
+    "method": "os.posix_fadvise(POSIX_FADV_DONTNEED) after os.sync()",
+    "before": {
+      "files": 94,
+      "total_pages": 4203,
+      "total_res_bytes": 17215488,
+      "nonzero": [
+        {
+          "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/BUILD_MENTOR12.md",
+          "pages": 1,
+          "res": 4096
+        },
+        {
+          "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/THRESHOLD.json",
+          "pages": 1,
+          "res": 4096
+        },
+        {
+          "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/_dec_entry.abi3.so",
+          "pages": 6,
+          "res": 24576
+        },
+        {
+          "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/bin/infer_worker",
+          "pages": 8,
+          "res": 32768
+        },
+        {
+          "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/attention.hip",
+          "pages": 2,
+          "res": 8192
+        },
+        {
+          "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/attention_weights.inc",
+          "pages": 18,
+          "res": 73728
+        },
+        {
+          "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/build.sh",
+          "pages": 1,
+          "res": 4096
+        },
+        {
+          "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/build_dec_entry.sh",
+          "pages": 1,
+          "res": 4096
+        },
+        {
+          "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/build_early.sh",
+          "pages": 1,
+          "res": 4096
+        },
+        {
+          "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/build_gpu_transfer.sh",
+          "pages": 1,
+          "res": 4096
+        },
+        {
+          "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/build_head_project.sh",
+          "pages": 1,
+          "res": 4096
+        },
+        {
+          "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/build_model_features.sh",
+          "pages": 1,
+          "res": 4096
+        },
+        {
+          "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/build_native_all.sh",
+          "pages": 1,
+          "res": 4096
+        },
+        {
+          "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/build_queue_prefault.sh",
+          "pages": 1,
+          "res": 4096
+        },
+        {
+          "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/build_reference.sh",
+          "pages": 1,
+          "res": 4096
+        },
+        {
+          "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/build_reference_gpu.sh",
+          "pages": 1,
+          "res": 4096
+        },
+        {
+          "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/build_thunk.sh",
+          "pages": 1,
+          "res": 4096
+        },
+        {
+          "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/build_under100.sh",
+          "pages": 1,
+          "res": 4096
+        },
+        {
+          "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/build_worker.sh",
+          "pages": 1,
+          "res": 4096
+        },
+        {
+          "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/conv2d.hip",
+          "pages": 2,
+          "res": 8192
+        },
+        {
+          "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/conv2d_dilated.hip",
+          "pages": 2,
+          "res": 8192
+        },
+        {
+          "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/conv2d_fp16.hip",
+          "pages": 2,
+          "res": 8192
+        },
+        {
+          "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/conv2d_fp16p2.hip",
+          "pages": 2,
+          "res": 8192
+        },
+        {
+          "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/conv2d_np.hip",
+          "pages": 1,
+          "res": 4096
+        },
+        {
+          "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/conv_mmac.hip",
+          "pages": 4,
+          "res": 16384
+        },
+        {
+          "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/dec_entry.c",
+          "pages": 1,
+          "res": 4096
+        },
+        {
+          "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/exit_config.inc",
+          "pages": 1,
+          "res": 4096
+        },
+        {
+          "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/exit_ops.hip",
+          "pages": 1,
+          "res": 4096
+        },
+        {
+          "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/exit_weights.inc",
+          "pages": 6,
+          "res": 24576
+        },
+        {
+          "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/exports.map",
+          "pages": 1,
+          "res": 4096
+        },
+        {
+          "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/fast_edges.hip",
+          "pages": 5,
+          "res": 20480
+        },
+        {
+          "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/generate_head_manifest.py",
+          "pages": 1,
+          "res": 4096
+        },
+        {
+          "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/generate_thunk_manifest.py",
+          "pages": 1,
+          "res": 4096
+        },
+        {
+          "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/head_project.hip",
+          "pages": 3,
+          "res": 12288
+        },
+        {
+          "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/host_early.cpp",
+          "pages": 4,
+          "res": 16384
+        },
+        {
+          "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/host_np.inc",
+          "pages": 3,
+          "res": 12288
+        },
+        {
+          "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/host_overlap.cpp",
+          "pages": 4,
+          "res": 16384
+        },
+        {
+          "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/kmt_copy.hip",
+          "pages": 1,
+          "res": 4096
+        },
+        {
+          "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/model_features.hip",
+          "pages": 1,
+          "res": 4096
+        },
+        {
+          "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/native/build.sh",
+          "pages": 1,
+          "res": 4096
+        },
+        {
+          "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/native/engine.cpp",
+          "pages": 5,
+          "res": 20480
+        },
+        {
+          "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/native/engine_reference.cpp",
+          "pages": 4,
+          "res": 16384
+        },
+        {
+          "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/native/extract_gpu.sh",
+          "pages": 1,
+          "res": 4096
+        },
+        {
+          "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/native/generate.py",
+          "pages": 1,
+          "res": 4096
+        },
+        {
+          "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/native/head_manifest.inc",
+          "pages": 1,
+          "res": 4096
+        },
+        {
+          "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/native/manifest.inc",
+          "pages": 1,
+          "res": 4096
+        },
+        {
+          "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/native/manifest.json",
+          "pages": 6,
+          "res": 24576
+        },
+        {
+          "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/native/manifest_reference.inc",
+          "pages": 1,
+          "res": 4096
+        },
+        {
+          "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/native/metadata.txt",
+          "pages": 6,
+          "res": 24576
+        },
+        {
+          "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/native/overlap_ipc.h",
+          "pages": 1,
+          "res": 4096
+        },
+        {
+          "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/native/stream.inc",
+          "pages": 1,
+          "res": 4096
+        },
+        {
+          "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/native/thunk_manifest.inc",
+          "pages": 1,
+          "res": 4096
+        },
+        {
+          "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/native/writer.inc",
+          "pages": 1,
+          "res": 4096
+        },
+        {
+          "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/output_pool.h",
+          "pages": 1,
+          "res": 4096
+        },
+        {
+          "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/overlap_entry.c",
+          "pages": 3,
+          "res": 12288
+        },
+        {
+          "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/overlap_ipc.h",
+          "pages": 1,
+          "res": 4096
+        },
+        {
+          "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/overlap_worker.c",
+          "pages": 1,
+          "res": 4096
+        },
+        {
+          "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/prepare_cpu.cpp",
+          "pages": 3,
+          "res": 12288
+        },
+        {
+          "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/prepare_light.c",
+          "pages": 2,
+          "res": 8192
+        },
+        {
+          "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/queue_prefault.c",
+          "pages": 1,
+          "res": 4096
+        },
+        {
+          "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/queue_reference.c",
+          "pages": 1,
+          "res": 4096
+        },
+        {
+          "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/readout_values.hip",
+          "pages": 1,
+          "res": 4096
+        },
+        {
+          "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/reference_gpu/attention.hip",
+          "pages": 2,
+          "res": 8192
+        },
+        {
+          "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/reference_gpu/attention_weights.inc",
+          "pages": 18,
+          "res": 73728
+        },
+        {
+          "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/reference_gpu/conv_mmac.hip",
+          "pages": 2,
+          "res": 8192
+        },
+        {
+          "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/reference_gpu/fast_edges.hip",
+          "pages": 5,
+          "res": 20480
+        },
+        {
+          "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/reference_gpu/generate.py",
+          "pages": 1,
+          "res": 4096
+        },
+        {
+          "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/reference_gpu/manifest.inc",
+          "pages": 1,
+          "res": 4096
+        },
+        {
+          "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/reference_gpu/manifest.json",
+          "pages": 6,
+          "res": 24576
+        },
+        {
+          "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/reference_gpu/metadata.txt",
+          "pages": 6,
+          "res": 24576
+        },
+        {
+          "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/reference_gpu/model_features.hip",
+          "pages": 1,
+          "res": 4096
+        },
+        {
+          "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/reference_gpu/readout_values.hip",
+          "pages": 1,
+          "res": 4096
+        },
+        {
+          "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/stream.inc",
+          "pages": 1,
+          "res": 4096
+        },
+        {
+          "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/csrc/unet_np.hip",
+          "pages": 6,
+          "res": 24576
+        },
+        {
+          "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/lib/head_project.hsaco",
+          "pages": 2,
+          "res": 8192
+        },
+        {
+          "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/lib/libhsa_engine.so",
+          "pages": 3278,
+          "res": 13426688
+        },
+        {
+          "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/lib/libhsa_reference.so",
+          "pages": 29,
+          "res": 118784
+        },
+        {
+          "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/lib/libprepare_cpu.so",
+          "pages": 5,
+          "res": 20480
+        },
+        {
+          "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/lib/model.hsaco",
+          "pages": 38,
+          "res": 155648
+        },
+        {
+          "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/lib/model_reference.hsaco",
+          "pages": 29,
+          "res": 118784
+        },
+        {
+          "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/lib/transfer.hsaco",
+          "pages": 2,
+          "res": 8192
+        },
+        {
+          "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/main.py",
+          "pages": 1,
+          "res": 4096
+        },
+        {
+          "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/training/README.md",
+          "pages": 1,
+          "res": 4096
+        },
+        {
+          "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/training/boost12_align13.py",
+          "pages": 2,
+          "res": 8192
+        },
+        {
+          "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/training/boost12_offset13.py",
+          "pages": 3,
+          "res": 12288
+        },
+        {
+          "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/training/models.py",
+          "pages": 1,
+          "res": 4096
+        },
+        {
+          "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/training/phase_init.pt",
+          "pages": 283,
+          "res": 1159168
+        },
+        {
+          "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/training/reproduce.py",
+          "pages": 6,
+          "res": 24576
+        },
+        {
+          "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/training/split.json",
+          "pages": 3,
+          "res": 12288
+        },
+        {
+          "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/training/student.pt",
+          "pages": 168,
+          "res": 688128
+        },
+        {
+          "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/training/teacher_recipe.json",
+          "pages": 1,
+          "res": 4096
+        },
+        {
+          "file": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/pkg/submission/weights/model.bin",
+          "pages": 161,
+          "res": 659456
+        }
+      ]
+    },
+    "after": {
+      "files": 94,
+      "total_pages": 0,
+      "total_res_bytes": 0,
+      "nonzero": []
+    },
+    "cleared_to_zero": true,
+    "python_runtime_cleared": false,
+    "system_dtk_gpu_caches_cleared": false
+  },
+  "runs": [
+    {
+      "ms": 147.80528099999998,
+      "exit_code": 0,
+      "stdout_tail": "",
+      "stderr_tail": "",
+      "output_path": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/outputs/public_0.npy",
+      "output_exists": true,
+      "index": 1
+    },
+    {
+      "ms": 44.146468,
+      "exit_code": 0,
+      "stdout_tail": "",
+      "stderr_tail": "",
+      "output_path": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/outputs/public_1.npy",
+      "output_exists": true,
+      "index": 2
+    },
+    {
+      "ms": 47.296551,
+      "exit_code": 0,
+      "stdout_tail": "",
+      "stderr_tail": "",
+      "output_path": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/cold_test/outputs/public_2.npy",
+      "output_exists": true,
+      "index": 3
+    }
+  ],
+  "public_times_ms": [
+    147.80528099999998,
+    44.146468,
+    47.296551
+  ],
+  "public_mean3_ms": 79.74943333333333,
+  "public_first_ms": 147.80528099999998,
+  "public_warm2_mean_ms": 45.721509499999996,
+  "public_mask_hashes": [
+    "7306422f06d99abbf5af75172a6ead305d10765447cd6ec024768125d0869f54",
+    "7306422f06d99abbf5af75172a6ead305d10765447cd6ec024768125d0869f54",
+    "7306422f06d99abbf5af75172a6ead305d10765447cd6ec024768125d0869f54"
+  ],
+  "public_mask_sha256": "7306422f06d99abbf5af75172a6ead305d10765447cd6ec024768125d0869f54",
+  "public_mask_ok": false,
+  "val320": {
+    "dice": 0.7072117204372899,
+    "expected_dice": 0.7072117204372899,
+    "shape": [
+      320,
+      128,
+      128
+    ],
+    "dtype": "uint8",
+    "mask_sha256": "3f43318fc2b713c592fb449663b8c0d2ee0b179931f247096c6106214a36e848"
+  },
+  "success": false,
+  "finished_at": "2026-12-21T09:17:27.994763+00:00",
+  "meminfo_after": {
+    "MemTotal": "1056110180 kB",
+    "MemFree": "495609580 kB",
+    "MemAvailable": "848509008 kB",
+    "Buffers": "2277724 kB",
+    "Cached": "493045408 kB"
+  }
+}

@@ -1,0 +1,44 @@
+MEASURED official-batch16 orig 10396.57353933338 0.4346742272803294
+WROTE official-batch16 ok True
+MEASURED official-batch32 src 10263.7509870007 0.4346742272803294
+WROTE official-batch32 ok True
+MEASURED hip-candidate orig 6040.072797499609 0.4346742272803294
++ bash csrc/build.sh gfx936 (cwd=[REMOTE_WORK_ROOT]/repro/full_20261220/repro/early_chain/work/hip-candidate/src/submission)
+MEASURED hip-candidate src 6474.331544667014 0.4346742272803294
+WROTE hip-candidate ok True
+MEASURED native-hip-specialized orig 1087.1337831667915 0.4346742272803294
++ bash csrc/build.sh gfx936 (cwd=[REMOTE_WORK_ROOT]/repro/full_20261220/repro/early_chain/work/native-hip-specialized/src/submission)
+MEASURED native-hip-specialized src 1120.9141539999716 0.4346742272803294
+WROTE native-hip-specialized ok True
+MEASURED early-cpu orig 186.87241083353 0.6677028532571574
++ bash csrc/build.sh gfx936 (cwd=[REMOTE_WORK_ROOT]/repro/full_20261220/repro/early_chain/work/early-cpu/src/submission)
++ bash csrc/build_queue_prefault.sh (cwd=[REMOTE_WORK_ROOT]/repro/full_20261220/repro/early_chain/work/early-cpu/src/submission)
++ bash csrc/build_early.sh (cwd=[REMOTE_WORK_ROOT]/repro/full_20261220/repro/early_chain/work/early-cpu/src/submission)
+MEASURED early-cpu src 190.02402283301004 0.6677028532571574
+WROTE early-cpu ok True
+MEASURED hsa-system-direct orig 138.0712568331243 0.6677028532571574
++ bash csrc/build.sh gfx936 (cwd=[REMOTE_WORK_ROOT]/repro/full_20261220/repro/early_chain/work/hsa-system-direct/src/submission)
++ bash csrc/native/extract_gpu.sh (cwd=[REMOTE_WORK_ROOT]/repro/full_20261220/repro/early_chain/work/hsa-system-direct/src/submission)
++ bash csrc/build_native_all.sh (cwd=[REMOTE_WORK_ROOT]/repro/full_20261220/repro/early_chain/work/hsa-system-direct/src/submission)
+MEASURED hsa-system-direct src 137.06571900002018 0.6677028532571574
+WROTE hsa-system-direct ok True
+MEASURED under100-full orig 122.01951733338016 0.6677028532571574
++ bash csrc/build.sh gfx936 (cwd=[REMOTE_WORK_ROOT]/repro/full_20261220/repro/early_chain/work/under100-full/src/submission)
++ bash csrc/native/extract_gpu.sh (cwd=[REMOTE_WORK_ROOT]/repro/full_20261220/repro/early_chain/work/under100-full/src/submission)
++ bash csrc/build_under100.sh (cwd=[REMOTE_WORK_ROOT]/repro/full_20261220/repro/early_chain/work/under100-full/src/submission)
+MEASURED under100-full src 156.78223366649036 0.6677028532571574
+WROTE under100-full ok True
+MEASURED under100-small17 orig 115.03833266669972 0.6610382720727548
++ bash csrc/build.sh gfx936 (cwd=[REMOTE_WORK_ROOT]/repro/full_20261220/repro/early_chain/work/under100-small17/src/submission)
++ bash csrc/native/extract_gpu.sh (cwd=[REMOTE_WORK_ROOT]/repro/full_20261220/repro/early_chain/work/under100-small17/src/submission)
++ bash csrc/build_under100.sh (cwd=[REMOTE_WORK_ROOT]/repro/full_20261220/repro/early_chain/work/under100-small17/src/submission)
+MEASURED under100-small17 src 115.61311783376975 0.6610382720727548
+WROTE under100-small17 ok True
+MEASURED dec06-fast-small orig 99.90243850006664 0.6610382720727548
++ bash csrc/build.sh gfx936 (cwd=[REMOTE_WORK_ROOT]/repro/full_20261220/repro/early_chain/work/dec06-fast-small/src/submission)
++ bash csrc/native/extract_gpu.sh (cwd=[REMOTE_WORK_ROOT]/repro/full_20261220/repro/early_chain/work/dec06-fast-small/src/submission)
++ bash csrc/build_under100.sh (cwd=[REMOTE_WORK_ROOT]/repro/full_20261220/repro/early_chain/work/dec06-fast-small/src/submission)
++ bash csrc/build_dec_entry.sh (cwd=[REMOTE_WORK_ROOT]/repro/full_20261220/repro/early_chain/work/dec06-fast-small/src/submission)
+MEASURED dec06-fast-small src 98.65900966663806 0.6610382720727548
+WROTE dec06-fast-small ok True
+EARLY_CHAIN_DONE [REMOTE_WORK_ROOT]/repro/full_20261220/repro/early_chain/early_chain_results.json

@@ -1,0 +1,154 @@
+{
+  "account": "[SELF_ACCOUNT]",
+  "base_dir": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/official_baseline",
+  "python": "3.11.5 (main, Sep 11 2023, 13:54:46) [GCC 11.2.0]",
+  "protocol": "fresh child Python process per run; from parent start to child exit; includes import, checkpoint load, normalization, inference and np.save output",
+  "official_package_zip_sha256": "1c9f9b8870639c47b6b078aeeeced2e00a95317f7c3cb7492f13394ff0ad3d03",
+  "reference_weights_sha256": "3dd2ba7978f2b2cffb9be23848c3adb649e23c72f08189c0a71e1d4bbfcb7c23",
+  "threshold": 0.5,
+  "batch_size": 16,
+  "validation_split": "official data indices 1280:1600 (320 images)",
+  "accuracy_label": "label320.npy = label.npy[1280:1600], uint8",
+  "meta": {
+    "torch_version": "2.7.1",
+    "hip": "6.3.25405"
+  },
+  "runs": {
+    "400": [
+      {
+        "run": 1,
+        "input": "[REMOTE_WORK_ROOT]/outputs/slurm-1144808/public400.npy",
+        "output": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/official_baseline/official_400_1.npy",
+        "elapsed_s": 15.934546094000325,
+        "exit_code": 0,
+        "stdout": "",
+        "stderr": "",
+        "shape": [
+          400,
+          128,
+          128
+        ],
+        "dtype": "uint8",
+        "unique": [
+          0,
+          1
+        ],
+        "mask_sha256": "50544d311c4a027c81b053b9c523d3e78c00d616b015c520000f2dc02c15ba00"
+      },
+      {
+        "run": 2,
+        "input": "[REMOTE_WORK_ROOT]/outputs/slurm-1144808/public400.npy",
+        "output": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/official_baseline/official_400_2.npy",
+        "elapsed_s": 9.075436689001435,
+        "exit_code": 0,
+        "stdout": "",
+        "stderr": "",
+        "shape": [
+          400,
+          128,
+          128
+        ],
+        "dtype": "uint8",
+        "unique": [
+          0,
+          1
+        ],
+        "mask_sha256": "50544d311c4a027c81b053b9c523d3e78c00d616b015c520000f2dc02c15ba00"
+      },
+      {
+        "run": 3,
+        "input": "[REMOTE_WORK_ROOT]/outputs/slurm-1144808/public400.npy",
+        "output": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/official_baseline/official_400_3.npy",
+        "elapsed_s": 8.951221061999604,
+        "exit_code": 0,
+        "stdout": "",
+        "stderr": "",
+        "shape": [
+          400,
+          128,
+          128
+        ],
+        "dtype": "uint8",
+        "unique": [
+          0,
+          1
+        ],
+        "mask_sha256": "50544d311c4a027c81b053b9c523d3e78c00d616b015c520000f2dc02c15ba00"
+      }
+    ],
+    "320": [
+      {
+        "run": 1,
+        "input": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/official_baseline/input320.npy",
+        "output": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/official_baseline/official_320_1.npy",
+        "elapsed_s": 8.91644015699967,
+        "exit_code": 0,
+        "stdout": "",
+        "stderr": "",
+        "shape": [
+          320,
+          128,
+          128
+        ],
+        "dtype": "uint8",
+        "unique": [
+          0,
+          1
+        ],
+        "mask_sha256": "bc21a84a2837ad463e713dca7f5f7e721ec6f513007adbe16647cce852127801",
+        "tp": 54579,
+        "fp": 28708,
+        "fn": 113260,
+        "dice": 0.4346742272803294
+      },
+      {
+        "run": 2,
+        "input": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/official_baseline/input320.npy",
+        "output": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/official_baseline/official_320_2.npy",
+        "elapsed_s": 8.905131139999867,
+        "exit_code": 0,
+        "stdout": "",
+        "stderr": "",
+        "shape": [
+          320,
+          128,
+          128
+        ],
+        "dtype": "uint8",
+        "unique": [
+          0,
+          1
+        ],
+        "mask_sha256": "bc21a84a2837ad463e713dca7f5f7e721ec6f513007adbe16647cce852127801",
+        "tp": 54579,
+        "fp": 28708,
+        "fn": 113260,
+        "dice": 0.4346742272803294
+      },
+      {
+        "run": 3,
+        "input": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/official_baseline/input320.npy",
+        "output": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/official_baseline/official_320_3.npy",
+        "elapsed_s": 8.798305566000636,
+        "exit_code": 0,
+        "stdout": "",
+        "stderr": "",
+        "shape": [
+          320,
+          128,
+          128
+        ],
+        "dtype": "uint8",
+        "unique": [
+          0,
+          1
+        ],
+        "mask_sha256": "bc21a84a2837ad463e713dca7f5f7e721ec6f513007adbe16647cce852127801",
+        "tp": 54579,
+        "fp": 28708,
+        "fn": 113260,
+        "dice": 0.4346742272803294
+      }
+    ]
+  }
+}

@@ -1,0 +1,1201 @@
+{
+  "task": "early inference chain source replay: official baseline -> dec06 fast small",
+  "job": "1478674",
+  "account": "[SELF_ACCOUNT]",
+  "node": "[NODE-005]",
+  "protocol": "fresh child Python process per run from parent start to child exit; includes imports, input load, normalization, inference, output write and normal exit",
+  "val_input": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/official_baseline/input320.npy",
+  "val_split": "official data indices 1280:1600 (320)",
+  "public_input": "[REMOTE_WORK_ROOT]/outputs/slurm-1144808/public400.npy",
+  "public_count": 400,
+  "stages": {
+    "official-batch16": {
+      "tag": "official-batch16",
+      "zip": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/official_baseline/official_baseline.zip",
+      "zip_sha256": "1c9f9b8870639c47b6b078aeeeced2e00a95317f7c3cb7492f13394ff0ad3d03",
+      "note": "official template package; batch 16; reference weights",
+      "variants": [
+        "orig"
+      ],
+      "build_steps": [],
+      "patch": null,
+      "build_ok": true,
+      "error": null,
+      "model_sha256": {
+        "weights/model.pt": "3dd2ba7978f2b2cffb9be23848c3adb649e23c72f08189c0a71e1d4bbfcb7c23"
+      },
+      "artifacts_original": {
+        "weights/model.pt": "3dd2ba7978f2b2cffb9be23848c3adb649e23c72f08189c0a71e1d4bbfcb7c23"
+      },
+      "original": {
+        "variant": "orig",
+        "package": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/early_chain/work/official-batch16/orig/submission",
+        "val_ms": 11738.204597000731,
+        "val_exit": 0,
+        "val_stdout": "",
+        "val_stderr": "",
+        "val_shape": [
+          320,
+          128,
+          128
+        ],
+        "val_dtype": "uint8",
+        "val_unique": [
+          0,
+          1
+        ],
+        "val_dice": 0.4346742272803294,
+        "val_sha": "1ff51fc97c055c90fd9813715821618b826d1f0ae1bc06db6186cc4a3576ede2",
+        "public_times_ms": [
+          10749.561181999525,
+          10562.648660999912,
+          10359.091251999416,
+          10154.171234000387,
+          10082.91911500055,
+          10471.049792000485
+        ],
+        "public_mean6_ms": 10396.57353933338,
+        "public_median6_ms": 10415.07052199995,
+        "public_hashes": [
+          "a48ded14166780b8193d2e0635e50e1acba80566a36e2d923c76d11923847149",
+          "a48ded14166780b8193d2e0635e50e1acba80566a36e2d923c76d11923847149",
+          "a48ded14166780b8193d2e0635e50e1acba80566a36e2d923c76d11923847149",
+          "a48ded14166780b8193d2e0635e50e1acba80566a36e2d923c76d11923847149",
+          "a48ded14166780b8193d2e0635e50e1acba80566a36e2d923c76d11923847149",
+          "a48ded14166780b8193d2e0635e50e1acba80566a36e2d923c76d11923847149"
+        ],
+        "public_same_mask": true,
+        "public_shape": [
+          400,
+          128,
+          128
+        ],
+        "public_dtype": "uint8",
+        "public_sha": "a48ded14166780b8193d2e0635e50e1acba80566a36e2d923c76d11923847149"
+      }
+    },
+    "official-batch32": {
+      "tag": "official-batch32",
+      "zip": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/official_baseline/official_baseline.zip",
+      "zip_sha256": "1c9f9b8870639c47b6b078aeeeced2e00a95317f7c3cb7492f13394ff0ad3d03",
+      "note": "reconstructed from official source by BATCH_SIZE 16 -> 32; historical batch32 archive absent",
+      "variants": [
+        "src"
+      ],
+      "build_steps": [],
+      "patch": "batch32",
+      "build_ok": true,
+      "error": null,
+      "model_sha256": {
+        "weights/model.pt": "3dd2ba7978f2b2cffb9be23848c3adb649e23c72f08189c0a71e1d4bbfcb7c23"
+      },
+      "artifacts_source": {
+        "weights/model.pt": "3dd2ba7978f2b2cffb9be23848c3adb649e23c72f08189c0a71e1d4bbfcb7c23"
+      },
+      "source": {
+        "variant": "src",
+        "package": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/early_chain/work/official-batch32/src/submission",
+        "val_ms": 10276.219753000987,
+        "val_exit": 0,
+        "val_stdout": "",
+        "val_stderr": "",
+        "val_shape": [
+          320,
+          128,
+          128
+        ],
+        "val_dtype": "uint8",
+        "val_unique": [
+          0,
+          1
+        ],
+        "val_dice": 0.4346742272803294,
+        "val_sha": "1ff51fc97c055c90fd9813715821618b826d1f0ae1bc06db6186cc4a3576ede2",
+        "public_times_ms": [
+          10138.022630000705,
+          10209.537111000827,
+          9836.74034500109,
+          10745.806101000198,
+          10393.188441999882,
+          10259.2112930015
+        ],
+        "public_mean6_ms": 10263.7509870007,
+        "public_median6_ms": 10234.374202001163,
+        "public_hashes": [
+          "a48ded14166780b8193d2e0635e50e1acba80566a36e2d923c76d11923847149",
+          "a48ded14166780b8193d2e0635e50e1acba80566a36e2d923c76d11923847149",
+          "a48ded14166780b8193d2e0635e50e1acba80566a36e2d923c76d11923847149",
+          "a48ded14166780b8193d2e0635e50e1acba80566a36e2d923c76d11923847149",
+          "a48ded14166780b8193d2e0635e50e1acba80566a36e2d923c76d11923847149",
+          "a48ded14166780b8193d2e0635e50e1acba80566a36e2d923c76d11923847149"
+        ],
+        "public_same_mask": true,
+        "public_shape": [
+          400,
+          128,
+          128
+        ],
+        "public_dtype": "uint8",
+        "public_sha": "a48ded14166780b8193d2e0635e50e1acba80566a36e2d923c76d11923847149"
+      },
+      "mask_equal_batch16": {
+        "val": true,
+        "public": true
+      }
+    },
+    "hip-candidate": {
+      "tag": "hip-candidate",
+      "zip": "[REMOTE_WORK_ROOT]/outputs/slurm-1144808/hip-candidate.zip",
+      "zip_sha256": "297ad1c2ab9dd999294f7ad1d8366794e462d28469ec0b027924370d2770d59e",
+      "note": "batch 32; all conv through HIP; torch host",
+      "variants": [
+        "orig",
+        "src"
+      ],
+      "build_steps": [
+        [
+          "bash",
+          "csrc/build.sh",
+          "gfx936"
+        ]
+      ],
+      "patch": null,
+      "build_ok": true,
+      "error": null,
+      "model_sha256": {
+        "weights/model.pt": "3dd2ba7978f2b2cffb9be23848c3adb649e23c72f08189c0a71e1d4bbfcb7c23"
+      },
+      "artifacts_original": {
+        "csrc/libconv2d.so": "2569c8a534ce87d644663bdf7b70a9c46a64586589980e2db712e63c45291a44",
+        "weights/model.pt": "3dd2ba7978f2b2cffb9be23848c3adb649e23c72f08189c0a71e1d4bbfcb7c23"
+      },
+      "original": {
+        "variant": "orig",
+        "package": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/early_chain/work/hip-candidate/orig/submission",
+        "val_ms": 5538.460600999315,
+        "val_exit": 0,
+        "val_stdout": "",
+        "val_stderr": "",
+        "val_shape": [
+          320,
+          128,
+          128
+        ],
+        "val_dtype": "uint8",
+        "val_unique": [
+          0,
+          1
+        ],
+        "val_dice": 0.4346742272803294,
+        "val_sha": "1ff51fc97c055c90fd9813715821618b826d1f0ae1bc06db6186cc4a3576ede2",
+        "public_times_ms": [
+          6162.080943999172,
+          6162.890548999712,
+          5959.387650000281,
+          5747.903274999771,
+          6015.622801998688,
+          6192.551565000031
+        ],
+        "public_mean6_ms": 6040.072797499609,
+        "public_median6_ms": 6088.85187299893,
+        "public_hashes": [
+          "a48ded14166780b8193d2e0635e50e1acba80566a36e2d923c76d11923847149",
+          "a48ded14166780b8193d2e0635e50e1acba80566a36e2d923c76d11923847149",
+          "a48ded14166780b8193d2e0635e50e1acba80566a36e2d923c76d11923847149",
+          "a48ded14166780b8193d2e0635e50e1acba80566a36e2d923c76d11923847149",
+          "a48ded14166780b8193d2e0635e50e1acba80566a36e2d923c76d11923847149",
+          "a48ded14166780b8193d2e0635e50e1acba80566a36e2d923c76d11923847149"
+        ],
+        "public_same_mask": true,
+        "public_shape": [
+          400,
+          128,
+          128
+        ],
+        "public_dtype": "uint8",
+        "public_sha": "a48ded14166780b8193d2e0635e50e1acba80566a36e2d923c76d11923847149"
+      },
+      "removed_built_files": [
+        "csrc/libconv2d.so"
+      ],
+      "artifacts_source": {
+        "csrc/libconv2d.so": "2569c8a534ce87d644663bdf7b70a9c46a64586589980e2db712e63c45291a44",
+        "weights/model.pt": "3dd2ba7978f2b2cffb9be23848c3adb649e23c72f08189c0a71e1d4bbfcb7c23"
+      },
+      "source_matches_original_artifacts": true,
+      "source": {
+        "variant": "src",
+        "package": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/early_chain/work/hip-candidate/src/submission",
+        "val_ms": 6381.879749000291,
+        "val_exit": 0,
+        "val_stdout": "",
+        "val_stderr": "",
+        "val_shape": [
+          320,
+          128,
+          128
+        ],
+        "val_dtype": "uint8",
+        "val_unique": [
+          0,
+          1
+        ],
+        "val_dice": 0.4346742272803294,
+        "val_sha": "1ff51fc97c055c90fd9813715821618b826d1f0ae1bc06db6186cc4a3576ede2",
+        "public_times_ms": [
+          6324.997675001214,
+          6216.873707999184,
+          6547.630597000534,
+          6681.884307001383,
+          6447.954329998538,
+          6626.648651001233
+        ],
+        "public_mean6_ms": 6474.331544667014,
+        "public_median6_ms": 6497.792463499536,
+        "public_hashes": [
+          "a48ded14166780b8193d2e0635e50e1acba80566a36e2d923c76d11923847149",
+          "a48ded14166780b8193d2e0635e50e1acba80566a36e2d923c76d11923847149",
+          "a48ded14166780b8193d2e0635e50e1acba80566a36e2d923c76d11923847149",
+          "a48ded14166780b8193d2e0635e50e1acba80566a36e2d923c76d11923847149",
+          "a48ded14166780b8193d2e0635e50e1acba80566a36e2d923c76d11923847149",
+          "a48ded14166780b8193d2e0635e50e1acba80566a36e2d923c76d11923847149"
+        ],
+        "public_same_mask": true,
+        "public_shape": [
+          400,
+          128,
+          128
+        ],
+        "public_dtype": "uint8",
+        "public_sha": "a48ded14166780b8193d2e0635e50e1acba80566a36e2d923c76d11923847149"
+      },
+      "mask_equal": {
+        "val": true,
+        "public": true
+      }
+    },
+    "native-hip-specialized": {
+      "tag": "native-hip-specialized",
+      "zip": "[REMOTE_WORK_ROOT]/outputs/slurm-1145979/native-hip-specialized.zip",
+      "zip_sha256": "511b7cfa484770e51c59e0ea3776539948578406f8b7903983e528eadd3e3f10",
+      "note": "batch 32; pure native HIP U-Net; no torch",
+      "variants": [
+        "orig",
+        "src"
+      ],
+      "build_steps": [
+        [
+          "bash",
+          "csrc/build.sh",
+          "gfx936"
+        ]
+      ],
+      "patch": null,
+      "build_ok": true,
+      "error": null,
+      "model_sha256": {
+        "weights/export.py": "1d5f164b8a30035bc543db845bc34d6285f5490bb29e961fb282d32c547c8b59",
+        "weights/model.npz": "9a490efd3fdd7bdc030489a69732ac003dc812524c494fffaecc730c977e6234"
+      },
+      "artifacts_original": {
+        "csrc/libunet.so": "08730968e9cf909913b92eff37f3467af447190418b846fa09a9d99cd354945e",
+        "weights/export.py": "1d5f164b8a30035bc543db845bc34d6285f5490bb29e961fb282d32c547c8b59",
+        "weights/model.npz": "9a490efd3fdd7bdc030489a69732ac003dc812524c494fffaecc730c977e6234"
+      },
+      "original": {
+        "variant": "orig",
+        "package": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/early_chain/work/native-hip-specialized/orig/submission",
+        "val_ms": 894.1705480010569,
+        "val_exit": 0,
+        "val_stdout": "",
+        "val_stderr": "",
+        "val_shape": [
+          320,
+          128,
+          128
+        ],
+        "val_dtype": "uint8",
+        "val_unique": [
+          0,
+          1
+        ],
+        "val_dice": 0.4346742272803294,
+        "val_sha": "1ff51fc97c055c90fd9813715821618b826d1f0ae1bc06db6186cc4a3576ede2",
+        "public_times_ms": [
+          1054.3849320001755,
+          1261.4314920010656,
+          1048.9670099996147,
+          1054.412202000094,
+          1052.609730999393,
+          1050.9973320004065
+        ],
+        "public_mean6_ms": 1087.1337831667915,
+        "public_median6_ms": 1053.4973314997842,
+        "public_hashes": [
+          "a48ded14166780b8193d2e0635e50e1acba80566a36e2d923c76d11923847149",
+          "a48ded14166780b8193d2e0635e50e1acba80566a36e2d923c76d11923847149",
+          "a48ded14166780b8193d2e0635e50e1acba80566a36e2d923c76d11923847149",
+          "a48ded14166780b8193d2e0635e50e1acba80566a36e2d923c76d11923847149",
+          "a48ded14166780b8193d2e0635e50e1acba80566a36e2d923c76d11923847149",
+          "a48ded14166780b8193d2e0635e50e1acba80566a36e2d923c76d11923847149"
+        ],
+        "public_same_mask": true,
+        "public_shape": [
+          400,
+          128,
+          128
+        ],
+        "public_dtype": "uint8",
+        "public_sha": "a48ded14166780b8193d2e0635e50e1acba80566a36e2d923c76d11923847149"
+      },
+      "removed_built_files": [
+        "csrc/libunet.so"
+      ],
+      "artifacts_source": {
+        "csrc/libunet.so": "08730968e9cf909913b92eff37f3467af447190418b846fa09a9d99cd354945e",
+        "weights/export.py": "1d5f164b8a30035bc543db845bc34d6285f5490bb29e961fb282d32c547c8b59",
+        "weights/model.npz": "9a490efd3fdd7bdc030489a69732ac003dc812524c494fffaecc730c977e6234"
+      },
+      "source_matches_original_artifacts": true,
+      "source": {
+        "variant": "src",
+        "package": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/early_chain/work/native-hip-specialized/src/submission",
+        "val_ms": 902.879829000085,
+        "val_exit": 0,
+        "val_stdout": "",
+        "val_stderr": "",
+        "val_shape": [
+          320,
+          128,
+          128
+        ],
+        "val_dtype": "uint8",
+        "val_unique": [
+          0,
+          1
+        ],
+        "val_dice": 0.4346742272803294,
+        "val_sha": "1ff51fc97c055c90fd9813715821618b826d1f0ae1bc06db6186cc4a3576ede2",
+        "public_times_ms": [
+          1042.0581190010125,
+          1247.364369000934,
+          1262.412656999004,
+          1065.445047999674,
+          1052.8745829997206,
+          1055.3301479994843
+        ],
+        "public_mean6_ms": 1120.9141539999716,
+        "public_median6_ms": 1060.3875979995792,
+        "public_hashes": [
+          "a48ded14166780b8193d2e0635e50e1acba80566a36e2d923c76d11923847149",
+          "a48ded14166780b8193d2e0635e50e1acba80566a36e2d923c76d11923847149",
+          "a48ded14166780b8193d2e0635e50e1acba80566a36e2d923c76d11923847149",
+          "a48ded14166780b8193d2e0635e50e1acba80566a36e2d923c76d11923847149",
+          "a48ded14166780b8193d2e0635e50e1acba80566a36e2d923c76d11923847149",
+          "a48ded14166780b8193d2e0635e50e1acba80566a36e2d923c76d11923847149"
+        ],
+        "public_same_mask": true,
+        "public_shape": [
+          400,
+          128,
+          128
+        ],
+        "public_dtype": "uint8",
+        "public_sha": "a48ded14166780b8193d2e0635e50e1acba80566a36e2d923c76d11923847149"
+      },
+      "mask_equal": {
+        "val": true,
+        "public": true
+      }
+    },
+    "early-cpu": {
+      "tag": "early-cpu",
+      "zip": "[REMOTE_WORK_ROOT]/experiments/early_cpu_20261125/retained/full-hip-queue-prefault-early-cpu.zip",
+      "zip_sha256": "6a4a653fa2411ac05fd2c5c42eae9918a12307937f2639f636470a69c6e5dbbc",
+      "note": "Nov25 early CPU preparation overlap; control/early candidate around 183-186 ms in reports",
+      "variants": [
+        "orig",
+        "src"
+      ],
+      "build_steps": [
+        [
+          "bash",
+          "csrc/build.sh",
+          "gfx936"
+        ],
+        [
+          "bash",
+          "csrc/build_queue_prefault.sh"
+        ],
+        [
+          "bash",
+          "csrc/build_early.sh"
+        ]
+      ],
+      "patch": null,
+      "build_ok": true,
+      "error": null,
+      "model_sha256": {
+        "weights/export.py": "646c9be4e1e6337241ae4f45f997fd5a3046bf9aa951870ed36b53f3f70041cf",
+        "weights/model.bin": "31834a35217b34ef166413a662702a5360438f7f421e597018e11773c48233a5"
+      },
+      "artifacts_original": {
+        "lib/libearly_host.so": "849f27bb08f1d3042eb87ed8eeae8df0db0ff884e6501bc1bb8dc50ebd9df7d9",
+        "lib/libinput_overlap.so": "fb2629fae7122f547299a9c264289cfb53a8bdabd8b7d6f40b5c2e2049c293a2",
+        "lib/libpra4swpu_unet.so": "3cb6de084be9201bc0dc9ac575297a77a1452d2e9a769b5ec6d218bf3b043f1d",
+        "lib/libprepare_cpu.so": "bc4ab53bf3f52b8aef205e577d773bc68a9ce640e46562397943c36a31004bf7",
+        "lib/libqueue_prefault.so": "ea9368749b54dcba9f9de52c4af1827a097f1fc8a6c85fe84803716b6c862c46",
+        "weights/export.py": "646c9be4e1e6337241ae4f45f997fd5a3046bf9aa951870ed36b53f3f70041cf",
+        "weights/model.bin": "31834a35217b34ef166413a662702a5360438f7f421e597018e11773c48233a5"
+      },
+      "original": {
+        "variant": "orig",
+        "package": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/early_chain/work/early-cpu/orig/submission",
+        "val_ms": 189.7025769994798,
+        "val_exit": 0,
+        "val_stdout": "",
+        "val_stderr": "",
+        "val_shape": [
+          320,
+          128,
+          128
+        ],
+        "val_dtype": "uint8",
+        "val_unique": [
+          0,
+          1
+        ],
+        "val_dice": 0.6677028532571574,
+        "val_sha": "a728e3b0b75c551253cbbeddd1fcf78cc849f57b1df6c22da889f45dde5f4f52",
+        "public_times_ms": [
+          182.85314700005983,
+          180.30836200159683,
+          192.32289300089178,
+          190.4334819992073,
+          181.11230700014858,
+          194.20427399927576
+        ],
+        "public_mean6_ms": 186.87241083353,
+        "public_median6_ms": 186.64331449963356,
+        "public_hashes": [
+          "0f3857f6dcbf05a2185edc3d90b959f63c5c479309dbf74376f19f911af30006",
+          "0f3857f6dcbf05a2185edc3d90b959f63c5c479309dbf74376f19f911af30006",
+          "0f3857f6dcbf05a2185edc3d90b959f63c5c479309dbf74376f19f911af30006",
+          "0f3857f6dcbf05a2185edc3d90b959f63c5c479309dbf74376f19f911af30006",
+          "0f3857f6dcbf05a2185edc3d90b959f63c5c479309dbf74376f19f911af30006",
+          "0f3857f6dcbf05a2185edc3d90b959f63c5c479309dbf74376f19f911af30006"
+        ],
+        "public_same_mask": true,
+        "public_shape": [
+          400,
+          128,
+          128
+        ],
+        "public_dtype": "uint8",
+        "public_sha": "0f3857f6dcbf05a2185edc3d90b959f63c5c479309dbf74376f19f911af30006"
+      },
+      "removed_built_files": [
+        "lib/libearly_host.so",
+        "lib/libinput_overlap.so",
+        "lib/libpra4swpu_unet.so",
+        "lib/libprepare_cpu.so",
+        "lib/libqueue_prefault.so"
+      ],
+      "artifacts_source": {
+        "lib/libearly_host.so": "849f27bb08f1d3042eb87ed8eeae8df0db0ff884e6501bc1bb8dc50ebd9df7d9",
+        "lib/libinput_overlap.so": "fb2629fae7122f547299a9c264289cfb53a8bdabd8b7d6f40b5c2e2049c293a2",
+        "lib/libprepare_cpu.so": "bc4ab53bf3f52b8aef205e577d773bc68a9ce640e46562397943c36a31004bf7",
+        "lib/libqueue_prefault.so": "ea9368749b54dcba9f9de52c4af1827a097f1fc8a6c85fe84803716b6c862c46",
+        "weights/export.py": "646c9be4e1e6337241ae4f45f997fd5a3046bf9aa951870ed36b53f3f70041cf",
+        "weights/model.bin": "31834a35217b34ef166413a662702a5360438f7f421e597018e11773c48233a5"
+      },
+      "source_matches_original_artifacts": false,
+      "source": {
+        "variant": "src",
+        "package": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/early_chain/work/early-cpu/src/submission",
+        "val_ms": 190.78752400127996,
+        "val_exit": 0,
+        "val_stdout": "",
+        "val_stderr": "",
+        "val_shape": [
+          320,
+          128,
+          128
+        ],
+        "val_dtype": "uint8",
+        "val_unique": [
+          0,
+          1
+        ],
+        "val_dice": 0.6677028532571574,
+        "val_sha": "a728e3b0b75c551253cbbeddd1fcf78cc849f57b1df6c22da889f45dde5f4f52",
+        "public_times_ms": [
+          190.00059899917687,
+          180.16399199950683,
+          190.33699099963997,
+          198.06748699920718,
+          191.07463600084884,
+          190.5004319996806
+        ],
+        "public_mean6_ms": 190.02402283301004,
+        "public_median6_ms": 190.41871149966028,
+        "public_hashes": [
+          "0f3857f6dcbf05a2185edc3d90b959f63c5c479309dbf74376f19f911af30006",
+          "0f3857f6dcbf05a2185edc3d90b959f63c5c479309dbf74376f19f911af30006",
+          "0f3857f6dcbf05a2185edc3d90b959f63c5c479309dbf74376f19f911af30006",
+          "0f3857f6dcbf05a2185edc3d90b959f63c5c479309dbf74376f19f911af30006",
+          "0f3857f6dcbf05a2185edc3d90b959f63c5c479309dbf74376f19f911af30006",
+          "0f3857f6dcbf05a2185edc3d90b959f63c5c479309dbf74376f19f911af30006"
+        ],
+        "public_same_mask": true,
+        "public_shape": [
+          400,
+          128,
+          128
+        ],
+        "public_dtype": "uint8",
+        "public_sha": "0f3857f6dcbf05a2185edc3d90b959f63c5c479309dbf74376f19f911af30006"
+      },
+      "mask_equal": {
+        "val": true,
+        "public": true
+      }
+    },
+    "hsa-system-direct": {
+      "tag": "hsa-system-direct",
+      "zip": "[REMOTE_WORK_ROOT]/experiments/hsa_direct_20261125/retained/full-hsa-system-direct.zip",
+      "zip_sha256": "d60b63d8706d629647aa39f1f4b7306f6e6a86859b0ed338cb17482e8b2b050e",
+      "note": "Nov25 direct HSA system dispatch; supplied model.hsaco verified",
+      "variants": [
+        "orig",
+        "src"
+      ],
+      "build_steps": [
+        [
+          "bash",
+          "csrc/build.sh",
+          "gfx936"
+        ],
+        [
+          "bash",
+          "csrc/native/extract_gpu.sh"
+        ],
+        [
+          "bash",
+          "csrc/build_native_all.sh"
+        ]
+      ],
+      "patch": null,
+      "build_ok": true,
+      "error": null,
+      "model_sha256": {
+        "weights/export.py": "646c9be4e1e6337241ae4f45f997fd5a3046bf9aa951870ed36b53f3f70041cf",
+        "weights/model.bin": "31834a35217b34ef166413a662702a5360438f7f421e597018e11773c48233a5"
+      },
+      "artifacts_original": {
+        "lib/libearly_host.so": "5fab7d4070c2fabfb7e070a07e83ad7e1182b18f6e059fdff3cb3f29584451f7",
+        "lib/libhsa_engine.so": "2326982e3b8fed4bbc36f914238994972e5b673b8638b09788a5048cfbf5d946",
+        "lib/libinput_overlap.so": "4cda6d90bd50edd11a5fee19c3312a6663b18c6a2d9911ab62f977627313216b",
+        "lib/libpra4swpu_unet.so": "3cb6de084be9201bc0dc9ac575297a77a1452d2e9a769b5ec6d218bf3b043f1d",
+        "lib/libprepare_cpu.so": "bc4ab53bf3f52b8aef205e577d773bc68a9ce640e46562397943c36a31004bf7",
+        "lib/libqueue_prefault.so": "ea9368749b54dcba9f9de52c4af1827a097f1fc8a6c85fe84803716b6c862c46",
+        "lib/model.hsaco": "e7cddbcd999907d82b7b6f93d7ec9be898d392ca6daffef7ba6f6787ec1133d6",
+        "weights/export.py": "646c9be4e1e6337241ae4f45f997fd5a3046bf9aa951870ed36b53f3f70041cf",
+        "weights/model.bin": "31834a35217b34ef166413a662702a5360438f7f421e597018e11773c48233a5"
+      },
+      "original": {
+        "variant": "orig",
+        "package": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/early_chain/work/hsa-system-direct/orig/submission",
+        "val_ms": 133.68867700046394,
+        "val_exit": 0,
+        "val_stdout": "",
+        "val_stderr": "",
+        "val_shape": [
+          320,
+          128,
+          128
+        ],
+        "val_dtype": "uint8",
+        "val_unique": [
+          0,
+          1
+        ],
+        "val_dice": 0.6677028532571574,
+        "val_sha": "a728e3b0b75c551253cbbeddd1fcf78cc849f57b1df6c22da889f45dde5f4f52",
+        "public_times_ms": [
+          139.07451900013257,
+          139.32364100037375,
+          136.2397430002602,
+          137.28084899958048,
+          137.29639899975155,
+          139.21238999864727
+        ],
+        "public_mean6_ms": 138.0712568331243,
+        "public_median6_ms": 138.18545899994206,
+        "public_hashes": [
+          "0f3857f6dcbf05a2185edc3d90b959f63c5c479309dbf74376f19f911af30006",
+          "0f3857f6dcbf05a2185edc3d90b959f63c5c479309dbf74376f19f911af30006",
+          "0f3857f6dcbf05a2185edc3d90b959f63c5c479309dbf74376f19f911af30006",
+          "0f3857f6dcbf05a2185edc3d90b959f63c5c479309dbf74376f19f911af30006",
+          "0f3857f6dcbf05a2185edc3d90b959f63c5c479309dbf74376f19f911af30006",
+          "0f3857f6dcbf05a2185edc3d90b959f63c5c479309dbf74376f19f911af30006"
+        ],
+        "public_same_mask": true,
+        "public_shape": [
+          400,
+          128,
+          128
+        ],
+        "public_dtype": "uint8",
+        "public_sha": "0f3857f6dcbf05a2185edc3d90b959f63c5c479309dbf74376f19f911af30006"
+      },
+      "removed_built_files": [
+        "lib/libearly_host.so",
+        "lib/libhsa_engine.so",
+        "lib/libinput_overlap.so",
+        "lib/libpra4swpu_unet.so",
+        "lib/libprepare_cpu.so",
+        "lib/libqueue_prefault.so",
+        "lib/model.hsaco"
+      ],
+      "artifacts_source": {
+        "lib/libhsa_engine.so": "2326982e3b8fed4bbc36f914238994972e5b673b8638b09788a5048cfbf5d946",
+        "lib/libinput_overlap.so": "25cb51e3aba32ff79c910f0283a1511111c579568b25d2b32394913a6bee79f5",
+        "lib/libprepare_cpu.so": "bc4ab53bf3f52b8aef205e577d773bc68a9ce640e46562397943c36a31004bf7",
+        "lib/libqueue_prefault.so": "ea9368749b54dcba9f9de52c4af1827a097f1fc8a6c85fe84803716b6c862c46",
+        "lib/model.hsaco": "e7cddbcd999907d82b7b6f93d7ec9be898d392ca6daffef7ba6f6787ec1133d6",
+        "weights/export.py": "646c9be4e1e6337241ae4f45f997fd5a3046bf9aa951870ed36b53f3f70041cf",
+        "weights/model.bin": "31834a35217b34ef166413a662702a5360438f7f421e597018e11773c48233a5"
+      },
+      "source_matches_original_artifacts": false,
+      "source": {
+        "variant": "src",
+        "package": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/early_chain/work/hsa-system-direct/src/submission",
+        "val_ms": 138.78003800164151,
+        "val_exit": 0,
+        "val_stdout": "",
+        "val_stderr": "",
+        "val_shape": [
+          320,
+          128,
+          128
+        ],
+        "val_dtype": "uint8",
+        "val_unique": [
+          0,
+          1
+        ],
+        "val_dice": 0.6677028532571574,
+        "val_sha": "a728e3b0b75c551253cbbeddd1fcf78cc849f57b1df6c22da889f45dde5f4f52",
+        "public_times_ms": [
+          137.44318999852112,
+          135.83133999964048,
+          136.72796600076254,
+          139.40471100067953,
+          137.11356699968746,
+          135.87354000082996
+        ],
+        "public_mean6_ms": 137.06571900002018,
+        "public_median6_ms": 136.920766500225,
+        "public_hashes": [
+          "0f3857f6dcbf05a2185edc3d90b959f63c5c479309dbf74376f19f911af30006",
+          "0f3857f6dcbf05a2185edc3d90b959f63c5c479309dbf74376f19f911af30006",
+          "0f3857f6dcbf05a2185edc3d90b959f63c5c479309dbf74376f19f911af30006",
+          "0f3857f6dcbf05a2185edc3d90b959f63c5c479309dbf74376f19f911af30006",
+          "0f3857f6dcbf05a2185edc3d90b959f63c5c479309dbf74376f19f911af30006",
+          "0f3857f6dcbf05a2185edc3d90b959f63c5c479309dbf74376f19f911af30006"
+        ],
+        "public_same_mask": true,
+        "public_shape": [
+          400,
+          128,
+          128
+        ],
+        "public_dtype": "uint8",
+        "public_sha": "0f3857f6dcbf05a2185edc3d90b959f63c5c479309dbf74376f19f911af30006"
+      },
+      "mask_equal": {
+        "val": true,
+        "public": true
+      }
+    },
+    "under100-full": {
+      "tag": "under100-full",
+      "zip": "[REMOTE_WORK_ROOT]/experiments/under100_20261125/retained/full-direct.zip",
+      "zip_sha256": "3007302f3551704d9679806e08b156c04df4311395a3663001acacf7b037bfb9",
+      "note": "Nov25 full model; lightweight prepare + merged queue helper",
+      "variants": [
+        "orig",
+        "src"
+      ],
+      "build_steps": [
+        [
+          "bash",
+          "csrc/build.sh",
+          "gfx936"
+        ],
+        [
+          "bash",
+          "csrc/native/extract_gpu.sh"
+        ],
+        [
+          "bash",
+          "csrc/build_under100.sh"
+        ]
+      ],
+      "patch": null,
+      "build_ok": true,
+      "error": null,
+      "model_sha256": {
+        "weights/export.py": "646c9be4e1e6337241ae4f45f997fd5a3046bf9aa951870ed36b53f3f70041cf",
+        "weights/model.bin": "31834a35217b34ef166413a662702a5360438f7f421e597018e11773c48233a5"
+      },
+      "artifacts_original": {
+        "lib/libearly_host.so": "5fab7d4070c2fabfb7e070a07e83ad7e1182b18f6e059fdff3cb3f29584451f7",
+        "lib/libhsa_engine.so": "383eb4fcd16fe878063f5b818646c187ae4bd8ca0a489282270ecf6164cf2670",
+        "lib/libinput_overlap.so": "4cda6d90bd50edd11a5fee19c3312a6663b18c6a2d9911ab62f977627313216b",
+        "lib/libpra4swpu_unet.so": "3cb6de084be9201bc0dc9ac575297a77a1452d2e9a769b5ec6d218bf3b043f1d",
+        "lib/libprepare_cpu.so": "f62c1ab2dfec4204721539a90d842d5e5104f1acea3750f69259cfd9ef6eed0b",
+        "lib/libqueue_prefault.so": "ea9368749b54dcba9f9de52c4af1827a097f1fc8a6c85fe84803716b6c862c46",
+        "lib/model.hsaco": "e7cddbcd999907d82b7b6f93d7ec9be898d392ca6daffef7ba6f6787ec1133d6",
+        "weights/export.py": "646c9be4e1e6337241ae4f45f997fd5a3046bf9aa951870ed36b53f3f70041cf",
+        "weights/model.bin": "31834a35217b34ef166413a662702a5360438f7f421e597018e11773c48233a5"
+      },
+      "original": {
+        "variant": "orig",
+        "package": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/early_chain/work/under100-full/orig/submission",
+        "val_ms": 123.14453500039235,
+        "val_exit": 0,
+        "val_stdout": "",
+        "val_stderr": "",
+        "val_shape": [
+          320,
+          128,
+          128
+        ],
+        "val_dtype": "uint8",
+        "val_unique": [
+          0,
+          1
+        ],
+        "val_dice": 0.6677028532571574,
+        "val_sha": "a728e3b0b75c551253cbbeddd1fcf78cc849f57b1df6c22da889f45dde5f4f52",
+        "public_times_ms": [
+          124.53796400041028,
+          121.74555700039491,
+          122.80663400088088,
+          121.01105299916526,
+          120.88936200052558,
+          121.12653399890405
+        ],
+        "public_mean6_ms": 122.01951733338016,
+        "public_median6_ms": 121.43604549964948,
+        "public_hashes": [
+          "0f3857f6dcbf05a2185edc3d90b959f63c5c479309dbf74376f19f911af30006",
+          "0f3857f6dcbf05a2185edc3d90b959f63c5c479309dbf74376f19f911af30006",
+          "0f3857f6dcbf05a2185edc3d90b959f63c5c479309dbf74376f19f911af30006",
+          "0f3857f6dcbf05a2185edc3d90b959f63c5c479309dbf74376f19f911af30006",
+          "0f3857f6dcbf05a2185edc3d90b959f63c5c479309dbf74376f19f911af30006",
+          "0f3857f6dcbf05a2185edc3d90b959f63c5c479309dbf74376f19f911af30006"
+        ],
+        "public_same_mask": true,
+        "public_shape": [
+          400,
+          128,
+          128
+        ],
+        "public_dtype": "uint8",
+        "public_sha": "0f3857f6dcbf05a2185edc3d90b959f63c5c479309dbf74376f19f911af30006"
+      },
+      "removed_built_files": [
+        "lib/libearly_host.so",
+        "lib/libhsa_engine.so",
+        "lib/libinput_overlap.so",
+        "lib/libpra4swpu_unet.so",
+        "lib/libprepare_cpu.so",
+        "lib/libqueue_prefault.so",
+        "lib/model.hsaco"
+      ],
+      "artifacts_source": {
+        "lib/libhsa_engine.so": "383eb4fcd16fe878063f5b818646c187ae4bd8ca0a489282270ecf6164cf2670",
+        "lib/libinput_overlap.so": "25cb51e3aba32ff79c910f0283a1511111c579568b25d2b32394913a6bee79f5",
+        "lib/libprepare_cpu.so": "f62c1ab2dfec4204721539a90d842d5e5104f1acea3750f69259cfd9ef6eed0b",
+        "lib/model.hsaco": "e7cddbcd999907d82b7b6f93d7ec9be898d392ca6daffef7ba6f6787ec1133d6",
+        "weights/export.py": "646c9be4e1e6337241ae4f45f997fd5a3046bf9aa951870ed36b53f3f70041cf",
+        "weights/model.bin": "31834a35217b34ef166413a662702a5360438f7f421e597018e11773c48233a5"
+      },
+      "source_matches_original_artifacts": false,
+      "source": {
+        "variant": "src",
+        "package": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/early_chain/work/under100-full/src/submission",
+        "val_ms": 125.53497900080401,
+        "val_exit": 0,
+        "val_stdout": "",
+        "val_stderr": "",
+        "val_shape": [
+          320,
+          128,
+          128
+        ],
+        "val_dtype": "uint8",
+        "val_unique": [
+          0,
+          1
+        ],
+        "val_dice": 0.6677028532571574,
+        "val_sha": "a728e3b0b75c551253cbbeddd1fcf78cc849f57b1df6c22da889f45dde5f4f52",
+        "public_times_ms": [
+          123.10841599901323,
+          124.06994100092561,
+          121.13781300104165,
+          327.41585899930215,
+          122.40585099971213,
+          122.55552199894737
+        ],
+        "public_mean6_ms": 156.78223366649036,
+        "public_median6_ms": 122.8319689989803,
+        "public_hashes": [
+          "0f3857f6dcbf05a2185edc3d90b959f63c5c479309dbf74376f19f911af30006",
+          "0f3857f6dcbf05a2185edc3d90b959f63c5c479309dbf74376f19f911af30006",
+          "0f3857f6dcbf05a2185edc3d90b959f63c5c479309dbf74376f19f911af30006",
+          "0f3857f6dcbf05a2185edc3d90b959f63c5c479309dbf74376f19f911af30006",
+          "0f3857f6dcbf05a2185edc3d90b959f63c5c479309dbf74376f19f911af30006",
+          "0f3857f6dcbf05a2185edc3d90b959f63c5c479309dbf74376f19f911af30006"
+        ],
+        "public_same_mask": true,
+        "public_shape": [
+          400,
+          128,
+          128
+        ],
+        "public_dtype": "uint8",
+        "public_sha": "0f3857f6dcbf05a2185edc3d90b959f63c5c479309dbf74376f19f911af30006"
+      },
+      "mask_equal": {
+        "val": true,
+        "public": true
+      }
+    },
+    "under100-small17": {
+      "tag": "under100-small17",
+      "zip": "[REMOTE_WORK_ROOT]/experiments/under100_20261125/retained/small17-direct.zip",
+      "zip_sha256": "39a243b68d8dec5b9e6fc661ad6992c45be11c1a5cc75344068319a2b8e38077",
+      "note": "Nov25 16.8万 parameter student; 99.723 ms in report",
+      "variants": [
+        "orig",
+        "src"
+      ],
+      "build_steps": [
+        [
+          "bash",
+          "csrc/build.sh",
+          "gfx936"
+        ],
+        [
+          "bash",
+          "csrc/native/extract_gpu.sh"
+        ],
+        [
+          "bash",
+          "csrc/build_under100.sh"
+        ]
+      ],
+      "patch": null,
+      "build_ok": true,
+      "error": null,
+      "model_sha256": {
+        "weights/export.py": "646c9be4e1e6337241ae4f45f997fd5a3046bf9aa951870ed36b53f3f70041cf",
+        "weights/model.bin": "0e2889ae09527067751931fc87941f7fe2624c4b800d85e385a32f090a1b0df9"
+      },
+      "artifacts_original": {
+        "lib/libearly_host.so": "5fab7d4070c2fabfb7e070a07e83ad7e1182b18f6e059fdff3cb3f29584451f7",
+        "lib/libhsa_engine.so": "e69f28ee8917efc3dd1fdabdc2a217ec31273c66fae7d3171e8828ced25b7c9e",
+        "lib/libinput_overlap.so": "8d6d7d32492091f0135ce1a4dca736d2b8670d37f11b27aaac6e7d4f059c78d7",
+        "lib/libpra4swpu_unet.so": "3cb6de084be9201bc0dc9ac575297a77a1452d2e9a769b5ec6d218bf3b043f1d",
+        "lib/libprepare_cpu.so": "de5a319aee6b415f2fdb8a0926ce3e3338aed22d7d8281cf76f25ab469bbaa68",
+        "lib/libqueue_prefault.so": "ea9368749b54dcba9f9de52c4af1827a097f1fc8a6c85fe84803716b6c862c46",
+        "lib/model.hsaco": "f54184d80e84ea3a82660a6379d1944723b1fe04f23a8e9dadff71cee1dab62a",
+        "weights/export.py": "646c9be4e1e6337241ae4f45f997fd5a3046bf9aa951870ed36b53f3f70041cf",
+        "weights/model.bin": "0e2889ae09527067751931fc87941f7fe2624c4b800d85e385a32f090a1b0df9"
+      },
+      "original": {
+        "variant": "orig",
+        "package": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/early_chain/work/under100-small17/orig/submission",
+        "val_ms": 119.58666499958781,
+        "val_exit": 0,
+        "val_stdout": "",
+        "val_stderr": "",
+        "val_shape": [
+          320,
+          128,
+          128
+        ],
+        "val_dtype": "uint8",
+        "val_unique": [
+          0,
+          1
+        ],
+        "val_dice": 0.6610382720727548,
+        "val_sha": "a4e193556d0be7c9198a86e8f8a19fb952ad970766811daded7900d1d7168799",
+        "public_times_ms": [
+          114.88742700021248,
+          115.40366000008362,
+          114.93363699992187,
+          116.11563400037994,
+          113.3469079995848,
+          115.54273000001558
+        ],
+        "public_mean6_ms": 115.03833266669972,
+        "public_median6_ms": 115.16864850000275,
+        "public_hashes": [
+          "dd38cf817a9536789d465b8641b59f6076e63a509946a8824828fb21e53678cd",
+          "dd38cf817a9536789d465b8641b59f6076e63a509946a8824828fb21e53678cd",
+          "dd38cf817a9536789d465b8641b59f6076e63a509946a8824828fb21e53678cd",
+          "dd38cf817a9536789d465b8641b59f6076e63a509946a8824828fb21e53678cd",
+          "dd38cf817a9536789d465b8641b59f6076e63a509946a8824828fb21e53678cd",
+          "dd38cf817a9536789d465b8641b59f6076e63a509946a8824828fb21e53678cd"
+        ],
+        "public_same_mask": true,
+        "public_shape": [
+          400,
+          128,
+          128
+        ],
+        "public_dtype": "uint8",
+        "public_sha": "dd38cf817a9536789d465b8641b59f6076e63a509946a8824828fb21e53678cd"
+      },
+      "removed_built_files": [
+        "lib/libearly_host.so",
+        "lib/libhsa_engine.so",
+        "lib/libinput_overlap.so",
+        "lib/libpra4swpu_unet.so",
+        "lib/libprepare_cpu.so",
+        "lib/libqueue_prefault.so",
+        "lib/model.hsaco"
+      ],
+      "artifacts_source": {
+        "lib/libhsa_engine.so": "e69f28ee8917efc3dd1fdabdc2a217ec31273c66fae7d3171e8828ced25b7c9e",
+        "lib/libinput_overlap.so": "8d6d7d32492091f0135ce1a4dca736d2b8670d37f11b27aaac6e7d4f059c78d7",
+        "lib/libprepare_cpu.so": "de5a319aee6b415f2fdb8a0926ce3e3338aed22d7d8281cf76f25ab469bbaa68",
+        "lib/model.hsaco": "f54184d80e84ea3a82660a6379d1944723b1fe04f23a8e9dadff71cee1dab62a",
+        "weights/export.py": "646c9be4e1e6337241ae4f45f997fd5a3046bf9aa951870ed36b53f3f70041cf",
+        "weights/model.bin": "0e2889ae09527067751931fc87941f7fe2624c4b800d85e385a32f090a1b0df9"
+      },
+      "source_matches_original_artifacts": false,
+      "source": {
+        "variant": "src",
+        "package": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/early_chain/work/under100-small17/src/submission",
+        "val_ms": 119.38933299825294,
+        "val_exit": 0,
+        "val_stdout": "",
+        "val_stderr": "",
+        "val_shape": [
+          320,
+          128,
+          128
+        ],
+        "val_dtype": "uint8",
+        "val_unique": [
+          0,
+          1
+        ],
+        "val_dice": 0.6610382720727548,
+        "val_sha": "a4e193556d0be7c9198a86e8f8a19fb952ad970766811daded7900d1d7168799",
+        "public_times_ms": [
+          114.36613399928319,
+          117.24157100070443,
+          113.74526000145124,
+          115.69647199939936,
+          116.60025700075494,
+          116.0290130010253
+        ],
+        "public_mean6_ms": 115.61311783376975,
+        "public_median6_ms": 115.86274250021233,
+        "public_hashes": [
+          "dd38cf817a9536789d465b8641b59f6076e63a509946a8824828fb21e53678cd",
+          "dd38cf817a9536789d465b8641b59f6076e63a509946a8824828fb21e53678cd",
+          "dd38cf817a9536789d465b8641b59f6076e63a509946a8824828fb21e53678cd",
+          "dd38cf817a9536789d465b8641b59f6076e63a509946a8824828fb21e53678cd",
+          "dd38cf817a9536789d465b8641b59f6076e63a509946a8824828fb21e53678cd",
+          "dd38cf817a9536789d465b8641b59f6076e63a509946a8824828fb21e53678cd"
+        ],
+        "public_same_mask": true,
+        "public_shape": [
+          400,
+          128,
+          128
+        ],
+        "public_dtype": "uint8",
+        "public_sha": "dd38cf817a9536789d465b8641b59f6076e63a509946a8824828fb21e53678cd"
+      },
+      "mask_equal": {
+        "val": true,
+        "public": true
+      }
+    },
+    "dec06-fast-small": {
+      "tag": "dec06-fast-small",
+      "zip": "[REMOTE_WORK_ROOT]/experiments/latency_20261201/dec06-fast-small.zip",
+      "zip_sha256": "2b506d6d036663699c13fcfd13f1b74227647164d8969abffcd2b0793f5c453d",
+      "note": "Dec06 fast small; report says combination small model 86.402 and simplified entry 82.000",
+      "variants": [
+        "orig",
+        "src"
+      ],
+      "build_steps": [
+        [
+          "bash",
+          "csrc/build.sh",
+          "gfx936"
+        ],
+        [
+          "bash",
+          "csrc/native/extract_gpu.sh"
+        ],
+        [
+          "bash",
+          "csrc/build_under100.sh"
+        ],
+        [
+          "bash",
+          "csrc/build_dec_entry.sh"
+        ]
+      ],
+      "patch": null,
+      "build_ok": true,
+      "error": null,
+      "model_sha256": {
+        "weights/export.py": "646c9be4e1e6337241ae4f45f997fd5a3046bf9aa951870ed36b53f3f70041cf",
+        "weights/model.bin": "0e2889ae09527067751931fc87941f7fe2624c4b800d85e385a32f090a1b0df9"
+      },
+      "artifacts_original": {
+        "_dec_entry.abi3.so": "41470e0f885eb4cfbc5851dc5646e8e64da92aa635a9c260ef347253d94abbbe",
+        "lib/libearly_host.so": "5fab7d4070c2fabfb7e070a07e83ad7e1182b18f6e059fdff3cb3f29584451f7",
+        "lib/libhsa_engine.so": "bdb4ccaa7369734a9e99e18b04f78f20630a0259c90352370d481dc4380b57ac",
+        "lib/libinput_overlap.so": "7b0913e222a1662c3f7070efd92c8c6197617c4e2037e66c03bb98cbaabf9957",
+        "lib/libpra4swpu_unet.so": "3cb6de084be9201bc0dc9ac575297a77a1452d2e9a769b5ec6d218bf3b043f1d",
+        "lib/libprepare_cpu.so": "7014d56ddafb5044154a5f56fa70bd580de58f82bd10aad409429d98a710fe8d",
+        "lib/libqueue_prefault.so": "ea9368749b54dcba9f9de52c4af1827a097f1fc8a6c85fe84803716b6c862c46",
+        "lib/model.hsaco": "efa90a58d54f5cbb4df4c0e2d25fbd9223b48c6969a104ae8a6b16323df62260",
+        "weights/export.py": "646c9be4e1e6337241ae4f45f997fd5a3046bf9aa951870ed36b53f3f70041cf",
+        "weights/model.bin": "0e2889ae09527067751931fc87941f7fe2624c4b800d85e385a32f090a1b0df9"
+      },
+      "original": {
+        "variant": "orig",
+        "package": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/early_chain/work/dec06-fast-small/orig/submission",
+        "val_ms": 102.35422299956554,
+        "val_exit": 0,
+        "val_stdout": "",
+        "val_stderr": "",
+        "val_shape": [
+          320,
+          128,
+          128
+        ],
+        "val_dtype": "uint8",
+        "val_unique": [
+          0,
+          1
+        ],
+        "val_dice": 0.6610382720727548,
+        "val_sha": "a4e193556d0be7c9198a86e8f8a19fb952ad970766811daded7900d1d7168799",
+        "public_times_ms": [
+          99.07031399961852,
+          98.43880999869725,
+          101.03580500071985,
+          100.88276400165341,
+          99.80853799970646,
+          100.17840000000433
+        ],
+        "public_mean6_ms": 99.90243850006664,
+        "public_median6_ms": 99.9934689998554,
+        "public_hashes": [
+          "dd38cf817a9536789d465b8641b59f6076e63a509946a8824828fb21e53678cd",
+          "dd38cf817a9536789d465b8641b59f6076e63a509946a8824828fb21e53678cd",
+          "dd38cf817a9536789d465b8641b59f6076e63a509946a8824828fb21e53678cd",
+          "dd38cf817a9536789d465b8641b59f6076e63a509946a8824828fb21e53678cd",
+          "dd38cf817a9536789d465b8641b59f6076e63a509946a8824828fb21e53678cd",
+          "dd38cf817a9536789d465b8641b59f6076e63a509946a8824828fb21e53678cd"
+        ],
+        "public_same_mask": true,
+        "public_shape": [
+          400,
+          128,
+          128
+        ],
+        "public_dtype": "uint8",
+        "public_sha": "dd38cf817a9536789d465b8641b59f6076e63a509946a8824828fb21e53678cd"
+      },
+      "removed_built_files": [
+        "_dec_entry.abi3.so",
+        "lib/libearly_host.so",
+        "lib/libhsa_engine.so",
+        "lib/libinput_overlap.so",
+        "lib/libpra4swpu_unet.so",
+        "lib/libprepare_cpu.so",
+        "lib/libqueue_prefault.so",
+        "lib/model.hsaco"
+      ],
+      "artifacts_source": {
+        "_dec_entry.abi3.so": "41470e0f885eb4cfbc5851dc5646e8e64da92aa635a9c260ef347253d94abbbe",
+        "lib/libhsa_engine.so": "bdb4ccaa7369734a9e99e18b04f78f20630a0259c90352370d481dc4380b57ac",
+        "lib/libinput_overlap.so": "7b0913e222a1662c3f7070efd92c8c6197617c4e2037e66c03bb98cbaabf9957",
+        "lib/libprepare_cpu.so": "7014d56ddafb5044154a5f56fa70bd580de58f82bd10aad409429d98a710fe8d",
+        "lib/model.hsaco": "efa90a58d54f5cbb4df4c0e2d25fbd9223b48c6969a104ae8a6b16323df62260",
+        "weights/export.py": "646c9be4e1e6337241ae4f45f997fd5a3046bf9aa951870ed36b53f3f70041cf",
+        "weights/model.bin": "0e2889ae09527067751931fc87941f7fe2624c4b800d85e385a32f090a1b0df9"
+      },
+      "source_matches_original_artifacts": false,
+      "source": {
+        "variant": "src",
+        "package": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/early_chain/work/dec06-fast-small/src/submission",
+        "val_ms": 103.1007480014523,
+        "val_exit": 0,
+        "val_stdout": "",
+        "val_stderr": "",
+        "val_shape": [
+          320,
+          128,
+          128
+        ],
+        "val_dtype": "uint8",
+        "val_unique": [
+          0,
+          1
+        ],
+        "val_dice": 0.6610382720727548,
+        "val_sha": "a4e193556d0be7c9198a86e8f8a19fb952ad970766811daded7900d1d7168799",
+        "public_times_ms": [
+          100.32687100101612,
+          98.3549899992795,
+          97.55088500060083,
+          97.87013599998318,
+          97.56547500001034,
+          100.28570099893841
+        ],
+        "public_mean6_ms": 98.65900966663806,
+        "public_median6_ms": 98.11256299963134,
+        "public_hashes": [
+          "dd38cf817a9536789d465b8641b59f6076e63a509946a8824828fb21e53678cd",
+          "dd38cf817a9536789d465b8641b59f6076e63a509946a8824828fb21e53678cd",
+          "dd38cf817a9536789d465b8641b59f6076e63a509946a8824828fb21e53678cd",
+          "dd38cf817a9536789d465b8641b59f6076e63a509946a8824828fb21e53678cd",
+          "dd38cf817a9536789d465b8641b59f6076e63a509946a8824828fb21e53678cd",
+          "dd38cf817a9536789d465b8641b59f6076e63a509946a8824828fb21e53678cd"
+        ],
+        "public_same_mask": true,
+        "public_shape": [
+          400,
+          128,
+          128
+        ],
+        "public_dtype": "uint8",
+        "public_sha": "dd38cf817a9536789d465b8641b59f6076e63a509946a8824828fb21e53678cd"
+      },
+      "mask_equal": {
+        "val": true,
+        "public": true
+      }
+    }
+  }
+}

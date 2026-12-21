@@ -1,0 +1,35 @@
+{
+  "slurm_job_id": 1487130,
+  "validated_on": "2026-12-21",
+  "method": "remote .venv-dcu Python loaded each outputs/public_0.npy..public_2.npy and hashed mask.tobytes()",
+  "public_outputs": [
+    {
+      "file": "outputs/public_0.npy",
+      "shape": [400, 128, 128],
+      "dtype": "uint8",
+      "mask_bytes_sha256": "982c8512f8bb2ff8a6f909ea90c60f198c4b936ea08d6e2ca94079d3310b68f2"
+    },
+    {
+      "file": "outputs/public_1.npy",
+      "shape": [400, 128, 128],
+      "dtype": "uint8",
+      "mask_bytes_sha256": "982c8512f8bb2ff8a6f909ea90c60f198c4b936ea08d6e2ca94079d3310b68f2"
+    },
+    {
+      "file": "outputs/public_2.npy",
+      "shape": [400, 128, 128],
+      "dtype": "uint8",
+      "mask_bytes_sha256": "982c8512f8bb2ff8a6f909ea90c60f198c4b936ea08d6e2ca94079d3310b68f2"
+    }
+  ],
+  "expected_public_mask_bytes_sha256": "982c8512f8bb2ff8a6f909ea90c60f198c4b936ea08d6e2ca94079d3310b68f2",
+  "all_public_masks_match": true,
+  "val320": {
+    "shape": [320, 128, 128],
+    "dtype": "uint8",
+    "mask_bytes_sha256": "c51aae16e604d80370897c756fa2c2db0bde468c9cabef8e9fdb84e8644a10d3",
+    "dice": 0.7072117204372899,
+    "expected_dice": 0.7072117204372899
+  },
+  "note": "This check corrects the .npy file-byte hash mismatch in the raw cold_test_result.json; the raw result file is preserved unchanged."
+}

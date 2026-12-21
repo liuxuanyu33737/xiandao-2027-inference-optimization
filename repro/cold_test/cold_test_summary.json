@@ -1,0 +1,53 @@
+{
+  "test": "best-effort cold-start final candidate, public-400, three fresh Python processes",
+  "date": "2026-12-21",
+  "slurm_job_id": 1487130,
+  "node": "[NODE-037]",
+  "target_zip_sha256": "a0e345e212a686dcf25d558b71021c405f52cd67bb29f6093cb94123898d6d66",
+  "as_run_script_sha256": "04ab2fdac0ce3ac83e3f99131e987c9c5fb9382f16a2ace762fe73dcf9f796b9",
+  "slurm_script_sha256": "69104b6f62287483ee0edfd61afe7657d3b4027ff3b9035f11b34a66825b7255",
+  "cache": {
+    "scope": "extracted final package files + public400.npy only; Python/NumPy, system, DTK and GPU caches were not cleared",
+    "method": "os.sync() then os.posix_fadvise(POSIX_FADV_DONTNEED) per file",
+    "target_files": 94,
+    "target_bytes": 43204703,
+    "pages_before": 4203,
+    "pages_after": 0,
+    "cleared_to_zero": true
+  },
+  "timed_runs": [
+    {
+      "index": 1,
+      "ms": 147.80528099999998,
+      "exit_code": 0
+    },
+    {
+      "index": 2,
+      "ms": 44.146468,
+      "exit_code": 0
+    },
+    {
+      "index": 3,
+      "ms": 47.296551,
+      "exit_code": 0
+    }
+  ],
+  "mean3_ms": 79.74943333333333,
+  "last2_mean_ms": 45.721509499999996,
+  "public_mask_bytes_sha256": [
+    "982c8512f8bb2ff8a6f909ea90c60f198c4b936ea08d6e2ca94079d3310b68f2",
+    "982c8512f8bb2ff8a6f909ea90c60f198c4b936ea08d6e2ca94079d3310b68f2",
+    "982c8512f8bb2ff8a6f909ea90c60f198c4b936ea08d6e2ca94079d3310b68f2"
+  ],
+  "public_mask_expected_sha256": "982c8512f8bb2ff8a6f909ea90c60f198c4b936ea08d6e2ca94079d3310b68f2",
+  "val320_dice": 0.7072117204372899,
+  "val320_mask_bytes_sha256": "c51aae16e604d80370897c756fa2c2db0bde468c9cabef8e9fdb84e8644a10d3",
+  "raw_result_mismatch_note": "raw cold_test_result.json records public_mask_ok=false because the first driver version hashed the .npy file bytes (7306422f...) instead of the mask bytes; the mask bytes are identical to the expected hash. Independent mask-byte validation passed for all three runs.",
+  "is_official_score": false,
+  "limitations": [
+    "This is not a full-node or OS cold-cache run.",
+    "The first measurement includes cold application-file page cache, but not a cleared Python/DTK/GPU stack.",
+    "The 3-run mean is a diagnostic result; the historical three-node 47.395 ms record is unchanged and is not replaced by this test.",
+    "No hidden test set and no competition submission."
+  ]
+}

@@ -1,0 +1,1642 @@
+{
+  "task": "same-weight / same-package source replay",
+  "job": "1478333",
+  "val_path": "[REMOTE_WORK_ROOT]/repro/full_20261220/02_final_inference/val320.npy",
+  "val_order": "split.json val indices, contiguous copy",
+  "public_path": "[REMOTE_WORK_ROOT]/outputs/slurm-1144808/public400.npy",
+  "stages": {
+    "dec06-fast-small": {
+      "zip": "[REMOTE_WORK_ROOT]/experiments/latency_20261201/dec06-fast-small.zip",
+      "zip_sha256": "2b506d6d036663699c13fcfd13f1b74227647164d8969abffcd2b0793f5c453d",
+      "build_ok": true,
+      "measure_ok": true,
+      "build_steps": [
+        [
+          "bash",
+          "csrc/build.sh",
+          "gfx936"
+        ],
+        [
+          "bash",
+          "csrc/native/extract_gpu.sh"
+        ],
+        [
+          "bash",
+          "csrc/build_under100.sh"
+        ],
+        [
+          "bash",
+          "csrc/build_dec_entry.sh"
+        ]
+      ],
+      "removed_built_files": [
+        "_dec_entry.abi3.so",
+        "lib/libearly_host.so",
+        "lib/libhsa_engine.so",
+        "lib/libinput_overlap.so",
+        "lib/libpra4swpu_unet.so",
+        "lib/libprepare_cpu.so",
+        "lib/libqueue_prefault.so",
+        "lib/model.hsaco"
+      ],
+      "model_sha256": "0e2889ae09527067751931fc87941f7fe2624c4b800d85e385a32f090a1b0df9",
+      "artifacts_original": {
+        "_dec_entry.abi3.so": "41470e0f885eb4cfbc5851dc5646e8e64da92aa635a9c260ef347253d94abbbe",
+        "lib/libearly_host.so": "5fab7d4070c2fabfb7e070a07e83ad7e1182b18f6e059fdff3cb3f29584451f7",
+        "lib/libhsa_engine.so": "bdb4ccaa7369734a9e99e18b04f78f20630a0259c90352370d481dc4380b57ac",
+        "lib/libinput_overlap.so": "7b0913e222a1662c3f7070efd92c8c6197617c4e2037e66c03bb98cbaabf9957",
+        "lib/libpra4swpu_unet.so": "3cb6de084be9201bc0dc9ac575297a77a1452d2e9a769b5ec6d218bf3b043f1d",
+        "lib/libprepare_cpu.so": "7014d56ddafb5044154a5f56fa70bd580de58f82bd10aad409429d98a710fe8d",
+        "lib/libqueue_prefault.so": "ea9368749b54dcba9f9de52c4af1827a097f1fc8a6c85fe84803716b6c862c46",
+        "lib/model.hsaco": "efa90a58d54f5cbb4df4c0e2d25fbd9223b48c6969a104ae8a6b16323df62260",
+        "weights/model.bin": "0e2889ae09527067751931fc87941f7fe2624c4b800d85e385a32f090a1b0df9"
+      },
+      "artifacts_source": {
+        "_dec_entry.abi3.so": "41470e0f885eb4cfbc5851dc5646e8e64da92aa635a9c260ef347253d94abbbe",
+        "lib/libhsa_engine.so": "bdb4ccaa7369734a9e99e18b04f78f20630a0259c90352370d481dc4380b57ac",
+        "lib/libinput_overlap.so": "7b0913e222a1662c3f7070efd92c8c6197617c4e2037e66c03bb98cbaabf9957",
+        "lib/libprepare_cpu.so": "7014d56ddafb5044154a5f56fa70bd580de58f82bd10aad409429d98a710fe8d",
+        "lib/model.hsaco": "efa90a58d54f5cbb4df4c0e2d25fbd9223b48c6969a104ae8a6b16323df62260",
+        "weights/model.bin": "0e2889ae09527067751931fc87941f7fe2624c4b800d85e385a32f090a1b0df9"
+      },
+      "source_matches_original_artifacts": false,
+      "original": {
+        "package": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/stages/dec06-fast-small/orig/submission",
+        "val_shape": [
+          320,
+          128,
+          128
+        ],
+        "val_dtype": "uint8",
+        "val_dice": 0.7219459713336228,
+        "val_ms": 189.323444,
+        "public_shape": [
+          400,
+          128,
+          128
+        ],
+        "public_dtype": "uint8",
+        "public_times_ms": [
+          84.838989,
+          84.92564899999999,
+          88.825876,
+          89.041266,
+          83.00452,
+          85.829712
+        ],
+        "public_mean3_ms": 86.196838,
+        "public_mean6_ms": 86.07766866666667,
+        "public_median6_ms": 85.3776805,
+        "public_hashes": [
+          "dd38cf817a9536789d465b8641b59f6076e63a509946a8824828fb21e53678cd",
+          "dd38cf817a9536789d465b8641b59f6076e63a509946a8824828fb21e53678cd",
+          "dd38cf817a9536789d465b8641b59f6076e63a509946a8824828fb21e53678cd",
+          "dd38cf817a9536789d465b8641b59f6076e63a509946a8824828fb21e53678cd",
+          "dd38cf817a9536789d465b8641b59f6076e63a509946a8824828fb21e53678cd",
+          "dd38cf817a9536789d465b8641b59f6076e63a509946a8824828fb21e53678cd"
+        ],
+        "public_same_mask": true
+      },
+      "source": {
+        "package": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/stages/dec06-fast-small/src/submission",
+        "val_shape": [
+          320,
+          128,
+          128
+        ],
+        "val_dtype": "uint8",
+        "val_dice": 0.7219459713336228,
+        "val_ms": 98.414358,
+        "public_shape": [
+          400,
+          128,
+          128
+        ],
+        "public_dtype": "uint8",
+        "public_times_ms": [
+          87.59062999999999,
+          83.49408299999999,
+          91.716529,
+          89.994641,
+          88.75929599999999,
+          84.095655
+        ],
+        "public_mean3_ms": 87.60041399999999,
+        "public_mean6_ms": 87.60847233333332,
+        "public_median6_ms": 88.17496299999999,
+        "public_hashes": [
+          "dd38cf817a9536789d465b8641b59f6076e63a509946a8824828fb21e53678cd",
+          "dd38cf817a9536789d465b8641b59f6076e63a509946a8824828fb21e53678cd",
+          "dd38cf817a9536789d465b8641b59f6076e63a509946a8824828fb21e53678cd",
+          "dd38cf817a9536789d465b8641b59f6076e63a509946a8824828fb21e53678cd",
+          "dd38cf817a9536789d465b8641b59f6076e63a509946a8824828fb21e53678cd",
+          "dd38cf817a9536789d465b8641b59f6076e63a509946a8824828fb21e53678cd"
+        ],
+        "public_same_mask": true
+      },
+      "mask_equal_val": true,
+      "mask_equal_public": true,
+      "note": "dec06 requires build.sh -> native/extract_gpu.sh -> csrc/build_under100.sh -> build_dec_entry.sh"
+    },
+    "thunk-fast-small": {
+      "zip": "[REMOTE_WORK_ROOT]/experiments/latency_20261201/thunk-fast-small.zip",
+      "zip_sha256": "580b881761f18cf5f63baa6f4a99613f8e6b7c44ae655ee84ea323121f0b26ab",
+      "build_ok": true,
+      "measure_ok": true,
+      "build_steps": [
+        [
+          "bash",
+          "csrc/build_gpu_transfer.sh"
+        ],
+        [
+          "bash",
+          "csrc/build_thunk.sh"
+        ],
+        [
+          "bash",
+          "csrc/build_reference.sh"
+        ],
+        [
+          "bash",
+          "csrc/build_dec_entry.sh"
+        ]
+      ],
+      "removed_built_files": [
+        "_dec_entry.abi3.so",
+        "lib/libearly_host.so",
+        "lib/libhsa_engine.so",
+        "lib/libhsa_reference.so",
+        "lib/libinput_overlap.so",
+        "lib/libpra4swpu_unet.so",
+        "lib/libprepare_cpu.so",
+        "lib/libqueue_prefault.so",
+        "lib/transfer.hsaco"
+      ],
+      "model_sha256": "0e2889ae09527067751931fc87941f7fe2624c4b800d85e385a32f090a1b0df9",
+      "artifacts_original": {
+        "_dec_entry.abi3.so": "1c66db263a33a51c65dcfcf2073c8f32bcddc0ddd9a8bf42c2d91b0e327541a5",
+        "lib/libearly_host.so": "5fab7d4070c2fabfb7e070a07e83ad7e1182b18f6e059fdff3cb3f29584451f7",
+        "lib/libhsa_engine.so": "eac798044a227e9ca7c533034b3eec29a42cfb2cd302afaaf04a8aeb4232f3b9",
+        "lib/libhsa_reference.so": "9f80cc0b41926e8b6906a03d35bd0645497391a155b3fae99c231b70df6363b3",
+        "lib/libinput_overlap.so": "7b0913e222a1662c3f7070efd92c8c6197617c4e2037e66c03bb98cbaabf9957",
+        "lib/libpra4swpu_unet.so": "3cb6de084be9201bc0dc9ac575297a77a1452d2e9a769b5ec6d218bf3b043f1d",
+        "lib/libprepare_cpu.so": "93c3a5f4cb0720a75a6e956fa55bc29ce8f0a074ac2556fec3147c6222c0f585",
+        "lib/libqueue_prefault.so": "ea9368749b54dcba9f9de52c4af1827a097f1fc8a6c85fe84803716b6c862c46",
+        "lib/model.hsaco": "efa90a58d54f5cbb4df4c0e2d25fbd9223b48c6969a104ae8a6b16323df62260",
+        "lib/transfer.hsaco": "1a2d1aa8180a9b176cf549b83f3711260902a4f17120e4440f0a34d9a0cd7688",
+        "weights/model.bin": "0e2889ae09527067751931fc87941f7fe2624c4b800d85e385a32f090a1b0df9"
+      },
+      "artifacts_source": {
+        "_dec_entry.abi3.so": "aba740118214afa0dca566f44415855df2e2a7ff110ecc623af9be4741c1277c",
+        "lib/libhsa_engine.so": "eac798044a227e9ca7c533034b3eec29a42cfb2cd302afaaf04a8aeb4232f3b9",
+        "lib/libhsa_reference.so": "9f80cc0b41926e8b6906a03d35bd0645497391a155b3fae99c231b70df6363b3",
+        "lib/libprepare_cpu.so": "93c3a5f4cb0720a75a6e956fa55bc29ce8f0a074ac2556fec3147c6222c0f585",
+        "lib/model.hsaco": "efa90a58d54f5cbb4df4c0e2d25fbd9223b48c6969a104ae8a6b16323df62260",
+        "lib/transfer.hsaco": "1a2d1aa8180a9b176cf549b83f3711260902a4f17120e4440f0a34d9a0cd7688",
+        "weights/model.bin": "0e2889ae09527067751931fc87941f7fe2624c4b800d85e385a32f090a1b0df9"
+      },
+      "source_matches_original_artifacts": false,
+      "original": {
+        "package": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/stages/thunk-fast-small/orig/submission",
+        "val_shape": [
+          320,
+          128,
+          128
+        ],
+        "val_dtype": "uint8",
+        "val_dice": 0.7219459713336228,
+        "val_ms": 62.06874,
+        "public_shape": [
+          400,
+          128,
+          128
+        ],
+        "public_dtype": "uint8",
+        "public_times_ms": [
+          60.767824999999995,
+          61.005745999999995,
+          62.174481,
+          62.173041,
+          59.317488,
+          59.664449999999995
+        ],
+        "public_mean3_ms": 61.31601733333333,
+        "public_mean6_ms": 60.850505166666665,
+        "public_median6_ms": 60.886785499999995,
+        "public_hashes": [
+          "dd38cf817a9536789d465b8641b59f6076e63a509946a8824828fb21e53678cd",
+          "dd38cf817a9536789d465b8641b59f6076e63a509946a8824828fb21e53678cd",
+          "dd38cf817a9536789d465b8641b59f6076e63a509946a8824828fb21e53678cd",
+          "dd38cf817a9536789d465b8641b59f6076e63a509946a8824828fb21e53678cd",
+          "dd38cf817a9536789d465b8641b59f6076e63a509946a8824828fb21e53678cd",
+          "dd38cf817a9536789d465b8641b59f6076e63a509946a8824828fb21e53678cd"
+        ],
+        "public_same_mask": true
+      },
+      "source": {
+        "package": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/stages/thunk-fast-small/src/submission",
+        "val_shape": [
+          320,
+          128,
+          128
+        ],
+        "val_dtype": "uint8",
+        "val_dice": 0.7219459713336228,
+        "val_ms": 66.210579,
+        "public_shape": [
+          400,
+          128,
+          128
+        ],
+        "public_dtype": "uint8",
+        "public_times_ms": [
+          61.88218,
+          61.640978,
+          60.599644,
+          62.208800999999994,
+          60.154802,
+          59.507059
+        ],
+        "public_mean3_ms": 61.37426733333333,
+        "public_mean6_ms": 60.99891066666667,
+        "public_median6_ms": 61.120311,
+        "public_hashes": [
+          "dd38cf817a9536789d465b8641b59f6076e63a509946a8824828fb21e53678cd",
+          "dd38cf817a9536789d465b8641b59f6076e63a509946a8824828fb21e53678cd",
+          "dd38cf817a9536789d465b8641b59f6076e63a509946a8824828fb21e53678cd",
+          "dd38cf817a9536789d465b8641b59f6076e63a509946a8824828fb21e53678cd",
+          "dd38cf817a9536789d465b8641b59f6076e63a509946a8824828fb21e53678cd",
+          "dd38cf817a9536789d465b8641b59f6076e63a509946a8824828fb21e53678cd"
+        ],
+        "public_same_mask": true
+      },
+      "mask_equal_val": true,
+      "mask_equal_public": true
+    },
+    "thunk-fast-next": {
+      "zip": "[REMOTE_WORK_ROOT]/experiments/latency_20261201/thunk-fast-next.zip",
+      "zip_sha256": "9ae0488bb9a10ffa189f8b7d474570bf97584157dbe7575a88ad8abd3fd408c4",
+      "build_ok": true,
+      "measure_ok": true,
+      "build_steps": [
+        [
+          "bash",
+          "csrc/build_model_features.sh"
+        ],
+        [
+          "bash",
+          "csrc/build_gpu_transfer.sh"
+        ],
+        [
+          "bash",
+          "csrc/build_head_project.sh"
+        ],
+        [
+          "bash",
+          "csrc/build_reference_gpu.sh"
+        ],
+        [
+          "bash",
+          "csrc/build_thunk.sh"
+        ],
+        [
+          "bash",
+          "csrc/build_reference.sh"
+        ],
+        [
+          "bash",
+          "csrc/build_worker.sh"
+        ]
+      ],
+      "removed_built_files": [
+        "_dec_entry.abi3.so",
+        "bin/infer_worker",
+        "lib/head_project.hsaco",
+        "lib/libearly_host.so",
+        "lib/libhsa_engine.so",
+        "lib/libhsa_reference.so",
+        "lib/libinput_overlap.so",
+        "lib/libpra4swpu_unet.so",
+        "lib/libprepare_cpu.so",
+        "lib/libqueue_prefault.so",
+        "lib/model.hsaco",
+        "lib/model_reference.hsaco",
+        "lib/transfer.hsaco"
+      ],
+      "model_sha256": "0e2889ae09527067751931fc87941f7fe2624c4b800d85e385a32f090a1b0df9",
+      "artifacts_original": {
+        "_dec_entry.abi3.so": "2a85c60715ba5b7c1b8864866d20ae2451d2a7119102af3d5da8045f358ca7d1",
+        "bin/infer_worker": "39666aabe8ab8424b4cee3b21ffddc0634a60d10a9cabd90528e4a97cfc1826f",
+        "lib/head_project.hsaco": "c170a6e1a91313f6c3e59c1d401741454f21a0f7af2c20880b5bba68a743edcc",
+        "lib/libearly_host.so": "5fab7d4070c2fabfb7e070a07e83ad7e1182b18f6e059fdff3cb3f29584451f7",
+        "lib/libhsa_engine.so": "3ac0268a32002f6d8a365bbff76f2c64b547ccb65c8ad8291ba0a749479e5eac",
+        "lib/libhsa_reference.so": "4870e2283d323b3797bd6add71c45e64e54d43992522f6b8789142ada95901c2",
+        "lib/libinput_overlap.so": "7b0913e222a1662c3f7070efd92c8c6197617c4e2037e66c03bb98cbaabf9957",
+        "lib/libpra4swpu_unet.so": "3cb6de084be9201bc0dc9ac575297a77a1452d2e9a769b5ec6d218bf3b043f1d",
+        "lib/libprepare_cpu.so": "87ed8dde89cbac7b29a1ae7f9061510cdffaaf8f2efdb66f6a51b5976b13fc55",
+        "lib/libqueue_prefault.so": "ea9368749b54dcba9f9de52c4af1827a097f1fc8a6c85fe84803716b6c862c46",
+        "lib/model.hsaco": "8ed2dcd914089cce6ad896dcc189a01f8dc7cb9dd54ff6e2604a74afaf52c167",
+        "lib/model_reference.hsaco": "353f71b8a4926b88b094f0b5b04f1839c33f64acd969b9bea0d3f6623c058d81",
+        "lib/transfer.hsaco": "1a2d1aa8180a9b176cf549b83f3711260902a4f17120e4440f0a34d9a0cd7688",
+        "weights/model.bin": "0e2889ae09527067751931fc87941f7fe2624c4b800d85e385a32f090a1b0df9"
+      },
+      "artifacts_source": {
+        "_dec_entry.abi3.so": "494e077e7e3f78db5c8404d63789be7cd0c32f4dc1dcfb9eb11ec841614e86dd",
+        "bin/infer_worker": "39666aabe8ab8424b4cee3b21ffddc0634a60d10a9cabd90528e4a97cfc1826f",
+        "lib/head_project.hsaco": "c170a6e1a91313f6c3e59c1d401741454f21a0f7af2c20880b5bba68a743edcc",
+        "lib/libhsa_engine.so": "3ac0268a32002f6d8a365bbff76f2c64b547ccb65c8ad8291ba0a749479e5eac",
+        "lib/libhsa_reference.so": "4870e2283d323b3797bd6add71c45e64e54d43992522f6b8789142ada95901c2",
+        "lib/libprepare_cpu.so": "87ed8dde89cbac7b29a1ae7f9061510cdffaaf8f2efdb66f6a51b5976b13fc55",
+        "lib/model.hsaco": "8ed2dcd914089cce6ad896dcc189a01f8dc7cb9dd54ff6e2604a74afaf52c167",
+        "lib/model_reference.hsaco": "353f71b8a4926b88b094f0b5b04f1839c33f64acd969b9bea0d3f6623c058d81",
+        "lib/transfer.hsaco": "1a2d1aa8180a9b176cf549b83f3711260902a4f17120e4440f0a34d9a0cd7688",
+        "weights/model.bin": "0e2889ae09527067751931fc87941f7fe2624c4b800d85e385a32f090a1b0df9"
+      },
+      "source_matches_original_artifacts": false,
+      "original": {
+        "package": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/stages/thunk-fast-next/orig/submission",
+        "val_shape": [
+          320,
+          128,
+          128
+        ],
+        "val_dtype": "uint8",
+        "val_dice": 0.7219274555369563,
+        "val_ms": 55.999454,
+        "public_shape": [
+          400,
+          128,
+          128
+        ],
+        "public_dtype": "uint8",
+        "public_times_ms": [
+          50.39449,
+          50.56225,
+          48.678751999999996,
+          50.195749,
+          49.524846,
+          49.659337
+        ],
+        "public_mean3_ms": 49.878497333333335,
+        "public_mean6_ms": 49.835904,
+        "public_median6_ms": 49.927543,
+        "public_hashes": [
+          "c893ab369c7129b747fae83968bcd48ccb9d761bcdae389305761c3cd55c228d",
+          "c893ab369c7129b747fae83968bcd48ccb9d761bcdae389305761c3cd55c228d",
+          "c893ab369c7129b747fae83968bcd48ccb9d761bcdae389305761c3cd55c228d",
+          "c893ab369c7129b747fae83968bcd48ccb9d761bcdae389305761c3cd55c228d",
+          "c893ab369c7129b747fae83968bcd48ccb9d761bcdae389305761c3cd55c228d",
+          "c893ab369c7129b747fae83968bcd48ccb9d761bcdae389305761c3cd55c228d"
+        ],
+        "public_same_mask": true
+      },
+      "source": {
+        "package": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/stages/thunk-fast-next/src/submission",
+        "val_shape": [
+          320,
+          128,
+          128
+        ],
+        "val_dtype": "uint8",
+        "val_dice": 0.7219274555369563,
+        "val_ms": 52.513768999999996,
+        "public_shape": [
+          400,
+          128,
+          128
+        ],
+        "public_dtype": "uint8",
+        "public_times_ms": [
+          50.950432,
+          51.355094,
+          51.515384,
+          49.258593999999995,
+          48.570862,
+          49.063873
+        ],
+        "public_mean3_ms": 51.27363666666667,
+        "public_mean6_ms": 50.11903983333334,
+        "public_median6_ms": 50.104513,
+        "public_hashes": [
+          "c893ab369c7129b747fae83968bcd48ccb9d761bcdae389305761c3cd55c228d",
+          "c893ab369c7129b747fae83968bcd48ccb9d761bcdae389305761c3cd55c228d",
+          "c893ab369c7129b747fae83968bcd48ccb9d761bcdae389305761c3cd55c228d",
+          "c893ab369c7129b747fae83968bcd48ccb9d761bcdae389305761c3cd55c228d",
+          "c893ab369c7129b747fae83968bcd48ccb9d761bcdae389305761c3cd55c228d",
+          "c893ab369c7129b747fae83968bcd48ccb9d761bcdae389305761c3cd55c228d"
+        ],
+        "public_same_mask": true
+      },
+      "mask_equal_val": true,
+      "mask_equal_public": true
+    },
+    "thunk-threshold-candidate": {
+      "zip": "[REMOTE_WORK_ROOT]/experiments/latency_20261201/thunk-threshold-candidate.zip",
+      "zip_sha256": "3c00944319c0c3978b2a7479f389a605aebf42429e270521dd48874685065825",
+      "build_ok": true,
+      "measure_ok": true,
+      "build_steps": [
+        [
+          "bash",
+          "csrc/build_model_features.sh"
+        ],
+        [
+          "bash",
+          "csrc/build_gpu_transfer.sh"
+        ],
+        [
+          "bash",
+          "csrc/build_head_project.sh"
+        ],
+        [
+          "bash",
+          "csrc/build_reference_gpu.sh"
+        ],
+        [
+          "bash",
+          "csrc/build_thunk.sh"
+        ],
+        [
+          "bash",
+          "csrc/build_reference.sh"
+        ],
+        [
+          "bash",
+          "csrc/build_worker.sh"
+        ]
+      ],
+      "removed_built_files": [
+        "_dec_entry.abi3.so",
+        "bin/infer_worker",
+        "lib/head_project.hsaco",
+        "lib/libearly_host.so",
+        "lib/libhsa_engine.so",
+        "lib/libhsa_reference.so",
+        "lib/libinput_overlap.so",
+        "lib/libpra4swpu_unet.so",
+        "lib/libprepare_cpu.so",
+        "lib/libqueue_prefault.so",
+        "lib/model.hsaco",
+        "lib/model_reference.hsaco",
+        "lib/transfer.hsaco"
+      ],
+      "model_sha256": "0e2889ae09527067751931fc87941f7fe2624c4b800d85e385a32f090a1b0df9",
+      "artifacts_original": {
+        "_dec_entry.abi3.so": "2a85c60715ba5b7c1b8864866d20ae2451d2a7119102af3d5da8045f358ca7d1",
+        "bin/infer_worker": "39666aabe8ab8424b4cee3b21ffddc0634a60d10a9cabd90528e4a97cfc1826f",
+        "lib/head_project.hsaco": "c170a6e1a91313f6c3e59c1d401741454f21a0f7af2c20880b5bba68a743edcc",
+        "lib/libearly_host.so": "5fab7d4070c2fabfb7e070a07e83ad7e1182b18f6e059fdff3cb3f29584451f7",
+        "lib/libhsa_engine.so": "f54a943c07b245d0ed3b9a6a44dba140a60e67297555e1b2e549d4b9e1ff8e0f",
+        "lib/libhsa_reference.so": "b88a410b1d038e4c956cc80492b116229261b137d3966eebea5fc15a831f60de",
+        "lib/libinput_overlap.so": "7b0913e222a1662c3f7070efd92c8c6197617c4e2037e66c03bb98cbaabf9957",
+        "lib/libpra4swpu_unet.so": "3cb6de084be9201bc0dc9ac575297a77a1452d2e9a769b5ec6d218bf3b043f1d",
+        "lib/libprepare_cpu.so": "87ed8dde89cbac7b29a1ae7f9061510cdffaaf8f2efdb66f6a51b5976b13fc55",
+        "lib/libqueue_prefault.so": "ea9368749b54dcba9f9de52c4af1827a097f1fc8a6c85fe84803716b6c862c46",
+        "lib/model.hsaco": "8ed2dcd914089cce6ad896dcc189a01f8dc7cb9dd54ff6e2604a74afaf52c167",
+        "lib/model_reference.hsaco": "353f71b8a4926b88b094f0b5b04f1839c33f64acd969b9bea0d3f6623c058d81",
+        "lib/transfer.hsaco": "1a2d1aa8180a9b176cf549b83f3711260902a4f17120e4440f0a34d9a0cd7688",
+        "weights/model.bin": "0e2889ae09527067751931fc87941f7fe2624c4b800d85e385a32f090a1b0df9"
+      },
+      "artifacts_source": {
+        "_dec_entry.abi3.so": "494e077e7e3f78db5c8404d63789be7cd0c32f4dc1dcfb9eb11ec841614e86dd",
+        "bin/infer_worker": "39666aabe8ab8424b4cee3b21ffddc0634a60d10a9cabd90528e4a97cfc1826f",
+        "lib/head_project.hsaco": "c170a6e1a91313f6c3e59c1d401741454f21a0f7af2c20880b5bba68a743edcc",
+        "lib/libhsa_engine.so": "f54a943c07b245d0ed3b9a6a44dba140a60e67297555e1b2e549d4b9e1ff8e0f",
+        "lib/libhsa_reference.so": "b88a410b1d038e4c956cc80492b116229261b137d3966eebea5fc15a831f60de",
+        "lib/libprepare_cpu.so": "87ed8dde89cbac7b29a1ae7f9061510cdffaaf8f2efdb66f6a51b5976b13fc55",
+        "lib/model.hsaco": "8ed2dcd914089cce6ad896dcc189a01f8dc7cb9dd54ff6e2604a74afaf52c167",
+        "lib/model_reference.hsaco": "353f71b8a4926b88b094f0b5b04f1839c33f64acd969b9bea0d3f6623c058d81",
+        "lib/transfer.hsaco": "1a2d1aa8180a9b176cf549b83f3711260902a4f17120e4440f0a34d9a0cd7688",
+        "weights/model.bin": "0e2889ae09527067751931fc87941f7fe2624c4b800d85e385a32f090a1b0df9"
+      },
+      "source_matches_original_artifacts": false,
+      "original": {
+        "package": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/stages/thunk-threshold-candidate/orig/submission",
+        "val_shape": [
+          320,
+          128,
+          128
+        ],
+        "val_dtype": "uint8",
+        "val_dice": 0.7218434340008628,
+        "val_ms": 53.665994,
+        "public_shape": [
+          400,
+          128,
+          128
+        ],
+        "public_dtype": "uint8",
+        "public_times_ms": [
+          51.647756,
+          51.671184999999994,
+          50.097159,
+          49.504915999999994,
+          50.198879,
+          52.058467
+        ],
+        "public_mean3_ms": 51.1387,
+        "public_mean6_ms": 50.86306033333333,
+        "public_median6_ms": 50.923317499999996,
+        "public_hashes": [
+          "dc09d4dbef83893ba2eef316027831e02455feece15fc98c5bef3c3bb91618c3",
+          "dc09d4dbef83893ba2eef316027831e02455feece15fc98c5bef3c3bb91618c3",
+          "dc09d4dbef83893ba2eef316027831e02455feece15fc98c5bef3c3bb91618c3",
+          "dc09d4dbef83893ba2eef316027831e02455feece15fc98c5bef3c3bb91618c3",
+          "dc09d4dbef83893ba2eef316027831e02455feece15fc98c5bef3c3bb91618c3",
+          "dc09d4dbef83893ba2eef316027831e02455feece15fc98c5bef3c3bb91618c3"
+        ],
+        "public_same_mask": true
+      },
+      "source": {
+        "package": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/stages/thunk-threshold-candidate/src/submission",
+        "val_shape": [
+          320,
+          128,
+          128
+        ],
+        "val_dtype": "uint8",
+        "val_dice": 0.7218434340008628,
+        "val_ms": 55.516272,
+        "public_shape": [
+          400,
+          128,
+          128
+        ],
+        "public_dtype": "uint8",
+        "public_times_ms": [
+          51.308713999999995,
+          51.785675999999995,
+          51.439974,
+          49.698206,
+          48.825523,
+          52.161097
+        ],
+        "public_mean3_ms": 51.51145466666666,
+        "public_mean6_ms": 50.869865,
+        "public_median6_ms": 51.374343999999994,
+        "public_hashes": [
+          "dc09d4dbef83893ba2eef316027831e02455feece15fc98c5bef3c3bb91618c3",
+          "dc09d4dbef83893ba2eef316027831e02455feece15fc98c5bef3c3bb91618c3",
+          "dc09d4dbef83893ba2eef316027831e02455feece15fc98c5bef3c3bb91618c3",
+          "dc09d4dbef83893ba2eef316027831e02455feece15fc98c5bef3c3bb91618c3",
+          "dc09d4dbef83893ba2eef316027831e02455feece15fc98c5bef3c3bb91618c3",
+          "dc09d4dbef83893ba2eef316027831e02455feece15fc98c5bef3c3bb91618c3"
+        ],
+        "public_same_mask": true
+      },
+      "mask_equal_val": true,
+      "mask_equal_public": true
+    },
+    "thunk-tail-candidate": {
+      "zip": "[REMOTE_WORK_ROOT]/experiments/latency_20261201/thunk-tail-candidate.zip",
+      "zip_sha256": "550e875fac70b781f3c48a79651298342c756ec1e51366c84091bc1077be73ed",
+      "build_ok": true,
+      "measure_ok": true,
+      "build_steps": [
+        [
+          "bash",
+          "csrc/build_model_features.sh"
+        ],
+        [
+          "bash",
+          "csrc/build_gpu_transfer.sh"
+        ],
+        [
+          "bash",
+          "csrc/build_head_project.sh"
+        ],
+        [
+          "bash",
+          "csrc/build_reference_gpu.sh"
+        ],
+        [
+          "bash",
+          "csrc/build_thunk.sh"
+        ],
+        [
+          "bash",
+          "csrc/build_reference.sh"
+        ],
+        [
+          "bash",
+          "csrc/build_worker.sh"
+        ]
+      ],
+      "removed_built_files": [
+        "_dec_entry.abi3.so",
+        "bin/infer_worker",
+        "lib/head_project.hsaco",
+        "lib/libearly_host.so",
+        "lib/libhsa_engine.so",
+        "lib/libhsa_reference.so",
+        "lib/libinput_overlap.so",
+        "lib/libpra4swpu_unet.so",
+        "lib/libprepare_cpu.so",
+        "lib/libqueue_prefault.so",
+        "lib/model.hsaco",
+        "lib/model_reference.hsaco",
+        "lib/transfer.hsaco"
+      ],
+      "model_sha256": "0e2889ae09527067751931fc87941f7fe2624c4b800d85e385a32f090a1b0df9",
+      "artifacts_original": {
+        "_dec_entry.abi3.so": "04a9252810d0ffd06e112ca83ba6b6e34b9ee2c5ac138df2748d33cf14c51e75",
+        "bin/infer_worker": "39666aabe8ab8424b4cee3b21ffddc0634a60d10a9cabd90528e4a97cfc1826f",
+        "lib/head_project.hsaco": "c170a6e1a91313f6c3e59c1d401741454f21a0f7af2c20880b5bba68a743edcc",
+        "lib/libearly_host.so": "5fab7d4070c2fabfb7e070a07e83ad7e1182b18f6e059fdff3cb3f29584451f7",
+        "lib/libhsa_engine.so": "945cad20c49927cf0def92715cf6c81eaedb9f20efaea8e13857fd0f000b73ae",
+        "lib/libhsa_reference.so": "24f0b26e53c379416736dd99e49f0c2e3e95df57f651bad7b8b18a9cc25fad5c",
+        "lib/libinput_overlap.so": "7b0913e222a1662c3f7070efd92c8c6197617c4e2037e66c03bb98cbaabf9957",
+        "lib/libpra4swpu_unet.so": "3cb6de084be9201bc0dc9ac575297a77a1452d2e9a769b5ec6d218bf3b043f1d",
+        "lib/libprepare_cpu.so": "c8058baa0abc545f24d118a4e7bdea1ffd45a423fe3847e848f4f74f4547cecd",
+        "lib/libqueue_prefault.so": "ea9368749b54dcba9f9de52c4af1827a097f1fc8a6c85fe84803716b6c862c46",
+        "lib/model.hsaco": "8ed2dcd914089cce6ad896dcc189a01f8dc7cb9dd54ff6e2604a74afaf52c167",
+        "lib/model_reference.hsaco": "353f71b8a4926b88b094f0b5b04f1839c33f64acd969b9bea0d3f6623c058d81",
+        "lib/transfer.hsaco": "1a2d1aa8180a9b176cf549b83f3711260902a4f17120e4440f0a34d9a0cd7688",
+        "weights/model.bin": "0e2889ae09527067751931fc87941f7fe2624c4b800d85e385a32f090a1b0df9"
+      },
+      "artifacts_source": {
+        "_dec_entry.abi3.so": "eb826a6f144480dfa5ec7fe20f2616e91cacb9064ace74f8c1b74a78ef488831",
+        "bin/infer_worker": "39666aabe8ab8424b4cee3b21ffddc0634a60d10a9cabd90528e4a97cfc1826f",
+        "lib/head_project.hsaco": "c170a6e1a91313f6c3e59c1d401741454f21a0f7af2c20880b5bba68a743edcc",
+        "lib/libhsa_engine.so": "945cad20c49927cf0def92715cf6c81eaedb9f20efaea8e13857fd0f000b73ae",
+        "lib/libhsa_reference.so": "24f0b26e53c379416736dd99e49f0c2e3e95df57f651bad7b8b18a9cc25fad5c",
+        "lib/libprepare_cpu.so": "c8058baa0abc545f24d118a4e7bdea1ffd45a423fe3847e848f4f74f4547cecd",
+        "lib/model.hsaco": "8ed2dcd914089cce6ad896dcc189a01f8dc7cb9dd54ff6e2604a74afaf52c167",
+        "lib/model_reference.hsaco": "353f71b8a4926b88b094f0b5b04f1839c33f64acd969b9bea0d3f6623c058d81",
+        "lib/transfer.hsaco": "1a2d1aa8180a9b176cf549b83f3711260902a4f17120e4440f0a34d9a0cd7688",
+        "weights/model.bin": "0e2889ae09527067751931fc87941f7fe2624c4b800d85e385a32f090a1b0df9"
+      },
+      "source_matches_original_artifacts": false,
+      "original": {
+        "package": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/stages/thunk-tail-candidate/orig/submission",
+        "val_shape": [
+          320,
+          128,
+          128
+        ],
+        "val_dtype": "uint8",
+        "val_dice": 0.7218434340008628,
+        "val_ms": 52.297508,
+        "public_shape": [
+          400,
+          128,
+          128
+        ],
+        "public_dtype": "uint8",
+        "public_times_ms": [
+          50.349349,
+          52.167877999999995,
+          50.918332,
+          50.242008999999996,
+          49.766816999999996,
+          52.059597
+        ],
+        "public_mean3_ms": 51.14518633333333,
+        "public_mean6_ms": 50.917330333333325,
+        "public_median6_ms": 50.6338405,
+        "public_hashes": [
+          "dc09d4dbef83893ba2eef316027831e02455feece15fc98c5bef3c3bb91618c3",
+          "dc09d4dbef83893ba2eef316027831e02455feece15fc98c5bef3c3bb91618c3",
+          "dc09d4dbef83893ba2eef316027831e02455feece15fc98c5bef3c3bb91618c3",
+          "dc09d4dbef83893ba2eef316027831e02455feece15fc98c5bef3c3bb91618c3",
+          "dc09d4dbef83893ba2eef316027831e02455feece15fc98c5bef3c3bb91618c3",
+          "dc09d4dbef83893ba2eef316027831e02455feece15fc98c5bef3c3bb91618c3"
+        ],
+        "public_same_mask": true
+      },
+      "source": {
+        "package": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/stages/thunk-tail-candidate/src/submission",
+        "val_shape": [
+          320,
+          128,
+          128
+        ],
+        "val_dtype": "uint8",
+        "val_dice": 0.7218434340008628,
+        "val_ms": 53.025521,
+        "public_shape": [
+          400,
+          128,
+          128
+        ],
+        "public_dtype": "uint8",
+        "public_times_ms": [
+          48.14143,
+          51.776936,
+          49.948626999999995,
+          50.531751,
+          48.910602999999995,
+          49.446535999999995
+        ],
+        "public_mean3_ms": 49.955664333333324,
+        "public_mean6_ms": 49.792647166666654,
+        "public_median6_ms": 49.6975815,
+        "public_hashes": [
+          "dc09d4dbef83893ba2eef316027831e02455feece15fc98c5bef3c3bb91618c3",
+          "dc09d4dbef83893ba2eef316027831e02455feece15fc98c5bef3c3bb91618c3",
+          "dc09d4dbef83893ba2eef316027831e02455feece15fc98c5bef3c3bb91618c3",
+          "dc09d4dbef83893ba2eef316027831e02455feece15fc98c5bef3c3bb91618c3",
+          "dc09d4dbef83893ba2eef316027831e02455feece15fc98c5bef3c3bb91618c3",
+          "dc09d4dbef83893ba2eef316027831e02455feece15fc98c5bef3c3bb91618c3"
+        ],
+        "public_same_mask": true
+      },
+      "mask_equal_val": true,
+      "mask_equal_public": true
+    },
+    "thunk-startup-candidate": {
+      "zip": "[REMOTE_WORK_ROOT]/experiments/latency_20261201/thunk-startup-candidate.zip",
+      "zip_sha256": "fe6fea9bfd69c1f96e72a7955395431f13f5f2e1162f1033a86534d378ea76a9",
+      "build_ok": true,
+      "measure_ok": true,
+      "build_steps": [
+        [
+          "bash",
+          "csrc/build_model_features.sh"
+        ],
+        [
+          "bash",
+          "csrc/build_gpu_transfer.sh"
+        ],
+        [
+          "bash",
+          "csrc/build_head_project.sh"
+        ],
+        [
+          "bash",
+          "csrc/build_reference_gpu.sh"
+        ],
+        [
+          "bash",
+          "csrc/build_thunk.sh"
+        ],
+        [
+          "bash",
+          "csrc/build_reference.sh"
+        ],
+        [
+          "bash",
+          "csrc/build_worker.sh"
+        ]
+      ],
+      "removed_built_files": [
+        "_dec_entry.abi3.so",
+        "bin/infer_worker",
+        "lib/head_project.hsaco",
+        "lib/libearly_host.so",
+        "lib/libhsa_engine.so",
+        "lib/libhsa_reference.so",
+        "lib/libinput_overlap.so",
+        "lib/libpra4swpu_unet.so",
+        "lib/libprepare_cpu.so",
+        "lib/libqueue_prefault.so",
+        "lib/model.hsaco",
+        "lib/model_reference.hsaco",
+        "lib/transfer.hsaco"
+      ],
+      "model_sha256": "0e2889ae09527067751931fc87941f7fe2624c4b800d85e385a32f090a1b0df9",
+      "artifacts_original": {
+        "_dec_entry.abi3.so": "04a9252810d0ffd06e112ca83ba6b6e34b9ee2c5ac138df2748d33cf14c51e75",
+        "bin/infer_worker": "0a669946db34fa56707c5fce4efba0a7d4771ad1a1992f51d6b0305ab9e37e93",
+        "lib/head_project.hsaco": "c170a6e1a91313f6c3e59c1d401741454f21a0f7af2c20880b5bba68a743edcc",
+        "lib/libearly_host.so": "5fab7d4070c2fabfb7e070a07e83ad7e1182b18f6e059fdff3cb3f29584451f7",
+        "lib/libhsa_engine.so": "1f4ef6a75f64d0f87b6714635c6949cbbfc9df5cc095618d30909bd82a5129b2",
+        "lib/libhsa_reference.so": "24f0b26e53c379416736dd99e49f0c2e3e95df57f651bad7b8b18a9cc25fad5c",
+        "lib/libinput_overlap.so": "7b0913e222a1662c3f7070efd92c8c6197617c4e2037e66c03bb98cbaabf9957",
+        "lib/libpra4swpu_unet.so": "3cb6de084be9201bc0dc9ac575297a77a1452d2e9a769b5ec6d218bf3b043f1d",
+        "lib/libprepare_cpu.so": "4294dd170d26a456c44c40360a241beb38e46df8dd56ed0827a3870ab5552b74",
+        "lib/libqueue_prefault.so": "ea9368749b54dcba9f9de52c4af1827a097f1fc8a6c85fe84803716b6c862c46",
+        "lib/model.hsaco": "8ed2dcd914089cce6ad896dcc189a01f8dc7cb9dd54ff6e2604a74afaf52c167",
+        "lib/model_reference.hsaco": "353f71b8a4926b88b094f0b5b04f1839c33f64acd969b9bea0d3f6623c058d81",
+        "lib/transfer.hsaco": "1a2d1aa8180a9b176cf549b83f3711260902a4f17120e4440f0a34d9a0cd7688",
+        "weights/model.bin": "0e2889ae09527067751931fc87941f7fe2624c4b800d85e385a32f090a1b0df9"
+      },
+      "artifacts_source": {
+        "_dec_entry.abi3.so": "eb826a6f144480dfa5ec7fe20f2616e91cacb9064ace74f8c1b74a78ef488831",
+        "bin/infer_worker": "0a669946db34fa56707c5fce4efba0a7d4771ad1a1992f51d6b0305ab9e37e93",
+        "lib/head_project.hsaco": "c170a6e1a91313f6c3e59c1d401741454f21a0f7af2c20880b5bba68a743edcc",
+        "lib/libhsa_engine.so": "1f4ef6a75f64d0f87b6714635c6949cbbfc9df5cc095618d30909bd82a5129b2",
+        "lib/libhsa_reference.so": "24f0b26e53c379416736dd99e49f0c2e3e95df57f651bad7b8b18a9cc25fad5c",
+        "lib/libprepare_cpu.so": "4294dd170d26a456c44c40360a241beb38e46df8dd56ed0827a3870ab5552b74",
+        "lib/model.hsaco": "8ed2dcd914089cce6ad896dcc189a01f8dc7cb9dd54ff6e2604a74afaf52c167",
+        "lib/model_reference.hsaco": "353f71b8a4926b88b094f0b5b04f1839c33f64acd969b9bea0d3f6623c058d81",
+        "lib/transfer.hsaco": "1a2d1aa8180a9b176cf549b83f3711260902a4f17120e4440f0a34d9a0cd7688",
+        "weights/model.bin": "0e2889ae09527067751931fc87941f7fe2624c4b800d85e385a32f090a1b0df9"
+      },
+      "source_matches_original_artifacts": false,
+      "original": {
+        "package": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/stages/thunk-startup-candidate/orig/submission",
+        "val_shape": [
+          320,
+          128,
+          128
+        ],
+        "val_dtype": "uint8",
+        "val_dice": 0.7218434340008628,
+        "val_ms": 52.435148,
+        "public_shape": [
+          400,
+          128,
+          128
+        ],
+        "public_dtype": "uint8",
+        "public_times_ms": [
+          47.683108,
+          48.494861,
+          48.899252999999995,
+          49.010943,
+          50.52932,
+          48.409071
+        ],
+        "public_mean3_ms": 48.35907399999999,
+        "public_mean6_ms": 48.83775933333333,
+        "public_median6_ms": 48.697057,
+        "public_hashes": [
+          "dc09d4dbef83893ba2eef316027831e02455feece15fc98c5bef3c3bb91618c3",
+          "dc09d4dbef83893ba2eef316027831e02455feece15fc98c5bef3c3bb91618c3",
+          "dc09d4dbef83893ba2eef316027831e02455feece15fc98c5bef3c3bb91618c3",
+          "dc09d4dbef83893ba2eef316027831e02455feece15fc98c5bef3c3bb91618c3",
+          "dc09d4dbef83893ba2eef316027831e02455feece15fc98c5bef3c3bb91618c3",
+          "dc09d4dbef83893ba2eef316027831e02455feece15fc98c5bef3c3bb91618c3"
+        ],
+        "public_same_mask": true
+      },
+      "source": {
+        "package": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/stages/thunk-startup-candidate/src/submission",
+        "val_shape": [
+          320,
+          128,
+          128
+        ],
+        "val_dtype": "uint8",
+        "val_dice": 0.7218434340008628,
+        "val_ms": 51.027902,
+        "public_shape": [
+          400,
+          128,
+          128
+        ],
+        "public_dtype": "uint8",
+        "public_times_ms": [
+          48.010779,
+          48.451311,
+          50.303179,
+          50.052008,
+          47.905497999999994,
+          49.238065
+        ],
+        "public_mean3_ms": 48.92175633333333,
+        "public_mean6_ms": 48.99347333333333,
+        "public_median6_ms": 48.844688,
+        "public_hashes": [
+          "dc09d4dbef83893ba2eef316027831e02455feece15fc98c5bef3c3bb91618c3",
+          "dc09d4dbef83893ba2eef316027831e02455feece15fc98c5bef3c3bb91618c3",
+          "dc09d4dbef83893ba2eef316027831e02455feece15fc98c5bef3c3bb91618c3",
+          "dc09d4dbef83893ba2eef316027831e02455feece15fc98c5bef3c3bb91618c3",
+          "dc09d4dbef83893ba2eef316027831e02455feece15fc98c5bef3c3bb91618c3",
+          "dc09d4dbef83893ba2eef316027831e02455feece15fc98c5bef3c3bb91618c3"
+        ],
+        "public_same_mask": true
+      },
+      "mask_equal_val": true,
+      "mask_equal_public": true
+    },
+    "thunk-pipeline-candidate": {
+      "zip": "[REMOTE_WORK_ROOT]/experiments/latency_20261201/thunk-pipeline-candidate.zip",
+      "zip_sha256": "15dcb375f95496907100064de6fa9d59b69fc69a3eedf52d5ff762825d2e9a15",
+      "build_ok": true,
+      "measure_ok": true,
+      "build_steps": [
+        [
+          "bash",
+          "csrc/build_model_features.sh"
+        ],
+        [
+          "bash",
+          "csrc/build_gpu_transfer.sh"
+        ],
+        [
+          "bash",
+          "csrc/build_head_project.sh"
+        ],
+        [
+          "bash",
+          "csrc/build_reference_gpu.sh"
+        ],
+        [
+          "bash",
+          "csrc/build_thunk.sh"
+        ],
+        [
+          "bash",
+          "csrc/build_reference.sh"
+        ],
+        [
+          "bash",
+          "csrc/build_worker.sh"
+        ]
+      ],
+      "removed_built_files": [
+        "_dec_entry.abi3.so",
+        "bin/infer_worker",
+        "lib/head_project.hsaco",
+        "lib/libearly_host.so",
+        "lib/libhsa_engine.so",
+        "lib/libhsa_reference.so",
+        "lib/libinput_overlap.so",
+        "lib/libpra4swpu_unet.so",
+        "lib/libprepare_cpu.so",
+        "lib/libqueue_prefault.so",
+        "lib/model.hsaco",
+        "lib/model_reference.hsaco",
+        "lib/transfer.hsaco"
+      ],
+      "model_sha256": "0e2889ae09527067751931fc87941f7fe2624c4b800d85e385a32f090a1b0df9",
+      "artifacts_original": {
+        "_dec_entry.abi3.so": "04a9252810d0ffd06e112ca83ba6b6e34b9ee2c5ac138df2748d33cf14c51e75",
+        "bin/infer_worker": "0a669946db34fa56707c5fce4efba0a7d4771ad1a1992f51d6b0305ab9e37e93",
+        "lib/head_project.hsaco": "c170a6e1a91313f6c3e59c1d401741454f21a0f7af2c20880b5bba68a743edcc",
+        "lib/libearly_host.so": "5fab7d4070c2fabfb7e070a07e83ad7e1182b18f6e059fdff3cb3f29584451f7",
+        "lib/libhsa_engine.so": "3d02630a19d7eec7f18631b596bbda3b5c2be5227ad49bf5b658a4166f5746ef",
+        "lib/libhsa_reference.so": "24f0b26e53c379416736dd99e49f0c2e3e95df57f651bad7b8b18a9cc25fad5c",
+        "lib/libinput_overlap.so": "7b0913e222a1662c3f7070efd92c8c6197617c4e2037e66c03bb98cbaabf9957",
+        "lib/libpra4swpu_unet.so": "3cb6de084be9201bc0dc9ac575297a77a1452d2e9a769b5ec6d218bf3b043f1d",
+        "lib/libprepare_cpu.so": "4294dd170d26a456c44c40360a241beb38e46df8dd56ed0827a3870ab5552b74",
+        "lib/libqueue_prefault.so": "ea9368749b54dcba9f9de52c4af1827a097f1fc8a6c85fe84803716b6c862c46",
+        "lib/model.hsaco": "8ed2dcd914089cce6ad896dcc189a01f8dc7cb9dd54ff6e2604a74afaf52c167",
+        "lib/model_reference.hsaco": "353f71b8a4926b88b094f0b5b04f1839c33f64acd969b9bea0d3f6623c058d81",
+        "lib/transfer.hsaco": "1a2d1aa8180a9b176cf549b83f3711260902a4f17120e4440f0a34d9a0cd7688",
+        "weights/model.bin": "0e2889ae09527067751931fc87941f7fe2624c4b800d85e385a32f090a1b0df9"
+      },
+      "artifacts_source": {
+        "_dec_entry.abi3.so": "eb826a6f144480dfa5ec7fe20f2616e91cacb9064ace74f8c1b74a78ef488831",
+        "bin/infer_worker": "0a669946db34fa56707c5fce4efba0a7d4771ad1a1992f51d6b0305ab9e37e93",
+        "lib/head_project.hsaco": "c170a6e1a91313f6c3e59c1d401741454f21a0f7af2c20880b5bba68a743edcc",
+        "lib/libhsa_engine.so": "3d02630a19d7eec7f18631b596bbda3b5c2be5227ad49bf5b658a4166f5746ef",
+        "lib/libhsa_reference.so": "24f0b26e53c379416736dd99e49f0c2e3e95df57f651bad7b8b18a9cc25fad5c",
+        "lib/libprepare_cpu.so": "4294dd170d26a456c44c40360a241beb38e46df8dd56ed0827a3870ab5552b74",
+        "lib/model.hsaco": "8ed2dcd914089cce6ad896dcc189a01f8dc7cb9dd54ff6e2604a74afaf52c167",
+        "lib/model_reference.hsaco": "353f71b8a4926b88b094f0b5b04f1839c33f64acd969b9bea0d3f6623c058d81",
+        "lib/transfer.hsaco": "1a2d1aa8180a9b176cf549b83f3711260902a4f17120e4440f0a34d9a0cd7688",
+        "weights/model.bin": "0e2889ae09527067751931fc87941f7fe2624c4b800d85e385a32f090a1b0df9"
+      },
+      "source_matches_original_artifacts": false,
+      "original": {
+        "package": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/stages/thunk-pipeline-candidate/orig/submission",
+        "val_shape": [
+          320,
+          128,
+          128
+        ],
+        "val_dtype": "uint8",
+        "val_dice": 0.7218434340008628,
+        "val_ms": 52.382397999999995,
+        "public_shape": [
+          400,
+          128,
+          128
+        ],
+        "public_dtype": "uint8",
+        "public_times_ms": [
+          49.781876,
+          47.895719,
+          47.820038,
+          48.954803,
+          48.338271,
+          49.896736999999995
+        ],
+        "public_mean3_ms": 48.499211,
+        "public_mean6_ms": 48.78124066666666,
+        "public_median6_ms": 48.646536999999995,
+        "public_hashes": [
+          "dc09d4dbef83893ba2eef316027831e02455feece15fc98c5bef3c3bb91618c3",
+          "dc09d4dbef83893ba2eef316027831e02455feece15fc98c5bef3c3bb91618c3",
+          "dc09d4dbef83893ba2eef316027831e02455feece15fc98c5bef3c3bb91618c3",
+          "dc09d4dbef83893ba2eef316027831e02455feece15fc98c5bef3c3bb91618c3",
+          "dc09d4dbef83893ba2eef316027831e02455feece15fc98c5bef3c3bb91618c3",
+          "dc09d4dbef83893ba2eef316027831e02455feece15fc98c5bef3c3bb91618c3"
+        ],
+        "public_same_mask": true
+      },
+      "source": {
+        "package": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/stages/thunk-pipeline-candidate/src/submission",
+        "val_shape": [
+          320,
+          128,
+          128
+        ],
+        "val_dtype": "uint8",
+        "val_dice": 0.7218434340008628,
+        "val_ms": 55.078559999999996,
+        "public_shape": [
+          400,
+          128,
+          128
+        ],
+        "public_dtype": "uint8",
+        "public_times_ms": [
+          48.803641999999996,
+          50.220949,
+          49.763636,
+          50.731260999999996,
+          50.395359,
+          47.488586999999995
+        ],
+        "public_mean3_ms": 49.59607566666666,
+        "public_mean6_ms": 49.567238999999994,
+        "public_median6_ms": 49.9922925,
+        "public_hashes": [
+          "dc09d4dbef83893ba2eef316027831e02455feece15fc98c5bef3c3bb91618c3",
+          "dc09d4dbef83893ba2eef316027831e02455feece15fc98c5bef3c3bb91618c3",
+          "dc09d4dbef83893ba2eef316027831e02455feece15fc98c5bef3c3bb91618c3",
+          "dc09d4dbef83893ba2eef316027831e02455feece15fc98c5bef3c3bb91618c3",
+          "dc09d4dbef83893ba2eef316027831e02455feece15fc98c5bef3c3bb91618c3",
+          "dc09d4dbef83893ba2eef316027831e02455feece15fc98c5bef3c3bb91618c3"
+        ],
+        "public_same_mask": true
+      },
+      "mask_equal_val": true,
+      "mask_equal_public": true
+    },
+    "boost12-final-1409353": {
+      "zip": "[REMOTE_WORK_ROOT]/experiments/latency_20261201/boost12-final-1409353.zip",
+      "zip_sha256": "5ea6f265c1f7db4ba1c23b6b06c0db83c679dcfc34e1b7937f810976a88a75da",
+      "build_ok": true,
+      "measure_ok": true,
+      "build_steps": [
+        [
+          "bash",
+          "csrc/build_model_features.sh"
+        ],
+        [
+          "bash",
+          "csrc/build_gpu_transfer.sh"
+        ],
+        [
+          "bash",
+          "csrc/build_head_project.sh"
+        ],
+        [
+          "bash",
+          "csrc/build_thunk.sh"
+        ],
+        [
+          "bash",
+          "csrc/build_reference_gpu.sh"
+        ],
+        [
+          "bash",
+          "csrc/build_reference.sh"
+        ]
+      ],
+      "removed_built_files": [
+        "_dec_entry.abi3.so",
+        "bin/infer_worker",
+        "lib/head_project.hsaco",
+        "lib/libhsa_engine.so",
+        "lib/libhsa_reference.so",
+        "lib/libprepare_cpu.so",
+        "lib/model.hsaco",
+        "lib/model_reference.hsaco",
+        "lib/transfer.hsaco"
+      ],
+      "model_sha256": "94383d1391e68cdfaea9f8bf5cf6e31595fbf377166bf2845e6a137d0cec4c00",
+      "artifacts_original": {
+        "_dec_entry.abi3.so": "04a9252810d0ffd06e112ca83ba6b6e34b9ee2c5ac138df2748d33cf14c51e75",
+        "bin/infer_worker": "0a669946db34fa56707c5fce4efba0a7d4771ad1a1992f51d6b0305ab9e37e93",
+        "lib/head_project.hsaco": "25c51bbcde8035b96bca1c0f76e92e5bbbf7eada54113b6af3a1103bf1219544",
+        "lib/libhsa_engine.so": "cf0a3adc312021ed7a5927b9a53c15c365fdbe1d2c6c0ef1e526a1bc0993f074",
+        "lib/libhsa_reference.so": "8b2985742cf78401298b91b832b142b30a5967e13accc0160ac5318d8dfbce74",
+        "lib/libprepare_cpu.so": "4294dd170d26a456c44c40360a241beb38e46df8dd56ed0827a3870ab5552b74",
+        "lib/model.hsaco": "d299720a4ba4cdfdda753ff805452af846dc62577230a8c547f66cc96c2dc2ae",
+        "lib/model_reference.hsaco": "e13078d238f39429a239b902cf45fd8ad49b4c7430af32d7981b4bfe7cc4a96b",
+        "lib/transfer.hsaco": "1a2d1aa8180a9b176cf549b83f3711260902a4f17120e4440f0a34d9a0cd7688",
+        "weights/model.bin": "94383d1391e68cdfaea9f8bf5cf6e31595fbf377166bf2845e6a137d0cec4c00"
+      },
+      "artifacts_source": {
+        "_dec_entry.abi3.so": "eb826a6f144480dfa5ec7fe20f2616e91cacb9064ace74f8c1b74a78ef488831",
+        "bin/infer_worker": "0a669946db34fa56707c5fce4efba0a7d4771ad1a1992f51d6b0305ab9e37e93",
+        "lib/head_project.hsaco": "25c51bbcde8035b96bca1c0f76e92e5bbbf7eada54113b6af3a1103bf1219544",
+        "lib/libhsa_engine.so": "cf0a3adc312021ed7a5927b9a53c15c365fdbe1d2c6c0ef1e526a1bc0993f074",
+        "lib/libhsa_reference.so": "8b2985742cf78401298b91b832b142b30a5967e13accc0160ac5318d8dfbce74",
+        "lib/libprepare_cpu.so": "4294dd170d26a456c44c40360a241beb38e46df8dd56ed0827a3870ab5552b74",
+        "lib/model.hsaco": "d299720a4ba4cdfdda753ff805452af846dc62577230a8c547f66cc96c2dc2ae",
+        "lib/model_reference.hsaco": "e13078d238f39429a239b902cf45fd8ad49b4c7430af32d7981b4bfe7cc4a96b",
+        "lib/transfer.hsaco": "1a2d1aa8180a9b176cf549b83f3711260902a4f17120e4440f0a34d9a0cd7688",
+        "weights/model.bin": "94383d1391e68cdfaea9f8bf5cf6e31595fbf377166bf2845e6a137d0cec4c00"
+      },
+      "source_matches_original_artifacts": false,
+      "original": {
+        "package": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/stages/boost12-final-1409353/orig/submission",
+        "val_shape": [
+          320,
+          128,
+          128
+        ],
+        "val_dtype": "uint8",
+        "val_dice": 0.702987891394487,
+        "val_ms": 51.767826,
+        "public_shape": [
+          400,
+          128,
+          128
+        ],
+        "public_dtype": "uint8",
+        "public_times_ms": [
+          46.357343,
+          45.322807999999995,
+          46.530843,
+          48.888433,
+          45.82866,
+          46.401163
+        ],
+        "public_mean3_ms": 46.070331333333336,
+        "public_mean6_ms": 46.554875,
+        "public_median6_ms": 46.379253,
+        "public_hashes": [
+          "716ea90b529644a5f1e6209199514402d08440eb8ae795259509642d051d6694",
+          "716ea90b529644a5f1e6209199514402d08440eb8ae795259509642d051d6694",
+          "716ea90b529644a5f1e6209199514402d08440eb8ae795259509642d051d6694",
+          "716ea90b529644a5f1e6209199514402d08440eb8ae795259509642d051d6694",
+          "716ea90b529644a5f1e6209199514402d08440eb8ae795259509642d051d6694",
+          "716ea90b529644a5f1e6209199514402d08440eb8ae795259509642d051d6694"
+        ],
+        "public_same_mask": true
+      },
+      "source": {
+        "package": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/stages/boost12-final-1409353/src/submission",
+        "val_shape": [
+          320,
+          128,
+          128
+        ],
+        "val_dtype": "uint8",
+        "val_dice": 0.702987891394487,
+        "val_ms": 52.85752,
+        "public_shape": [
+          400,
+          128,
+          128
+        ],
+        "public_dtype": "uint8",
+        "public_times_ms": [
+          46.569004,
+          44.731935,
+          47.857439,
+          48.288810999999995,
+          47.9773,
+          45.862629999999996
+        ],
+        "public_mean3_ms": 46.386126,
+        "public_mean6_ms": 46.88118649999999,
+        "public_median6_ms": 47.2132215,
+        "public_hashes": [
+          "716ea90b529644a5f1e6209199514402d08440eb8ae795259509642d051d6694",
+          "716ea90b529644a5f1e6209199514402d08440eb8ae795259509642d051d6694",
+          "716ea90b529644a5f1e6209199514402d08440eb8ae795259509642d051d6694",
+          "716ea90b529644a5f1e6209199514402d08440eb8ae795259509642d051d6694",
+          "716ea90b529644a5f1e6209199514402d08440eb8ae795259509642d051d6694",
+          "716ea90b529644a5f1e6209199514402d08440eb8ae795259509642d051d6694"
+        ],
+        "public_same_mask": true
+      },
+      "mask_equal_val": true,
+      "mask_equal_public": true
+    },
+    "speed12-small-1410154": {
+      "zip": "[REMOTE_WORK_ROOT]/experiments/latency_20261201/speed12-small-1410154.zip",
+      "zip_sha256": "d315dd0b7dfed4144f316fb979f12d539f793912e13c72daa4e774ec5b1f2132",
+      "build_ok": true,
+      "measure_ok": true,
+      "build_steps": [
+        [
+          "bash",
+          "csrc/build_model_features.sh"
+        ],
+        [
+          "bash",
+          "csrc/build_gpu_transfer.sh"
+        ],
+        [
+          "bash",
+          "csrc/build_head_project.sh"
+        ],
+        [
+          "bash",
+          "csrc/build_thunk.sh"
+        ],
+        [
+          "bash",
+          "csrc/build_reference_gpu.sh"
+        ],
+        [
+          "bash",
+          "csrc/build_reference.sh"
+        ]
+      ],
+      "removed_built_files": [
+        "_dec_entry.abi3.so",
+        "bin/infer_worker",
+        "lib/head_project.hsaco",
+        "lib/libhsa_engine.so",
+        "lib/libhsa_reference.so",
+        "lib/libprepare_cpu.so",
+        "lib/model.hsaco",
+        "lib/model_reference.hsaco",
+        "lib/transfer.hsaco"
+      ],
+      "model_sha256": "94383d1391e68cdfaea9f8bf5cf6e31595fbf377166bf2845e6a137d0cec4c00",
+      "artifacts_original": {
+        "_dec_entry.abi3.so": "1dca516b0afe131a50ba32c3c7ba8f93cdf5692a231bf49b4f95f8c67154874e",
+        "bin/infer_worker": "0a669946db34fa56707c5fce4efba0a7d4771ad1a1992f51d6b0305ab9e37e93",
+        "lib/head_project.hsaco": "25c51bbcde8035b96bca1c0f76e92e5bbbf7eada54113b6af3a1103bf1219544",
+        "lib/libhsa_engine.so": "32c743b6d384ff0519af8783706074d95cb6b3a1ad1276a5dfc45be121f91d12",
+        "lib/libhsa_reference.so": "8b2985742cf78401298b91b832b142b30a5967e13accc0160ac5318d8dfbce74",
+        "lib/libprepare_cpu.so": "4294dd170d26a456c44c40360a241beb38e46df8dd56ed0827a3870ab5552b74",
+        "lib/model.hsaco": "c3e5e2204795773b81ecff3313e091122f0a50d7f51203d6ef7c6b04a93c1aab",
+        "lib/model_reference.hsaco": "e13078d238f39429a239b902cf45fd8ad49b4c7430af32d7981b4bfe7cc4a96b",
+        "lib/transfer.hsaco": "1a2d1aa8180a9b176cf549b83f3711260902a4f17120e4440f0a34d9a0cd7688",
+        "weights/model.bin": "94383d1391e68cdfaea9f8bf5cf6e31595fbf377166bf2845e6a137d0cec4c00"
+      },
+      "artifacts_source": {
+        "_dec_entry.abi3.so": "08bc7bc0e3b574fc2d6aafcb8708e7856db5398214704b98ff5eeb5a025f4df8",
+        "bin/infer_worker": "0a669946db34fa56707c5fce4efba0a7d4771ad1a1992f51d6b0305ab9e37e93",
+        "lib/head_project.hsaco": "25c51bbcde8035b96bca1c0f76e92e5bbbf7eada54113b6af3a1103bf1219544",
+        "lib/libhsa_engine.so": "32c743b6d384ff0519af8783706074d95cb6b3a1ad1276a5dfc45be121f91d12",
+        "lib/libhsa_reference.so": "8b2985742cf78401298b91b832b142b30a5967e13accc0160ac5318d8dfbce74",
+        "lib/libprepare_cpu.so": "4294dd170d26a456c44c40360a241beb38e46df8dd56ed0827a3870ab5552b74",
+        "lib/model.hsaco": "c3e5e2204795773b81ecff3313e091122f0a50d7f51203d6ef7c6b04a93c1aab",
+        "lib/model_reference.hsaco": "e13078d238f39429a239b902cf45fd8ad49b4c7430af32d7981b4bfe7cc4a96b",
+        "lib/transfer.hsaco": "1a2d1aa8180a9b176cf549b83f3711260902a4f17120e4440f0a34d9a0cd7688",
+        "weights/model.bin": "94383d1391e68cdfaea9f8bf5cf6e31595fbf377166bf2845e6a137d0cec4c00"
+      },
+      "source_matches_original_artifacts": false,
+      "original": {
+        "package": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/stages/speed12-small-1410154/orig/submission",
+        "val_shape": [
+          320,
+          128,
+          128
+        ],
+        "val_dtype": "uint8",
+        "val_dice": 0.702987891394487,
+        "val_ms": 47.599408,
+        "public_shape": [
+          400,
+          128,
+          128
+        ],
+        "public_dtype": "uint8",
+        "public_times_ms": [
+          46.503643,
+          43.871880999999995,
+          47.180735999999996,
+          44.420544,
+          46.237151999999995,
+          45.204417
+        ],
+        "public_mean3_ms": 45.85208666666666,
+        "public_mean6_ms": 45.56972883333333,
+        "public_median6_ms": 45.72078449999999,
+        "public_hashes": [
+          "716ea90b529644a5f1e6209199514402d08440eb8ae795259509642d051d6694",
+          "716ea90b529644a5f1e6209199514402d08440eb8ae795259509642d051d6694",
+          "716ea90b529644a5f1e6209199514402d08440eb8ae795259509642d051d6694",
+          "716ea90b529644a5f1e6209199514402d08440eb8ae795259509642d051d6694",
+          "716ea90b529644a5f1e6209199514402d08440eb8ae795259509642d051d6694",
+          "716ea90b529644a5f1e6209199514402d08440eb8ae795259509642d051d6694"
+        ],
+        "public_same_mask": true
+      },
+      "source": {
+        "package": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/stages/speed12-small-1410154/src/submission",
+        "val_shape": [
+          320,
+          128,
+          128
+        ],
+        "val_dtype": "uint8",
+        "val_dice": 0.702987891394487,
+        "val_ms": 47.999719,
+        "public_shape": [
+          400,
+          128,
+          128
+        ],
+        "public_dtype": "uint8",
+        "public_times_ms": [
+          43.39823,
+          44.028512,
+          45.129297,
+          45.7545,
+          44.427214,
+          44.356963
+        ],
+        "public_mean3_ms": 44.185346333333335,
+        "public_mean6_ms": 44.515786,
+        "public_median6_ms": 44.3920885,
+        "public_hashes": [
+          "716ea90b529644a5f1e6209199514402d08440eb8ae795259509642d051d6694",
+          "716ea90b529644a5f1e6209199514402d08440eb8ae795259509642d051d6694",
+          "716ea90b529644a5f1e6209199514402d08440eb8ae795259509642d051d6694",
+          "716ea90b529644a5f1e6209199514402d08440eb8ae795259509642d051d6694",
+          "716ea90b529644a5f1e6209199514402d08440eb8ae795259509642d051d6694",
+          "716ea90b529644a5f1e6209199514402d08440eb8ae795259509642d051d6694"
+        ],
+        "public_same_mask": true
+      },
+      "mask_equal_val": true,
+      "mask_equal_public": true
+    },
+    "sprint13-control-1413925": {
+      "zip": "[REMOTE_WORK_ROOT]/experiments/latency_20261201/sprint13-control-1413925.zip",
+      "zip_sha256": "282da7cf9f3f489372f8bbd3bcf1645cb3defe865900ae78843f102a6c6123a7",
+      "build_ok": true,
+      "measure_ok": true,
+      "build_steps": [
+        [
+          "bash",
+          "csrc/build_model_features.sh"
+        ],
+        [
+          "bash",
+          "csrc/build_gpu_transfer.sh"
+        ],
+        [
+          "bash",
+          "csrc/build_head_project.sh"
+        ],
+        [
+          "bash",
+          "csrc/build_thunk.sh"
+        ],
+        [
+          "bash",
+          "csrc/build_reference_gpu.sh"
+        ],
+        [
+          "bash",
+          "csrc/build_reference.sh"
+        ]
+      ],
+      "removed_built_files": [
+        "_dec_entry.abi3.so",
+        "bin/infer_worker",
+        "lib/head_project.hsaco",
+        "lib/libhsa_engine.so",
+        "lib/libhsa_reference.so",
+        "lib/libprepare_cpu.so",
+        "lib/model.hsaco",
+        "lib/model_reference.hsaco",
+        "lib/transfer.hsaco"
+      ],
+      "model_sha256": "ea5a9545f9cb192d7061e431b806f0220193096f2d7673c284b038af9a1cafb9",
+      "artifacts_original": {
+        "_dec_entry.abi3.so": "fba7956749447dd8742f52ae0ba750a4a6f5e658bbfa1767914d2758c773c022",
+        "bin/infer_worker": "9d12d9ed61ccc419005ed40244c27a7c1dd9e11cbb875bb181c2ed7ab32119e9",
+        "lib/head_project.hsaco": "70309b654ce0942a09be8b3560422137d10f799e595f1794776aca7cf04df115",
+        "lib/libhsa_engine.so": "8b186563caf868a8af0836028eee931ed7624d1d336e5183447b738be469d734",
+        "lib/libhsa_reference.so": "12beee80d4e4d685c1af5504fdb715ec4da9d48ee679d2e8840116dae04fd66f",
+        "lib/libprepare_cpu.so": "ddcc24568243a9683be3272148953646dca7920ed91c820f1d6ea40a6eeb2126",
+        "lib/model.hsaco": "b291c6d133075ea8bfddbf803cfb37d48d0e2657bb067583010036ba0adb0143",
+        "lib/model_reference.hsaco": "c79ffed89ff768e06a8cfba92b5a6ea517dedb4c3aabdfd4cf2cd526aedcd5d4",
+        "lib/transfer.hsaco": "1a2d1aa8180a9b176cf549b83f3711260902a4f17120e4440f0a34d9a0cd7688",
+        "weights/model.bin": "ea5a9545f9cb192d7061e431b806f0220193096f2d7673c284b038af9a1cafb9"
+      },
+      "artifacts_source": {
+        "_dec_entry.abi3.so": "12aa5ac74bfe6289a35d6cc9d7b4ca295aba923dabb72a5a38e0e91a18b78135",
+        "bin/infer_worker": "9d12d9ed61ccc419005ed40244c27a7c1dd9e11cbb875bb181c2ed7ab32119e9",
+        "lib/head_project.hsaco": "70309b654ce0942a09be8b3560422137d10f799e595f1794776aca7cf04df115",
+        "lib/libhsa_engine.so": "8b186563caf868a8af0836028eee931ed7624d1d336e5183447b738be469d734",
+        "lib/libhsa_reference.so": "12beee80d4e4d685c1af5504fdb715ec4da9d48ee679d2e8840116dae04fd66f",
+        "lib/libprepare_cpu.so": "ddcc24568243a9683be3272148953646dca7920ed91c820f1d6ea40a6eeb2126",
+        "lib/model.hsaco": "b291c6d133075ea8bfddbf803cfb37d48d0e2657bb067583010036ba0adb0143",
+        "lib/model_reference.hsaco": "c79ffed89ff768e06a8cfba92b5a6ea517dedb4c3aabdfd4cf2cd526aedcd5d4",
+        "lib/transfer.hsaco": "1a2d1aa8180a9b176cf549b83f3711260902a4f17120e4440f0a34d9a0cd7688",
+        "weights/model.bin": "ea5a9545f9cb192d7061e431b806f0220193096f2d7673c284b038af9a1cafb9"
+      },
+      "source_matches_original_artifacts": false,
+      "original": {
+        "package": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/stages/sprint13-control-1413925/orig/submission",
+        "val_shape": [
+          320,
+          128,
+          128
+        ],
+        "val_dtype": "uint8",
+        "val_dice": 0.707045275174798,
+        "val_ms": 48.952784,
+        "public_shape": [
+          400,
+          128,
+          128
+        ],
+        "public_dtype": "uint8",
+        "public_times_ms": [
+          45.727289999999996,
+          44.119653,
+          44.718624999999996,
+          46.00346,
+          44.262862999999996,
+          43.850801
+        ],
+        "public_mean3_ms": 44.85518933333333,
+        "public_mean6_ms": 44.780448666666665,
+        "public_median6_ms": 44.49074399999999,
+        "public_hashes": [
+          "8b1a25d10b805a6f95ee28af938e1786686bc4289f48ec6e5aa2034d2ef39191",
+          "8b1a25d10b805a6f95ee28af938e1786686bc4289f48ec6e5aa2034d2ef39191",
+          "8b1a25d10b805a6f95ee28af938e1786686bc4289f48ec6e5aa2034d2ef39191",
+          "8b1a25d10b805a6f95ee28af938e1786686bc4289f48ec6e5aa2034d2ef39191",
+          "8b1a25d10b805a6f95ee28af938e1786686bc4289f48ec6e5aa2034d2ef39191",
+          "8b1a25d10b805a6f95ee28af938e1786686bc4289f48ec6e5aa2034d2ef39191"
+        ],
+        "public_same_mask": true
+      },
+      "source": {
+        "package": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/stages/sprint13-control-1413925/src/submission",
+        "val_shape": [
+          320,
+          128,
+          128
+        ],
+        "val_dtype": "uint8",
+        "val_dice": 0.707045275174798,
+        "val_ms": 49.292505,
+        "public_shape": [
+          400,
+          128,
+          128
+        ],
+        "public_dtype": "uint8",
+        "public_times_ms": [
+          46.862345,
+          45.81919,
+          42.772256999999996,
+          46.832124,
+          43.788520999999996,
+          44.691595
+        ],
+        "public_mean3_ms": 45.151264,
+        "public_mean6_ms": 45.127672,
+        "public_median6_ms": 45.2553925,
+        "public_hashes": [
+          "8b1a25d10b805a6f95ee28af938e1786686bc4289f48ec6e5aa2034d2ef39191",
+          "8b1a25d10b805a6f95ee28af938e1786686bc4289f48ec6e5aa2034d2ef39191",
+          "8b1a25d10b805a6f95ee28af938e1786686bc4289f48ec6e5aa2034d2ef39191",
+          "8b1a25d10b805a6f95ee28af938e1786686bc4289f48ec6e5aa2034d2ef39191",
+          "8b1a25d10b805a6f95ee28af938e1786686bc4289f48ec6e5aa2034d2ef39191",
+          "8b1a25d10b805a6f95ee28af938e1786686bc4289f48ec6e5aa2034d2ef39191"
+        ],
+        "public_same_mask": true
+      },
+      "mask_equal_val": true,
+      "mask_equal_public": true
+    },
+    "sprint13b-cw-1414380": {
+      "zip": "[REMOTE_WORK_ROOT]/experiments/latency_20261201/sprint13b-cw-1414380.zip",
+      "zip_sha256": "a0e345e212a686dcf25d558b71021c405f52cd67bb29f6093cb94123898d6d66",
+      "build_ok": true,
+      "measure_ok": true,
+      "build_steps": [
+        [
+          "bash",
+          "csrc/build_model_features.sh"
+        ],
+        [
+          "bash",
+          "csrc/build_gpu_transfer.sh"
+        ],
+        [
+          "bash",
+          "csrc/build_head_project.sh"
+        ],
+        [
+          "bash",
+          "csrc/build_thunk.sh"
+        ],
+        [
+          "bash",
+          "csrc/build_reference_gpu.sh"
+        ],
+        [
+          "bash",
+          "csrc/build_reference.sh"
+        ]
+      ],
+      "removed_built_files": [
+        "_dec_entry.abi3.so",
+        "bin/infer_worker",
+        "lib/head_project.hsaco",
+        "lib/libhsa_engine.so",
+        "lib/libhsa_reference.so",
+        "lib/libprepare_cpu.so",
+        "lib/model.hsaco",
+        "lib/model_reference.hsaco",
+        "lib/transfer.hsaco"
+      ],
+      "model_sha256": "0b92199cd6d5a752e327c79eb3231d9957b4f4b3dacfeb2881daeb32159e7b72",
+      "artifacts_original": {
+        "_dec_entry.abi3.so": "fba7956749447dd8742f52ae0ba750a4a6f5e658bbfa1767914d2758c773c022",
+        "bin/infer_worker": "9d12d9ed61ccc419005ed40244c27a7c1dd9e11cbb875bb181c2ed7ab32119e9",
+        "lib/head_project.hsaco": "7b794de7dce390f73af80520a50537776251ed927d0f896f2f210b9103ebe792",
+        "lib/libhsa_engine.so": "d17fef9821068f978efbe71661d855db269df2d4a322f672839bc468d1f6ef5e",
+        "lib/libhsa_reference.so": "2fa7b967604ddea805e0a5cd98b0c88ec61d7f9efe0c4ddc432c50286c76eece",
+        "lib/libprepare_cpu.so": "ddcc24568243a9683be3272148953646dca7920ed91c820f1d6ea40a6eeb2126",
+        "lib/model.hsaco": "fef837d347df9e803e362eccbb8db3f47e78d8d0ca9d48d15e1f66d12b2d7932",
+        "lib/model_reference.hsaco": "8d85f158eb6a82267e2cb779a648279784702df23389a10fd228ceedf77f8ffb",
+        "lib/transfer.hsaco": "1a2d1aa8180a9b176cf549b83f3711260902a4f17120e4440f0a34d9a0cd7688",
+        "weights/model.bin": "0b92199cd6d5a752e327c79eb3231d9957b4f4b3dacfeb2881daeb32159e7b72"
+      },
+      "artifacts_source": {
+        "_dec_entry.abi3.so": "12aa5ac74bfe6289a35d6cc9d7b4ca295aba923dabb72a5a38e0e91a18b78135",
+        "bin/infer_worker": "9d12d9ed61ccc419005ed40244c27a7c1dd9e11cbb875bb181c2ed7ab32119e9",
+        "lib/head_project.hsaco": "7b794de7dce390f73af80520a50537776251ed927d0f896f2f210b9103ebe792",
+        "lib/libhsa_engine.so": "d17fef9821068f978efbe71661d855db269df2d4a322f672839bc468d1f6ef5e",
+        "lib/libhsa_reference.so": "2fa7b967604ddea805e0a5cd98b0c88ec61d7f9efe0c4ddc432c50286c76eece",
+        "lib/libprepare_cpu.so": "ddcc24568243a9683be3272148953646dca7920ed91c820f1d6ea40a6eeb2126",
+        "lib/model.hsaco": "fef837d347df9e803e362eccbb8db3f47e78d8d0ca9d48d15e1f66d12b2d7932",
+        "lib/model_reference.hsaco": "8d85f158eb6a82267e2cb779a648279784702df23389a10fd228ceedf77f8ffb",
+        "lib/transfer.hsaco": "1a2d1aa8180a9b176cf549b83f3711260902a4f17120e4440f0a34d9a0cd7688",
+        "weights/model.bin": "0b92199cd6d5a752e327c79eb3231d9957b4f4b3dacfeb2881daeb32159e7b72"
+      },
+      "source_matches_original_artifacts": false,
+      "original": {
+        "package": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/stages/sprint13b-cw-1414380/orig/submission",
+        "val_shape": [
+          320,
+          128,
+          128
+        ],
+        "val_dtype": "uint8",
+        "val_dice": 0.7072117204372899,
+        "val_ms": 47.453917,
+        "public_shape": [
+          400,
+          128,
+          128
+        ],
+        "public_dtype": "uint8",
+        "public_times_ms": [
+          44.218283,
+          54.148846,
+          43.52954,
+          44.601424,
+          46.318762,
+          45.80502
+        ],
+        "public_mean3_ms": 47.29888966666667,
+        "public_mean6_ms": 46.43697916666667,
+        "public_median6_ms": 45.203222,
+        "public_hashes": [
+          "982c8512f8bb2ff8a6f909ea90c60f198c4b936ea08d6e2ca94079d3310b68f2",
+          "982c8512f8bb2ff8a6f909ea90c60f198c4b936ea08d6e2ca94079d3310b68f2",
+          "982c8512f8bb2ff8a6f909ea90c60f198c4b936ea08d6e2ca94079d3310b68f2",
+          "982c8512f8bb2ff8a6f909ea90c60f198c4b936ea08d6e2ca94079d3310b68f2",
+          "982c8512f8bb2ff8a6f909ea90c60f198c4b936ea08d6e2ca94079d3310b68f2",
+          "982c8512f8bb2ff8a6f909ea90c60f198c4b936ea08d6e2ca94079d3310b68f2"
+        ],
+        "public_same_mask": true
+      },
+      "source": {
+        "package": "[REMOTE_WORK_ROOT]/repro/full_20261220/repro/stages/sprint13b-cw-1414380/src/submission",
+        "val_shape": [
+          320,
+          128,
+          128
+        ],
+        "val_dtype": "uint8",
+        "val_dice": 0.7072117204372899,
+        "val_ms": 49.748757,
+        "public_shape": [
+          400,
+          128,
+          128
+        ],
+        "public_dtype": "uint8",
+        "public_times_ms": [
+          44.848516,
+          43.332848999999996,
+          45.375237999999996,
+          42.588066,
+          43.036297999999995,
+          43.194967999999996
+        ],
+        "public_mean3_ms": 44.518867666666665,
+        "public_mean6_ms": 43.729322499999995,
+        "public_median6_ms": 43.2639085,
+        "public_hashes": [
+          "982c8512f8bb2ff8a6f909ea90c60f198c4b936ea08d6e2ca94079d3310b68f2",
+          "982c8512f8bb2ff8a6f909ea90c60f198c4b936ea08d6e2ca94079d3310b68f2",
+          "982c8512f8bb2ff8a6f909ea90c60f198c4b936ea08d6e2ca94079d3310b68f2",
+          "982c8512f8bb2ff8a6f909ea90c60f198c4b936ea08d6e2ca94079d3310b68f2",
+          "982c8512f8bb2ff8a6f909ea90c60f198c4b936ea08d6e2ca94079d3310b68f2",
+          "982c8512f8bb2ff8a6f909ea90c60f198c4b936ea08d6e2ca94079d3310b68f2"
+        ],
+        "public_same_mask": true
+      },
+      "mask_equal_val": true,
+      "mask_equal_public": true
+    }
+  }
+}
