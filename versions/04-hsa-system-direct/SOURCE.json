@@ -1,0 +1,204 @@
+{
+  "stage": 4,
+  "slug": "hsa-system-direct",
+  "tag": "stage/04-hsa-system-direct",
+  "title": "hsa-system-direct",
+  "source_archive": "hsa-system-direct.zip",
+  "source_archive_sha256": "d60b63d8706d629647aa39f1f4b7306f6e6a86859b0ed338cb17482e8b2b050e",
+  "source_archive_bytes": 3429432,
+  "source_archive_entries": 129,
+  "included_files": [
+    "requirements.txt",
+    "submission/EARLY_CPU.md",
+    "submission/HSA_DIRECT.md",
+    "submission/QUEUE_PREFAULT.md",
+    "submission/csrc/attention.hip",
+    "submission/csrc/build.sh",
+    "submission/csrc/build_early.sh",
+    "submission/csrc/build_native_all.sh",
+    "submission/csrc/build_queue_prefault.sh",
+    "submission/csrc/conv2d.hip",
+    "submission/csrc/conv2d_dilated.hip",
+    "submission/csrc/conv2d_fp16.hip",
+    "submission/csrc/conv2d_fp16p2.hip",
+    "submission/csrc/conv2d_np.hip",
+    "submission/csrc/conv_mmac.hip",
+    "submission/csrc/exit_config.inc",
+    "submission/csrc/exit_ops.hip",
+    "submission/csrc/exports.map",
+    "submission/csrc/fast_edges.hip",
+    "submission/csrc/host_early.cpp",
+    "submission/csrc/host_np.inc",
+    "submission/csrc/host_overlap.cpp",
+    "submission/csrc/native/build.sh",
+    "submission/csrc/native/engine.cpp",
+    "submission/csrc/native/extract_gpu.sh",
+    "submission/csrc/native/generate.py",
+    "submission/csrc/native/manifest.inc",
+    "submission/csrc/native/manifest.json",
+    "submission/csrc/native/metadata.txt",
+    "submission/csrc/native/stream.inc",
+    "submission/csrc/native/writer.inc",
+    "submission/csrc/prepare_cpu.cpp",
+    "submission/csrc/queue_prefault.c",
+    "submission/csrc/readout_values.hip",
+    "submission/csrc/stream.inc",
+    "submission/csrc/unet_np.hip",
+    "submission/main.py",
+    "submission/training/README.md",
+    "submission/training/attention/attention.hip",
+    "submission/training/attention/bench.py",
+    "submission/training/attention/fit.json",
+    "submission/training/attention/fit.py",
+    "submission/training/attention/probe.py",
+    "submission/training/attention/train.py",
+    "submission/training/baseline.json",
+    "submission/training/continuation-results.json",
+    "submission/training/continue.py",
+    "submission/training/early_exit/confirm.py",
+    "submission/training/early_exit/exit_bench.py",
+    "submission/training/early_exit/exit_fit.py",
+    "submission/training/early_exit/exit_ops.hip",
+    "submission/training/early_exit/fit.json",
+    "submission/training/early_exit/selection.json",
+    "submission/training/fault_geometry/diagnose.py",
+    "submission/training/fault_geometry/light.py",
+    "submission/training/fault_geometry/phase_head.hip",
+    "submission/training/fault_geometry/recipe.py",
+    "submission/training/fault_geometry/selection.json",
+    "submission/training/fault_geometry/startup.py",
+    "submission/training/fault_geometry/train.py",
+    "submission/training/fault_geometry/verify.py",
+    "submission/training/fusion_20261122/README.md",
+    "submission/training/fusion_20261122/compare.py",
+    "submission/training/fusion_20261122/confirm.py",
+    "submission/training/fusion_20261122/measurements.json",
+    "submission/training/mirror_stream/fast_edges.hip",
+    "submission/training/mirror_stream/heads_native.py",
+    "submission/training/mirror_stream/mirror.py",
+    "submission/training/mirror_stream/neighbor-results.json",
+    "submission/training/mirror_stream/neighbor.py",
+    "submission/training/mirror_stream/neighbor_tiled.hip",
+    "submission/training/mirror_stream/package.py",
+    "submission/training/mirror_stream/readout.py",
+    "submission/training/mirror_stream/recipe.py",
+    "submission/training/mirror_stream/selection.json",
+    "submission/training/mirror_stream/speed.py",
+    "submission/training/mirror_stream/stream.inc",
+    "submission/training/protocol.json",
+    "submission/training/pruning/bridge_fit.py",
+    "submission/training/pruning/export_weights.py",
+    "submission/training/pruning/prune_fit.py",
+    "submission/training/pruning/prune_native.py",
+    "submission/training/pruning/selection.json",
+    "submission/training/review/bench.py",
+    "submission/training/review/capacity_training-protocol.json",
+    "submission/training/review/capacity_training-summary.json",
+    "submission/training/review/finalize.py",
+    "submission/training/review/models_host.inc",
+    "submission/training/review/native_prepare.py",
+    "submission/training/review/new_training-protocol.json",
+    "submission/training/review/new_training-summary.json",
+    "submission/training/review/pack16.py",
+    "submission/training/review/pack32.py",
+    "submission/training/review/recipe.py",
+    "submission/training/review/reproduce_small.py",
+    "submission/training/review/train_new.py",
+    "submission/training/review/training_helpers.py",
+    "submission/training/review/tricks_training.py",
+    "submission/training/review/tune.py",
+    "submission/training/review/verify_new.py",
+    "submission/training/review/weight-average.json",
+    "submission/training/review/weight-average.py",
+    "submission/training/run.py",
+    "submission/training/summary.json",
+    "submission/training/teacher_upgrade_20261123/README.md",
+    "submission/training/teacher_upgrade_20261123/confirm_full.py",
+    "submission/training/teacher_upgrade_20261123/finalize_teacher.py",
+    "submission/training/teacher_upgrade_20261123/fresh_student.py",
+    "submission/training/teacher_upgrade_20261123/results.json",
+    "submission/training/teacher_upgrade_20261123/student.py",
+    "submission/training/teacher_upgrade_20261123/teacher.py",
+    "submission/training/teacher_upgrade_20261123/teacher_widen.py",
+    "submission/training/teacher_upgrade_20261123/verify_fresh.py",
+    "submission/training/teacher_upgrade_20261123/widen.py",
+    "submission/weights/export.py"
+  ],
+  "excluded_files": [
+    {
+      "path": "submission/csrc/attention_weights.inc",
+      "reason": "generated weight header (teacher/student attention weights)"
+    },
+    {
+      "path": "submission/csrc/exit_weights.inc",
+      "reason": "generated weight header"
+    },
+    {
+      "path": "submission/lib/libearly_host.so",
+      "reason": "compiled artifact or model weight (source-only archive)"
+    },
+    {
+      "path": "submission/lib/libhsa_engine.so",
+      "reason": "compiled artifact or model weight (source-only archive)"
+    },
+    {
+      "path": "submission/lib/libinput_overlap.so",
+      "reason": "compiled artifact or model weight (source-only archive)"
+    },
+    {
+      "path": "submission/lib/libpra4swpu_unet.so",
+      "reason": "compiled artifact or model weight (source-only archive)"
+    },
+    {
+      "path": "submission/lib/libprepare_cpu.so",
+      "reason": "compiled artifact or model weight (source-only archive)"
+    },
+    {
+      "path": "submission/lib/libqueue_prefault.so",
+      "reason": "compiled artifact or model weight (source-only archive)"
+    },
+    {
+      "path": "submission/lib/model.hsaco",
+      "reason": "compiled artifact or model weight (source-only archive)"
+    },
+    {
+      "path": "submission/training/attention/attention.pt",
+      "reason": "compiled artifact or model weight (source-only archive)"
+    },
+    {
+      "path": "submission/training/early_exit/exit.pt",
+      "reason": "compiled artifact or model weight (source-only archive)"
+    },
+    {
+      "path": "submission/training/mirror_stream/initial-folded.pt",
+      "reason": "compiled artifact or model weight (source-only archive)"
+    },
+    {
+      "path": "submission/training/mirror_stream/readout.pt",
+      "reason": "compiled artifact or model weight (source-only archive)"
+    },
+    {
+      "path": "submission/weights/model.bin",
+      "reason": "compiled artifact or model weight (source-only archive)"
+    }
+  ],
+  "verification": {
+    "source": "repro/early_chain/early_chain_results.json",
+    "build_ok": true,
+    "variants": [
+      "orig",
+      "src"
+    ],
+    "mask_equal": true,
+    "public400_mean6_ms": {
+      "original": 138.0712568331243,
+      "source": 137.06571900002018
+    },
+    "note": "Nov25 direct HSA system dispatch; supplied model.hsaco verified"
+  },
+  "history_400_or_recorded_ms": "119.797 / 118.379",
+  "reproduced_original_ms": "138.1",
+  "reproduced_source_ms": "137.1",
+  "dice_320": "0.667703",
+  "dice_split": "旧公开 1280/320"
+}
