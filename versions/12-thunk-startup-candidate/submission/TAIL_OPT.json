@@ -1,0 +1,16 @@
+{
+  "base_archive": "thunk-threshold-candidate.zip",
+  "base_sha256": "3c00944319c0c3978b2a7479f389a605aebf42429e270521dd48874685065825",
+  "probability_threshold": 0.47,
+  "logit_threshold_float32": -0.1201443150639534,
+  "checkpoint_unchanged": true,
+  "expected_validation_dice": 0.6611321981452105,
+  "shared_output_prepared_in_cpu_thread": true,
+  "shared_output_registration_fallback": true,
+  "notify_synchronously": true,
+  "output_pool_signal_one": true,
+  "output_threads_exit_while_io_drains": true,
+  "cpu_allocation": 4,
+  "gpu_allocation": 1,
+  "batch_size": 100
+}
