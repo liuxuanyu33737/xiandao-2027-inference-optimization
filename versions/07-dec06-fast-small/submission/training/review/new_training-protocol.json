@@ -1,0 +1,32 @@
+{
+  "train": [
+    0,
+    1280
+  ],
+  "calibration": [
+    1280,
+    1440
+  ],
+  "audit": [
+    1440,
+    1600
+  ],
+  "epochs": 60,
+  "seed": 20261121,
+  "arms": [
+    "control",
+    "ricap",
+    "random_erasing",
+    "distillation",
+    "hflip_only",
+    "batch64_scaled_lr",
+    "adabound",
+    "mixup_beta",
+    "dropout"
+  ],
+  "initial_checkpoint": "outputs/slurm-1176848/continue/bn_dilate300/best.pt",
+  "teacher": "Width24+32 original/hflip mean logits on training images only, Bernoulli KL temperature2 coefficient0.5 with foreground band weight5",
+  "optimizers": "AdamW1e-4 cosine to1e-5; batch64 uses2x LR; AdaBound final_lr0.01 and gamma0.001 with coupled L2",
+  "selection": "Calibration Dice@0.50 only. Trained checkpoint selected even if worse than starting checkpoint; starting baseline compared separately.",
+  "caveat": "Same observed public validation halves, one seed, short fine-tuning screen. Hflip_only is a small augmentation-policy comparison, not a full AutoAugment search."
+}
