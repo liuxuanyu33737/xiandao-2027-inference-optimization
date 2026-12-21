@@ -1,0 +1,171 @@
+{
+  "stage": 15,
+  "slug": "speed12-small-1410154",
+  "tag": "stage/15-speed12-small-1410154",
+  "title": "speed12-small-1410154",
+  "source_archive": "speed12-small-1410154.zip",
+  "source_archive_sha256": "d315dd0b7dfed4144f316fb979f12d539f793912e13c72daa4e774ec5b1f2132",
+  "source_archive_bytes": 6546310,
+  "source_archive_entries": 93,
+  "included_files": [
+    "requirements.txt",
+    "submission/BUILD_MENTOR12.md",
+    "submission/THRESHOLD.json",
+    "submission/__init__.py",
+    "submission/csrc/attention.hip",
+    "submission/csrc/build.sh",
+    "submission/csrc/build_dec_entry.sh",
+    "submission/csrc/build_early.sh",
+    "submission/csrc/build_gpu_transfer.sh",
+    "submission/csrc/build_head_project.sh",
+    "submission/csrc/build_model_features.sh",
+    "submission/csrc/build_native_all.sh",
+    "submission/csrc/build_queue_prefault.sh",
+    "submission/csrc/build_reference.sh",
+    "submission/csrc/build_reference_gpu.sh",
+    "submission/csrc/build_thunk.sh",
+    "submission/csrc/build_under100.sh",
+    "submission/csrc/build_worker.sh",
+    "submission/csrc/conv2d.hip",
+    "submission/csrc/conv2d_dilated.hip",
+    "submission/csrc/conv2d_fp16.hip",
+    "submission/csrc/conv2d_fp16p2.hip",
+    "submission/csrc/conv2d_np.hip",
+    "submission/csrc/conv_mmac.hip",
+    "submission/csrc/dec_entry.c",
+    "submission/csrc/exit_config.inc",
+    "submission/csrc/exit_ops.hip",
+    "submission/csrc/exports.map",
+    "submission/csrc/fast_edges.hip",
+    "submission/csrc/generate_head_manifest.py",
+    "submission/csrc/generate_thunk_manifest.py",
+    "submission/csrc/head_project.hip",
+    "submission/csrc/head_projection.json",
+    "submission/csrc/host_early.cpp",
+    "submission/csrc/host_np.inc",
+    "submission/csrc/host_overlap.cpp",
+    "submission/csrc/kmt_copy.hip",
+    "submission/csrc/model_features.hip",
+    "submission/csrc/native/build.sh",
+    "submission/csrc/native/engine.cpp",
+    "submission/csrc/native/engine_reference.cpp",
+    "submission/csrc/native/extract_gpu.sh",
+    "submission/csrc/native/generate.py",
+    "submission/csrc/native/head_manifest.inc",
+    "submission/csrc/native/manifest.inc",
+    "submission/csrc/native/manifest.json",
+    "submission/csrc/native/manifest_reference.inc",
+    "submission/csrc/native/metadata.txt",
+    "submission/csrc/native/overlap_ipc.h",
+    "submission/csrc/native/stream.inc",
+    "submission/csrc/native/thunk_manifest.inc",
+    "submission/csrc/native/writer.inc",
+    "submission/csrc/output_pool.h",
+    "submission/csrc/overlap_entry.c",
+    "submission/csrc/overlap_ipc.h",
+    "submission/csrc/overlap_worker.c",
+    "submission/csrc/prepare_cpu.cpp",
+    "submission/csrc/prepare_light.c",
+    "submission/csrc/queue_prefault.c",
+    "submission/csrc/queue_reference.c",
+    "submission/csrc/readout_values.hip",
+    "submission/csrc/reference_gpu/attention.hip",
+    "submission/csrc/reference_gpu/conv_mmac.hip",
+    "submission/csrc/reference_gpu/fast_edges.hip",
+    "submission/csrc/reference_gpu/generate.py",
+    "submission/csrc/reference_gpu/manifest.inc",
+    "submission/csrc/reference_gpu/manifest.json",
+    "submission/csrc/reference_gpu/metadata.txt",
+    "submission/csrc/reference_gpu/model_features.hip",
+    "submission/csrc/reference_gpu/readout_values.hip",
+    "submission/csrc/stream.inc",
+    "submission/csrc/unet_np.hip",
+    "submission/main.py",
+    "submission/training/README.md",
+    "submission/training/models.py",
+    "submission/training/reproduce.py",
+    "submission/training/split.json"
+  ],
+  "excluded_files": [
+    {
+      "path": "submission/_dec_entry.abi3.so",
+      "reason": "compiled artifact or model weight (source-only archive)"
+    },
+    {
+      "path": "submission/bin/infer_worker",
+      "reason": "compiled artifact or model weight (source-only archive)"
+    },
+    {
+      "path": "submission/csrc/attention_weights.inc",
+      "reason": "generated weight header (teacher/student attention weights)"
+    },
+    {
+      "path": "submission/csrc/exit_weights.inc",
+      "reason": "generated weight header"
+    },
+    {
+      "path": "submission/csrc/reference_gpu/attention_weights.inc",
+      "reason": "generated weight header (teacher/student attention weights)"
+    },
+    {
+      "path": "submission/lib/head_project.hsaco",
+      "reason": "compiled artifact or model weight (source-only archive)"
+    },
+    {
+      "path": "submission/lib/libhsa_engine.so",
+      "reason": "compiled artifact or model weight (source-only archive)"
+    },
+    {
+      "path": "submission/lib/libhsa_reference.so",
+      "reason": "compiled artifact or model weight (source-only archive)"
+    },
+    {
+      "path": "submission/lib/libprepare_cpu.so",
+      "reason": "compiled artifact or model weight (source-only archive)"
+    },
+    {
+      "path": "submission/lib/model.hsaco",
+      "reason": "compiled artifact or model weight (source-only archive)"
+    },
+    {
+      "path": "submission/lib/model_reference.hsaco",
+      "reason": "compiled artifact or model weight (source-only archive)"
+    },
+    {
+      "path": "submission/lib/transfer.hsaco",
+      "reason": "compiled artifact or model weight (source-only archive)"
+    },
+    {
+      "path": "submission/training/phase_init.pt",
+      "reason": "compiled artifact or model weight (source-only archive)"
+    },
+    {
+      "path": "submission/training/student.pt",
+      "reason": "compiled artifact or model weight (source-only archive)"
+    },
+    {
+      "path": "submission/training/teacher_recipe.json",
+      "reason": "teammate K136 teacher recipe (withheld)"
+    },
+    {
+      "path": "submission/weights/model.bin",
+      "reason": "compiled artifact or model weight (source-only archive)"
+    }
+  ],
+  "verification": {
+    "source": "repro/replay_results.json",
+    "build_ok": true,
+    "measure_ok": true,
+    "mask_equal_val": true,
+    "mask_equal_public": true,
+    "public400_mean6_ms": {
+      "original": 45.56972883333333,
+      "source": 44.515786
+    }
+  },
+  "history_400_or_recorded_ms": "48.641",
+  "reproduced_original_ms": "45.57",
+  "reproduced_source_ms": "44.52",
+  "dice_320": "0.702988",
+  "dice_split": "K136 1280/320"
+}

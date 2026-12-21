@@ -1,0 +1,19 @@
+{
+  "name": "hidden",
+  "parameters": 169010,
+  "batch": 96,
+  "epoch": 65,
+  "training_seed": 13401,
+  "threshold_probability": 0.3919880516507968,
+  "threshold_logit_float32": -0.4389631748199463,
+  "comparison": ">",
+  "input": "NHW float32",
+  "output": "NHW uint8",
+  "sha256_model": "94383d1391e68cdfaea9f8bf5cf6e31595fbf377166bf2845e6a137d0cec4c00",
+  "kernel_shape": [
+    15,
+    3
+  ],
+  "host": "base",
+  "first_batch": 96
+}
