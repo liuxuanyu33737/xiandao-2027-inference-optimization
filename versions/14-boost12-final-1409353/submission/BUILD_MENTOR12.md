@@ -1,0 +1,13 @@
+# Long trace student
+One 169010-parameter student trained on 1280 public images, with training-only distillation from the K136 four-model teacher shared by [TEACHER_ACCOUNT]. The new 15 by 3 input layer uses embedded coefficients in both fast_edges.hip files. See training/README.md for the offline recipe and source of training weights. No teacher, ensemble, test-time augmentation, or input-dependent thresholds are used at inference. The decision uses a strict FP32 comparison with the logit in THRESHOLD.json.
+
+Use Python 3.11 on the competition image and load compiler/gcc/12.2.0 and compiler/dtk/25.04.2. The compiled target is gfx936. With the supplied weights and generated constant arrays in the source tree, rebuild from the submission directory in this order.
+
+    bash csrc/build_gpu_transfer.sh
+    bash csrc/build_model_features.sh
+    bash csrc/build_head_project.sh
+    bash csrc/build_thunk.sh
+    bash csrc/build_reference_gpu.sh
+    bash csrc/build_reference.sh
+
+Call submission.main.main(input_path, output_path, "cuda:0") in a fresh interpreter. Both input and output use 128 by 128 NHW NumPy arrays, float32 in and uint8 out. Inference has fixed batch size 100, including a smaller last batch when necessary. All output writes, cleanup and child process collection finish by Python process exit. The public validation split and training audit are retained separately in the experiment directory.
