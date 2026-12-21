@@ -1,0 +1,59 @@
+{
+  "train": [
+    0,
+    1280
+  ],
+  "calibration": [
+    1280,
+    1440
+  ],
+  "audit": [
+    1440,
+    1600
+  ],
+  "threshold": 0.5,
+  "audit_caveat": "Both validation halves were observed in previous project rounds.",
+  "optimizer": "AdamW lr=.001 wd=.0001, cosine to .00005",
+  "batch": 32,
+  "seed": 20261216,
+  "mixed_precision": true,
+  "peer_weights_used": false,
+  "specs": [
+    {
+      "name": "bn_base200",
+      "epochs": 200,
+      "augment": false,
+      "focal": false,
+      "aux": false,
+      "dilation": 1,
+      "refresh": false
+    },
+    {
+      "name": "bn_affine200",
+      "epochs": 200,
+      "augment": true,
+      "focal": false,
+      "aux": false,
+      "dilation": 1,
+      "refresh": false
+    },
+    {
+      "name": "bn_full300",
+      "epochs": 300,
+      "augment": true,
+      "focal": true,
+      "aux": true,
+      "dilation": 1,
+      "refresh": true
+    },
+    {
+      "name": "bn_dilate300",
+      "epochs": 300,
+      "augment": true,
+      "focal": true,
+      "aux": true,
+      "dilation": 2,
+      "refresh": true
+    }
+  ]
+}

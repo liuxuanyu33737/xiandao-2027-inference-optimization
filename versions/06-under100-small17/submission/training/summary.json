@@ -1,0 +1,182 @@
+[
+  {
+    "spec": {
+      "name": "bn_base200",
+      "epochs": 200,
+      "augment": false,
+      "focal": false,
+      "aux": false,
+      "dilation": 1,
+      "refresh": false
+    },
+    "epoch": 85,
+    "statistics": "augmented",
+    "calibration": {
+      "dice": 0.5884131533762476,
+      "tp": 43008,
+      "fp": 21725,
+      "fn": 38442,
+      "precision": 0.6643906508272442,
+      "recall": 0.5280294659300184,
+      "threshold": 0.5
+    },
+    "fold_max_abs": 5.054473876953125e-05,
+    "audit": {
+      "dice": 0.5890895267059494,
+      "tp": 46488,
+      "fp": 24953,
+      "fn": 39901,
+      "precision": 0.6507187749331617,
+      "recall": 0.5381240667214576,
+      "threshold": 0.5
+    },
+    "all320": {
+      "dice": 0.5887642962636466,
+      "tp": 89496,
+      "fp": 46678,
+      "fn": 78343,
+      "precision": 0.6572179711251781,
+      "recall": 0.5332252932870191,
+      "threshold": 0.5
+    },
+    "seconds": 332.8320876159705,
+    "checkpoint": "outputs/slurm-1171593/learn570-training/bn_base200/best.pt",
+    "sha256": "fe4f48ca77f17bf576019a74f250e9a2792fc1dc1a0fc2a87f32f8dccfaf3bf0",
+    "parameters": 487009
+  },
+  {
+    "spec": {
+      "name": "bn_affine200",
+      "epochs": 200,
+      "augment": true,
+      "focal": false,
+      "aux": false,
+      "dilation": 1,
+      "refresh": false
+    },
+    "epoch": 155,
+    "statistics": "augmented",
+    "calibration": {
+      "dice": 0.635348801767821,
+      "tp": 50028,
+      "fp": 26004,
+      "fn": 31422,
+      "precision": 0.6579861111111112,
+      "recall": 0.6142173112338858,
+      "threshold": 0.5
+    },
+    "fold_max_abs": 2.288818359375e-05,
+    "audit": {
+      "dice": 0.6403004681794244,
+      "tp": 55321,
+      "fp": 31087,
+      "fn": 31068,
+      "precision": 0.6402300712896954,
+      "recall": 0.6403708805519222,
+      "threshold": 0.5
+    },
+    "all320": {
+      "dice": 0.6379394390802927,
+      "tp": 105349,
+      "fp": 57091,
+      "fn": 62490,
+      "precision": 0.6485409997537552,
+      "recall": 0.6276789065711783,
+      "threshold": 0.5
+    },
+    "seconds": 335.74032560223714,
+    "checkpoint": "outputs/slurm-1171593/learn570-training/bn_affine200/best.pt",
+    "sha256": "cb0e91ef6ccf8f7a8efac992cf7e266c4a5bd77675a19181bbeb8427fc7e6c05",
+    "parameters": 487009
+  },
+  {
+    "spec": {
+      "name": "bn_full300",
+      "epochs": 300,
+      "augment": true,
+      "focal": true,
+      "aux": true,
+      "dilation": 1,
+      "refresh": true
+    },
+    "epoch": 300,
+    "statistics": "train_refresh",
+    "calibration": {
+      "dice": 0.652233822014226,
+      "tp": 52542,
+      "fp": 27122,
+      "fn": 28908,
+      "precision": 0.6595450893753766,
+      "recall": 0.6450828729281768,
+      "threshold": 0.5
+    },
+    "fold_max_abs": 3.4332275390625e-05,
+    "audit": {
+      "dice": 0.6552756439222774,
+      "tp": 58005,
+      "fp": 32646,
+      "fn": 28384,
+      "precision": 0.6398715954595096,
+      "recall": 0.671439650881478,
+      "threshold": 0.5
+    },
+    "all320": {
+      "dice": 0.6538263631363225,
+      "tp": 110547,
+      "fp": 59768,
+      "fn": 57292,
+      "precision": 0.6490737750638522,
+      "recall": 0.6586490624944142,
+      "threshold": 0.5
+    },
+    "seconds": 537.8259092201479,
+    "checkpoint": "outputs/slurm-1171593/learn570-training/bn_full300/best.pt",
+    "sha256": "28331e5acdec4a71b8a168b200a73986105f883101d3df6833b971b196429cd5",
+    "parameters": 487009
+  },
+  {
+    "spec": {
+      "name": "bn_dilate300",
+      "epochs": 300,
+      "augment": true,
+      "focal": true,
+      "aux": true,
+      "dilation": 2,
+      "refresh": true
+    },
+    "epoch": 300,
+    "statistics": "train_refresh",
+    "calibration": {
+      "dice": 0.6513746724027097,
+      "tp": 52691,
+      "fp": 27643,
+      "fn": 28759,
+      "precision": 0.655899121169119,
+      "recall": 0.6469122160834868,
+      "threshold": 0.5
+    },
+    "fold_max_abs": 2.86102294921875e-05,
+    "audit": {
+      "dice": 0.6608151384456621,
+      "tp": 58912,
+      "fp": 33000,
+      "fn": 27477,
+      "precision": 0.640960919140047,
+      "recall": 0.6819386727476878,
+      "threshold": 0.5
+    },
+    "all320": {
+      "dice": 0.6563241542555538,
+      "tp": 111603,
+      "fp": 60643,
+      "fn": 56236,
+      "precision": 0.6479279634940724,
+      "recall": 0.6649408063680075,
+      "threshold": 0.5
+    },
+    "seconds": 542.0132780992426,
+    "checkpoint": "outputs/slurm-1171593/learn570-training/bn_dilate300/best.pt",
+    "sha256": "0bfbb0a9be1dc40c1f7077303396fcd7d10ab4ebd828e241c02457f6039d5ec6",
+    "parameters": 487009
+  }
+]

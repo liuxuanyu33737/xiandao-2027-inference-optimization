@@ -1,0 +1,57 @@
+{
+  "selected_weights": "original",
+  "selected_runtime": "both",
+  "eligible_by_calibration": "mirror_teacher",
+  "audit_pass": false,
+  "results": {
+    "original": {
+      "calibration": 0.6598461926374181,
+      "audit": 0.6711932834793779,
+      "all320": 0.6657878300141735,
+      "val_hash": "306a8f81252e505a8d062e5afb6175566ba83dd1633dde5c4178b4314a68064a"
+    },
+    "paired_control": {
+      "calibration": 0.6600624270895734,
+      "audit": 0.670777994062692,
+      "all320": 0.6656708882063365,
+      "val_hash": "d7b87e22df0002304f1619614a50395a24a1772b5d4a7eb4c5318e0c1a232295"
+    },
+    "mirror_teacher": {
+      "calibration": 0.6603796153482955,
+      "audit": 0.6710516515312115,
+      "all320": 0.6659667646529486,
+      "val_hash": "c34d1f950b6c6087043ac42d19c24e19b587bfeda668a48c496493dac9f9adb0"
+    }
+  },
+  "selected_checkpoints": {
+    "paired_control": {
+      "threshold": 0.45,
+      "cal": 0.6600242155181112,
+      "epoch": 4,
+      "mix": 0.35
+    },
+    "mirror_teacher": {
+      "threshold": 0.45,
+      "cal": 0.6604387649113972,
+      "epoch": 16,
+      "mix": 0.35
+    }
+  },
+  "hashes": {
+    "odd": "7412a4fe94ec95fffda498518e0083eae1fc08fe8845e1bd956ea290a1ded66b",
+    "validation": "306a8f81252e505a8d062e5afb6175566ba83dd1633dde5c4178b4314a68064a",
+    "public": "f02d6d6783e07aed34deb1cff45819e645581b25f3ca0f64ae3691c2e57b0158"
+  },
+  "train_images": [
+    0,
+    1280
+  ],
+  "calibration_images": [
+    1280,
+    1440
+  ],
+  "audit_images": [
+    1440,
+    1600
+  ]
+}
