@@ -1,0 +1,65 @@
+{
+  "epochs": 300,
+  "seed": 20261216,
+  "train": [
+    0,
+    1280
+  ],
+  "calibration": [
+    1280,
+    1440
+  ],
+  "audit": [
+    1440,
+    1600
+  ],
+  "selection": "dice@0.50 on calibration, evaluated every 5 epochs, BN refreshed every 20",
+  "source": "trick catalogue screening, official data only",
+  "specs": [
+    {
+      "epochs": null,
+      "augment": true,
+      "focal": true,
+      "aux": true,
+      "dilation": 2,
+      "refresh": true,
+      "width": 16,
+      "mixup": 0.0,
+      "cutout": 0.0,
+      "smoothing": 0.0,
+      "ema": 0.0,
+      "warmup": 0,
+      "name": "control"
+    },
+    {
+      "epochs": null,
+      "augment": true,
+      "focal": true,
+      "aux": true,
+      "dilation": 2,
+      "refresh": true,
+      "width": 24,
+      "mixup": 0.0,
+      "cutout": 0.0,
+      "smoothing": 0.0,
+      "ema": 0.0,
+      "warmup": 0,
+      "name": "width24"
+    },
+    {
+      "epochs": null,
+      "augment": true,
+      "focal": true,
+      "aux": true,
+      "dilation": 2,
+      "refresh": true,
+      "width": 32,
+      "mixup": 0.0,
+      "cutout": 0.0,
+      "smoothing": 0.0,
+      "ema": 0.0,
+      "warmup": 0,
+      "name": "width32"
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+// One 16-dimensional head on the 16 x 16 bottleneck map, with learned projections.
+namespace fault_attention {
+#include "attention_weights.inc"
+constexpr int N=256, D=16;
+__global__ void project_qkv(const float* x,float* qkv){
+    int t=threadIdx.x, channel=blockIdx.x,b=blockIdx.y;
+    float z=0.f;
+    #pragma unroll 4
+    for(int c=0;c<128;++c)z=fmaf(x[(b*128+c)*N+t],qkv_w[channel*128+c],z);
+    qkv[(b*48+channel)*N+t]=z;
+}
+__global__ void add_projection(float* x,const float* context){
+    int t=threadIdx.x,c=blockIdx.x,b=blockIdx.y;
+    float z=0.f;
+    #pragma unroll
+    for(int j=0;j<D;++j)z=fmaf(context[(b*D+j)*N+t],out_w[c*D+j],z);
+    x[(b*128+c)*N+t]+=z;
+}
+__global__ void scores(const float* qkv,float* matrix){
+    int key=threadIdx.x,query=blockIdx.x,b=blockIdx.y;
+    const float* q=qkv+b*48*N;
+    const float* k=q+D*N;
+    float z=0.f;
+    #pragma unroll
+    for(int d=0;d<D;++d)z=fmaf(q[d*N+query],k[d*N+key],z);
+    matrix[(b*N+query)*N+key]=z*.25f;
+}
+__global__ void normalize(float* matrix){
+    __shared__ float reduce[N];
+    int k=threadIdx.x;
+    float* row=matrix+(blockIdx.y*N+blockIdx.x)*N;
+    float z=row[k];
+    reduce[k]=z;__syncthreads();
+    for(int step=N/2;step;step/=2){
+        if(k<step)reduce[k]=fmaxf(reduce[k],reduce[k+step]);
+        __syncthreads();
+    }
+    float p=expf(z-reduce[0]);
+    __syncthreads();
+    reduce[k]=p;__syncthreads();
+    for(int step=N/2;step;step/=2){
+        if(k<step)reduce[k]+=reduce[k+step];
+        __syncthreads();
+    }
+    row[k]=p/reduce[0];
+}
+__global__ void weighted(const float* qkv,const float* matrix,float* context){
+    int key=threadIdx.x%32,query=blockIdx.x*8+threadIdx.x/32,b=blockIdx.y;
+    const float* row=matrix+(b*N+query)*N;
+    const float* v=qkv+(b*48+2*D)*N;
+    #pragma unroll
+    for(int d=0;d<D;++d){
+        float val=0.f;
+        #pragma unroll
+        for(int j=key;j<N;j+=32)val=fmaf(row[j],v[d*N+j],val);
+        for(int off=16;off;off/=2)val+=__shfl_xor(val,off,32);
+        if(key==0)context[(b*D+d)*N+query]=val;
+    }
+}
+// Eight queries share one 32-key K/V tile. Retain the scaled running sum,
+// maximum and denominator between tiles without storing a global N x N matrix.
+__global__ void streaming(const float* qkv,float* context){
+    __shared__ float keys[D][32],values[32][D+1],probs[8][32];
+    int tid=threadIdx.x,lane=tid%32,row=tid/32;
+    int query=blockIdx.x*8+row,b=blockIdx.y;
+    const float* q=qkv+b*48*N;
+    const float* k=q+D*N;
+    const float* v=k+D*N;
+    float maxval=-INFINITY,total=0.f,acc=0.f;
+    for(int start=0;start<N;start+=32){
+        for(int i=tid;i<D*32;i+=256){
+            int d=i/32,j=i%32;
+            keys[d][j]=k[d*N+start+j];
+            values[j][d]=v[d*N+start+j];
+        }
+        __syncthreads();
+        float z=0.f;
+        #pragma unroll
+        for(int d=0;d<D;++d)z=fmaf(q[d*N+query],keys[d][lane],z);
+        z*=.25f;
+        float top=z;
+        for(int off=16;off;off/=2)top=fmaxf(top,__shfl_xor(top,off,32));
+        top=fmaxf(top,maxval);
+        float rescale=expf(maxval-top),prob=expf(z-top);
+        probs[row][lane]=prob;
+        float sum=prob;
+        for(int off=16;off;off/=2)sum+=__shfl_xor(sum,off,32);
+        total=total*rescale+sum;maxval=top;
+        __syncthreads();
+        if(lane<D){
+            acc*=rescale;
+            #pragma unroll
+            for(int j=0;j<32;++j)acc=fmaf(probs[row][j],values[j][lane],acc);
+        }
+        __syncthreads();
+    }
+    if(lane<D)context[(b*D+lane)*N+query]=acc/total;
+}
+int apply(float* x,float* scratch,int b){
+    float* qkv=scratch;
+    float* context=qkv+b*48*N;
+    hipLaunchKernelGGL(project_qkv,dim3(48,b),dim3(N),0,0,x,qkv);
+    if(hipGetLastError()!=hipSuccess)return 31;
+#ifdef FAULT_STREAMING
+    hipLaunchKernelGGL(streaming,dim3(N/8,b),dim3(256),0,0,qkv,context);
+#else
+    float* matrix=context+b*D*N;
+    hipLaunchKernelGGL(scores,dim3(N,b),dim3(N),0,0,qkv,matrix);
+    if(hipGetLastError()!=hipSuccess)return 32;
+    hipLaunchKernelGGL(normalize,dim3(N,b),dim3(N),0,0,matrix);
+    if(hipGetLastError()!=hipSuccess)return 33;
+    hipLaunchKernelGGL(weighted,dim3(N/8,b),dim3(256),0,0,qkv,matrix,context);
+#endif
+    if(hipGetLastError()!=hipSuccess)return 34;
+    hipLaunchKernelGGL(add_projection,dim3(128,b),dim3(N),0,0,x,context);
+    return static_cast<int>(hipGetLastError());
+}
+}
+// Diagnostic entry accepts device pointers only; the submitted main uses run_inference.
+extern "C" int fault_attention_device(float* x,float* scratch,int n){
+    return fault_attention::apply(x,scratch,n);
+}
