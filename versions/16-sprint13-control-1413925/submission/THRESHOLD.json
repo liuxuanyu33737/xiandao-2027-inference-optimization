@@ -1,0 +1,20 @@
+{
+  "name": "control",
+  "parameters": 169010,
+  "batch": 96,
+  "epoch": 20,
+  "training_seed": 15173,
+  "threshold_probability": 0.3987353493617985,
+  "threshold_logit_float32": -0.4107372760772705,
+  "comparison": ">",
+  "input": "NHW float32",
+  "output": "NHW uint8",
+  "sha256_model": "ea5a9545f9cb192d7061e431b806f0220193096f2d7673c284b038af9a1cafb9",
+  "kernel_shape": [
+    15,
+    3
+  ],
+  "host": "retire_uploads",
+  "first_batch": 96,
+  "gpu": "widepool"
+}

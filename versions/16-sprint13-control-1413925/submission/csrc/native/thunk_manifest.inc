@@ -1,0 +1,10 @@
+struct Segment{size_t offset,address,bytes;};
+static const Segment kSegments[]={{0,0,18944},{18944,23040,106108},{125056,133248,112},{125168,137456,20064}};
+static const size_t kFileSize=150048,kImageSize=157520;
+static const uint64_t kOffsets[]={17920,17984,18432,18048,18112,18368,18496,18560,18624,18688,18752,18816,18880};
+static const uint32_t kGroupSizes[]={1564,0,0,0,0,6272,5120,6528,12672,12672,6528,12672,12672};
+static const Segment kCopySegments[]={{0,0,1984},{2048,6144,1988},{4040,12232,112}};
+static const size_t kCopyFileSize=5432,kCopyImageSize=12344,kCopyOffset=1856;
+static const uint32_t kCopyGroup=0;
+static const size_t kNormOffset=1920;
+static const uint32_t kNormGroup=2048;
