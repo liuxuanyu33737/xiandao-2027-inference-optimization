@@ -1,0 +1,822 @@
+[
+  {
+    ".fp64_status": "0",
+    ".group_segment_fixed_size": "680",
+    ".kernarg_segment_align": "8",
+    ".kernarg_segment_size": "32",
+    ".language": "OpenCL C",
+    ".language_version": "- 2",
+    ".max_flat_workgroup_size": "256",
+    ".name": "_ZN10fast_edges5firstEPKfS1_S1_PDF16_",
+    ".private_segment_fixed_size": "0",
+    ".sgpr_count": "54",
+    ".sgpr_spill_count": "0",
+    ".symbol": "_ZN10fast_edges5firstEPKfS1_S1_PDF16_.kd",
+    ".vgpr_count": "17",
+    ".vgpr_spill_count": "0",
+    ".wavefront_size": "64",
+    ".args": [
+      {
+        ".actual_access": "read_only",
+        ".address_space": "global",
+        ".offset": "0",
+        ".size": "8",
+        ".value_kind": "global_buffer"
+      },
+      {
+        ".actual_access": "read_only",
+        ".address_space": "global",
+        ".offset": "8",
+        ".size": "8",
+        ".value_kind": "global_buffer"
+      },
+      {
+        ".actual_access": "read_only",
+        ".address_space": "global",
+        ".offset": "16",
+        ".size": "8",
+        ".value_kind": "global_buffer"
+      },
+      {
+        ".actual_access": "write_only",
+        ".address_space": "global",
+        ".offset": "24",
+        ".size": "8",
+        ".value_kind": "global_buffer"
+      }
+    ],
+    "demangled": "fast_edges::first(float const*, float const*, float const*, _Float16*)"
+  },
+  {
+    ".fp64_status": "0",
+    ".group_segment_fixed_size": "0",
+    ".kernarg_segment_align": "8",
+    ".kernarg_segment_size": "48",
+    ".language": "OpenCL C",
+    ".language_version": "- 2",
+    ".max_flat_workgroup_size": "256",
+    ".name": "_ZN10fast_edges4headEPKDF16_PKfS3_PhifPKi",
+    ".private_segment_fixed_size": "0",
+    ".sgpr_count": "100",
+    ".sgpr_spill_count": "107",
+    ".symbol": "_ZN10fast_edges4headEPKDF16_PKfS3_PhifPKi.kd",
+    ".vgpr_count": "50",
+    ".vgpr_spill_count": "0",
+    ".wavefront_size": "64",
+    ".args": [
+      {
+        ".actual_access": "read_only",
+        ".address_space": "global",
+        ".offset": "0",
+        ".size": "8",
+        ".value_kind": "global_buffer"
+      },
+      {
+        ".actual_access": "read_only",
+        ".address_space": "global",
+        ".offset": "8",
+        ".size": "8",
+        ".value_kind": "global_buffer"
+      },
+      {
+        ".actual_access": "read_only",
+        ".address_space": "global",
+        ".offset": "16",
+        ".size": "8",
+        ".value_kind": "global_buffer"
+      },
+      {
+        ".actual_access": "write_only",
+        ".address_space": "global",
+        ".offset": "24",
+        ".size": "8",
+        ".value_kind": "global_buffer"
+      },
+      {
+        ".offset": "32",
+        ".size": "4",
+        ".value_kind": "by_value"
+      },
+      {
+        ".offset": "36",
+        ".size": "4",
+        ".value_kind": "by_value"
+      },
+      {
+        ".address_space": "global",
+        ".offset": "40",
+        ".size": "8",
+        ".value_kind": "global_buffer"
+      }
+    ],
+    "demangled": "fast_edges::head(_Float16 const*, float const*, float const*, unsigned char*, int, float, int const*)"
+  },
+  {
+    ".fp64_status": "0",
+    ".group_segment_fixed_size": "0",
+    ".kernarg_segment_align": "8",
+    ".kernarg_segment_size": "48",
+    ".language": "OpenCL C",
+    ".language_version": "- 2",
+    ".max_flat_workgroup_size": "256",
+    ".name": "_Z15maxpool2_kernelPKDF16_PDF16_llll",
+    ".private_segment_fixed_size": "0",
+    ".sgpr_count": "27",
+    ".sgpr_spill_count": "0",
+    ".symbol": "_Z15maxpool2_kernelPKDF16_PDF16_llll.kd",
+    ".vgpr_count": "11",
+    ".vgpr_spill_count": "0",
+    ".wavefront_size": "64",
+    ".args": [
+      {
+        ".address_space": "global",
+        ".offset": "0",
+        ".size": "8",
+        ".value_kind": "global_buffer"
+      },
+      {
+        ".address_space": "global",
+        ".offset": "8",
+        ".size": "8",
+        ".value_kind": "global_buffer"
+      },
+      {
+        ".offset": "16",
+        ".size": "8",
+        ".value_kind": "by_value"
+      },
+      {
+        ".offset": "24",
+        ".size": "8",
+        ".value_kind": "by_value"
+      },
+      {
+        ".offset": "32",
+        ".size": "8",
+        ".value_kind": "by_value"
+      },
+      {
+        ".offset": "40",
+        ".size": "8",
+        ".value_kind": "by_value"
+      }
+    ],
+    "demangled": "maxpool2_kernel(_Float16 const*, _Float16*, long, long, long, long)"
+  },
+  {
+    ".fp64_status": "0",
+    ".group_segment_fixed_size": "0",
+    ".kernarg_segment_align": "8",
+    ".kernarg_segment_size": "16",
+    ".language": "OpenCL C",
+    ".language_version": "- 2",
+    ".max_flat_workgroup_size": "256",
+    ".name": "_ZN15fault_attention11project_qkvEPKDF16_Pf",
+    ".private_segment_fixed_size": "0",
+    ".sgpr_count": "20",
+    ".sgpr_spill_count": "0",
+    ".symbol": "_ZN15fault_attention11project_qkvEPKDF16_Pf.kd",
+    ".vgpr_count": "15",
+    ".vgpr_spill_count": "0",
+    ".wavefront_size": "64",
+    ".args": [
+      {
+        ".address_space": "global",
+        ".offset": "0",
+        ".size": "8",
+        ".value_kind": "global_buffer"
+      },
+      {
+        ".address_space": "global",
+        ".offset": "8",
+        ".size": "8",
+        ".value_kind": "global_buffer"
+      }
+    ],
+    "demangled": "fault_attention::project_qkv(_Float16 const*, float*)"
+  },
+  {
+    ".fp64_status": "0",
+    ".group_segment_fixed_size": "0",
+    ".kernarg_segment_align": "8",
+    ".kernarg_segment_size": "16",
+    ".language": "OpenCL C",
+    ".language_version": "- 2",
+    ".max_flat_workgroup_size": "256",
+    ".name": "_ZN15fault_attention14add_projectionEPDF16_PKf",
+    ".private_segment_fixed_size": "0",
+    ".sgpr_count": "20",
+    ".sgpr_spill_count": "0",
+    ".symbol": "_ZN15fault_attention14add_projectionEPDF16_PKf.kd",
+    ".vgpr_count": "35",
+    ".vgpr_spill_count": "0",
+    ".wavefront_size": "64",
+    ".args": [
+      {
+        ".address_space": "global",
+        ".offset": "0",
+        ".size": "8",
+        ".value_kind": "global_buffer"
+      },
+      {
+        ".address_space": "global",
+        ".offset": "8",
+        ".size": "8",
+        ".value_kind": "global_buffer"
+      }
+    ],
+    "demangled": "fault_attention::add_projection(_Float16*, float const*)"
+  },
+  {
+    ".fp64_status": "0",
+    ".group_segment_fixed_size": "5248",
+    ".kernarg_segment_align": "8",
+    ".kernarg_segment_size": "16",
+    ".language": "OpenCL C",
+    ".language_version": "- 2",
+    ".max_flat_workgroup_size": "256",
+    ".name": "_ZN15fault_attention9streamingEPKfPf",
+    ".private_segment_fixed_size": "0",
+    ".sgpr_count": "22",
+    ".sgpr_spill_count": "0",
+    ".symbol": "_ZN15fault_attention9streamingEPKfPf.kd",
+    ".vgpr_count": "84",
+    ".vgpr_spill_count": "0",
+    ".wavefront_size": "64",
+    ".args": [
+      {
+        ".address_space": "global",
+        ".offset": "0",
+        ".size": "8",
+        ".value_kind": "global_buffer"
+      },
+      {
+        ".address_space": "global",
+        ".offset": "8",
+        ".size": "8",
+        ".value_kind": "global_buffer"
+      }
+    ],
+    "demangled": "fault_attention::streaming(float const*, float*)"
+  },
+  {
+    ".fp64_status": "0",
+    ".group_segment_fixed_size": "5120",
+    ".kernarg_segment_align": "8",
+    ".kernarg_segment_size": "72",
+    ".language": "OpenCL C",
+    ".language_version": "- 2",
+    ".max_flat_workgroup_size": "256",
+    ".name": "_ZN12speed08_mmac6kernelILi16ELi2ELb0EEEvPKDF16_PKfS4_PDF16_iibS2_iPKi",
+    ".private_segment_fixed_size": "0",
+    ".sgpr_count": "34",
+    ".sgpr_spill_count": "0",
+    ".symbol": "_ZN12speed08_mmac6kernelILi16ELi2ELb0EEEvPKDF16_PKfS4_PDF16_iibS2_iPKi.kd",
+    ".vgpr_count": "28",
+    ".vgpr_spill_count": "0",
+    ".wavefront_size": "64",
+    ".args": [
+      {
+        ".actual_access": "read_only",
+        ".address_space": "global",
+        ".offset": "0",
+        ".size": "8",
+        ".value_kind": "global_buffer"
+      },
+      {
+        ".actual_access": "read_only",
+        ".address_space": "global",
+        ".offset": "8",
+        ".size": "8",
+        ".value_kind": "global_buffer"
+      },
+      {
+        ".actual_access": "read_only",
+        ".address_space": "global",
+        ".offset": "16",
+        ".size": "8",
+        ".value_kind": "global_buffer"
+      },
+      {
+        ".actual_access": "write_only",
+        ".address_space": "global",
+        ".offset": "24",
+        ".size": "8",
+        ".value_kind": "global_buffer"
+      },
+      {
+        ".offset": "32",
+        ".size": "4",
+        ".value_kind": "by_value"
+      },
+      {
+        ".offset": "36",
+        ".size": "4",
+        ".value_kind": "by_value"
+      },
+      {
+        ".offset": "40",
+        ".size": "1",
+        ".value_kind": "by_value"
+      },
+      {
+        ".address_space": "global",
+        ".offset": "48",
+        ".size": "8",
+        ".value_kind": "global_buffer"
+      },
+      {
+        ".offset": "56",
+        ".size": "4",
+        ".value_kind": "by_value"
+      },
+      {
+        ".address_space": "global",
+        ".offset": "64",
+        ".size": "8",
+        ".value_kind": "global_buffer"
+      }
+    ],
+    "demangled": "void speed08_mmac::kernel<16, 2, false>(_Float16 const*, float const*, float const*, _Float16*, int, int, bool, _Float16 const*, int, int const*)"
+  },
+  {
+    ".fp64_status": "0",
+    ".group_segment_fixed_size": "6528",
+    ".kernarg_segment_align": "8",
+    ".kernarg_segment_size": "72",
+    ".language": "OpenCL C",
+    ".language_version": "- 2",
+    ".max_flat_workgroup_size": "256",
+    ".name": "_ZN12speed08_mmac6kernelILi32ELi1ELb0EEEvPKDF16_PKfS4_PDF16_iibS2_iPKi",
+    ".private_segment_fixed_size": "0",
+    ".sgpr_count": "34",
+    ".sgpr_spill_count": "0",
+    ".symbol": "_ZN12speed08_mmac6kernelILi32ELi1ELb0EEEvPKDF16_PKfS4_PDF16_iibS2_iPKi.kd",
+    ".vgpr_count": "48",
+    ".vgpr_spill_count": "0",
+    ".wavefront_size": "64",
+    ".args": [
+      {
+        ".actual_access": "read_only",
+        ".address_space": "global",
+        ".offset": "0",
+        ".size": "8",
+        ".value_kind": "global_buffer"
+      },
+      {
+        ".actual_access": "read_only",
+        ".address_space": "global",
+        ".offset": "8",
+        ".size": "8",
+        ".value_kind": "global_buffer"
+      },
+      {
+        ".actual_access": "read_only",
+        ".address_space": "global",
+        ".offset": "16",
+        ".size": "8",
+        ".value_kind": "global_buffer"
+      },
+      {
+        ".actual_access": "write_only",
+        ".address_space": "global",
+        ".offset": "24",
+        ".size": "8",
+        ".value_kind": "global_buffer"
+      },
+      {
+        ".offset": "32",
+        ".size": "4",
+        ".value_kind": "by_value"
+      },
+      {
+        ".offset": "36",
+        ".size": "4",
+        ".value_kind": "by_value"
+      },
+      {
+        ".offset": "40",
+        ".size": "1",
+        ".value_kind": "by_value"
+      },
+      {
+        ".address_space": "global",
+        ".offset": "48",
+        ".size": "8",
+        ".value_kind": "global_buffer"
+      },
+      {
+        ".offset": "56",
+        ".size": "4",
+        ".value_kind": "by_value"
+      },
+      {
+        ".address_space": "global",
+        ".offset": "64",
+        ".size": "8",
+        ".value_kind": "global_buffer"
+      }
+    ],
+    "demangled": "void speed08_mmac::kernel<32, 1, false>(_Float16 const*, float const*, float const*, _Float16*, int, int, bool, _Float16 const*, int, int const*)"
+  },
+  {
+    ".fp64_status": "0",
+    ".group_segment_fixed_size": "12672",
+    ".kernarg_segment_align": "8",
+    ".kernarg_segment_size": "72",
+    ".language": "OpenCL C",
+    ".language_version": "- 2",
+    ".max_flat_workgroup_size": "256",
+    ".name": "_ZN12speed08_mmac6kernelILi64ELi1ELb0EEEvPKDF16_PKfS4_PDF16_iibS2_iPKi",
+    ".private_segment_fixed_size": "0",
+    ".sgpr_count": "30",
+    ".sgpr_spill_count": "0",
+    ".symbol": "_ZN12speed08_mmac6kernelILi64ELi1ELb0EEEvPKDF16_PKfS4_PDF16_iibS2_iPKi.kd",
+    ".vgpr_count": "61",
+    ".vgpr_spill_count": "0",
+    ".wavefront_size": "64",
+    ".args": [
+      {
+        ".actual_access": "read_only",
+        ".address_space": "global",
+        ".offset": "0",
+        ".size": "8",
+        ".value_kind": "global_buffer"
+      },
+      {
+        ".actual_access": "read_only",
+        ".address_space": "global",
+        ".offset": "8",
+        ".size": "8",
+        ".value_kind": "global_buffer"
+      },
+      {
+        ".actual_access": "read_only",
+        ".address_space": "global",
+        ".offset": "16",
+        ".size": "8",
+        ".value_kind": "global_buffer"
+      },
+      {
+        ".actual_access": "write_only",
+        ".address_space": "global",
+        ".offset": "24",
+        ".size": "8",
+        ".value_kind": "global_buffer"
+      },
+      {
+        ".offset": "32",
+        ".size": "4",
+        ".value_kind": "by_value"
+      },
+      {
+        ".offset": "36",
+        ".size": "4",
+        ".value_kind": "by_value"
+      },
+      {
+        ".offset": "40",
+        ".size": "1",
+        ".value_kind": "by_value"
+      },
+      {
+        ".address_space": "global",
+        ".offset": "48",
+        ".size": "8",
+        ".value_kind": "global_buffer"
+      },
+      {
+        ".offset": "56",
+        ".size": "4",
+        ".value_kind": "by_value"
+      },
+      {
+        ".address_space": "global",
+        ".offset": "64",
+        ".size": "8",
+        ".value_kind": "global_buffer"
+      }
+    ],
+    "demangled": "void speed08_mmac::kernel<64, 1, false>(_Float16 const*, float const*, float const*, _Float16*, int, int, bool, _Float16 const*, int, int const*)"
+  },
+  {
+    ".fp64_status": "0",
+    ".group_segment_fixed_size": "12672",
+    ".kernarg_segment_align": "8",
+    ".kernarg_segment_size": "72",
+    ".language": "OpenCL C",
+    ".language_version": "- 2",
+    ".max_flat_workgroup_size": "256",
+    ".name": "_ZN12speed08_mmac6kernelILi128ELi1ELb0EEEvPKDF16_PKfS4_PDF16_iibS2_iPKi",
+    ".private_segment_fixed_size": "0",
+    ".sgpr_count": "32",
+    ".sgpr_spill_count": "0",
+    ".symbol": "_ZN12speed08_mmac6kernelILi128ELi1ELb0EEEvPKDF16_PKfS4_PDF16_iibS2_iPKi.kd",
+    ".vgpr_count": "51",
+    ".vgpr_spill_count": "0",
+    ".wavefront_size": "64",
+    ".args": [
+      {
+        ".actual_access": "read_only",
+        ".address_space": "global",
+        ".offset": "0",
+        ".size": "8",
+        ".value_kind": "global_buffer"
+      },
+      {
+        ".actual_access": "read_only",
+        ".address_space": "global",
+        ".offset": "8",
+        ".size": "8",
+        ".value_kind": "global_buffer"
+      },
+      {
+        ".actual_access": "read_only",
+        ".address_space": "global",
+        ".offset": "16",
+        ".size": "8",
+        ".value_kind": "global_buffer"
+      },
+      {
+        ".actual_access": "write_only",
+        ".address_space": "global",
+        ".offset": "24",
+        ".size": "8",
+        ".value_kind": "global_buffer"
+      },
+      {
+        ".offset": "32",
+        ".size": "4",
+        ".value_kind": "by_value"
+      },
+      {
+        ".offset": "36",
+        ".size": "4",
+        ".value_kind": "by_value"
+      },
+      {
+        ".offset": "40",
+        ".size": "1",
+        ".value_kind": "by_value"
+      },
+      {
+        ".address_space": "global",
+        ".offset": "48",
+        ".size": "8",
+        ".value_kind": "global_buffer"
+      },
+      {
+        ".offset": "56",
+        ".size": "4",
+        ".value_kind": "by_value"
+      },
+      {
+        ".address_space": "global",
+        ".offset": "64",
+        ".size": "8",
+        ".value_kind": "global_buffer"
+      }
+    ],
+    "demangled": "void speed08_mmac::kernel<128, 1, false>(_Float16 const*, float const*, float const*, _Float16*, int, int, bool, _Float16 const*, int, int const*)"
+  },
+  {
+    ".fp64_status": "0",
+    ".group_segment_fixed_size": "6528",
+    ".kernarg_segment_align": "8",
+    ".kernarg_segment_size": "72",
+    ".language": "OpenCL C",
+    ".language_version": "- 2",
+    ".max_flat_workgroup_size": "256",
+    ".name": "_ZN12speed08_mmac6kernelILi32ELi1ELb1EEEvPKDF16_PKfS4_PDF16_iibS2_iPKi",
+    ".private_segment_fixed_size": "0",
+    ".sgpr_count": "43",
+    ".sgpr_spill_count": "0",
+    ".symbol": "_ZN12speed08_mmac6kernelILi32ELi1ELb1EEEvPKDF16_PKfS4_PDF16_iibS2_iPKi.kd",
+    ".vgpr_count": "48",
+    ".vgpr_spill_count": "0",
+    ".wavefront_size": "64",
+    ".args": [
+      {
+        ".actual_access": "read_only",
+        ".address_space": "global",
+        ".offset": "0",
+        ".size": "8",
+        ".value_kind": "global_buffer"
+      },
+      {
+        ".actual_access": "read_only",
+        ".address_space": "global",
+        ".offset": "8",
+        ".size": "8",
+        ".value_kind": "global_buffer"
+      },
+      {
+        ".actual_access": "read_only",
+        ".address_space": "global",
+        ".offset": "16",
+        ".size": "8",
+        ".value_kind": "global_buffer"
+      },
+      {
+        ".actual_access": "write_only",
+        ".address_space": "global",
+        ".offset": "24",
+        ".size": "8",
+        ".value_kind": "global_buffer"
+      },
+      {
+        ".offset": "32",
+        ".size": "4",
+        ".value_kind": "by_value"
+      },
+      {
+        ".offset": "36",
+        ".size": "4",
+        ".value_kind": "by_value"
+      },
+      {
+        ".offset": "40",
+        ".size": "1",
+        ".value_kind": "by_value"
+      },
+      {
+        ".address_space": "global",
+        ".offset": "48",
+        ".size": "8",
+        ".value_kind": "global_buffer"
+      },
+      {
+        ".offset": "56",
+        ".size": "4",
+        ".value_kind": "by_value"
+      },
+      {
+        ".address_space": "global",
+        ".offset": "64",
+        ".size": "8",
+        ".value_kind": "global_buffer"
+      }
+    ],
+    "demangled": "void speed08_mmac::kernel<32, 1, true>(_Float16 const*, float const*, float const*, _Float16*, int, int, bool, _Float16 const*, int, int const*)"
+  },
+  {
+    ".fp64_status": "0",
+    ".group_segment_fixed_size": "12672",
+    ".kernarg_segment_align": "8",
+    ".kernarg_segment_size": "72",
+    ".language": "OpenCL C",
+    ".language_version": "- 2",
+    ".max_flat_workgroup_size": "256",
+    ".name": "_ZN12speed08_mmac6kernelILi64ELi1ELb1EEEvPKDF16_PKfS4_PDF16_iibS2_iPKi",
+    ".private_segment_fixed_size": "0",
+    ".sgpr_count": "39",
+    ".sgpr_spill_count": "0",
+    ".symbol": "_ZN12speed08_mmac6kernelILi64ELi1ELb1EEEvPKDF16_PKfS4_PDF16_iibS2_iPKi.kd",
+    ".vgpr_count": "57",
+    ".vgpr_spill_count": "0",
+    ".wavefront_size": "64",
+    ".args": [
+      {
+        ".actual_access": "read_only",
+        ".address_space": "global",
+        ".offset": "0",
+        ".size": "8",
+        ".value_kind": "global_buffer"
+      },
+      {
+        ".actual_access": "read_only",
+        ".address_space": "global",
+        ".offset": "8",
+        ".size": "8",
+        ".value_kind": "global_buffer"
+      },
+      {
+        ".actual_access": "read_only",
+        ".address_space": "global",
+        ".offset": "16",
+        ".size": "8",
+        ".value_kind": "global_buffer"
+      },
+      {
+        ".actual_access": "write_only",
+        ".address_space": "global",
+        ".offset": "24",
+        ".size": "8",
+        ".value_kind": "global_buffer"
+      },
+      {
+        ".offset": "32",
+        ".size": "4",
+        ".value_kind": "by_value"
+      },
+      {
+        ".offset": "36",
+        ".size": "4",
+        ".value_kind": "by_value"
+      },
+      {
+        ".offset": "40",
+        ".size": "1",
+        ".value_kind": "by_value"
+      },
+      {
+        ".address_space": "global",
+        ".offset": "48",
+        ".size": "8",
+        ".value_kind": "global_buffer"
+      },
+      {
+        ".offset": "56",
+        ".size": "4",
+        ".value_kind": "by_value"
+      },
+      {
+        ".address_space": "global",
+        ".offset": "64",
+        ".size": "8",
+        ".value_kind": "global_buffer"
+      }
+    ],
+    "demangled": "void speed08_mmac::kernel<64, 1, true>(_Float16 const*, float const*, float const*, _Float16*, int, int, bool, _Float16 const*, int, int const*)"
+  },
+  {
+    ".fp64_status": "0",
+    ".group_segment_fixed_size": "12672",
+    ".kernarg_segment_align": "8",
+    ".kernarg_segment_size": "72",
+    ".language": "OpenCL C",
+    ".language_version": "- 2",
+    ".max_flat_workgroup_size": "256",
+    ".name": "_ZN12speed08_mmac6kernelILi128ELi1ELb1EEEvPKDF16_PKfS4_PDF16_iibS2_iPKi",
+    ".private_segment_fixed_size": "0",
+    ".sgpr_count": "41",
+    ".sgpr_spill_count": "0",
+    ".symbol": "_ZN12speed08_mmac6kernelILi128ELi1ELb1EEEvPKDF16_PKfS4_PDF16_iibS2_iPKi.kd",
+    ".vgpr_count": "49",
+    ".vgpr_spill_count": "0",
+    ".wavefront_size": "64",
+    ".args": [
+      {
+        ".actual_access": "read_only",
+        ".address_space": "global",
+        ".offset": "0",
+        ".size": "8",
+        ".value_kind": "global_buffer"
+      },
+      {
+        ".actual_access": "read_only",
+        ".address_space": "global",
+        ".offset": "8",
+        ".size": "8",
+        ".value_kind": "global_buffer"
+      },
+      {
+        ".actual_access": "read_only",
+        ".address_space": "global",
+        ".offset": "16",
+        ".size": "8",
+        ".value_kind": "global_buffer"
+      },
+      {
+        ".actual_access": "write_only",
+        ".address_space": "global",
+        ".offset": "24",
+        ".size": "8",
+        ".value_kind": "global_buffer"
+      },
+      {
+        ".offset": "32",
+        ".size": "4",
+        ".value_kind": "by_value"
+      },
+      {
+        ".offset": "36",
+        ".size": "4",
+        ".value_kind": "by_value"
+      },
+      {
+        ".offset": "40",
+        ".size": "1",
+        ".value_kind": "by_value"
+      },
+      {
+        ".address_space": "global",
+        ".offset": "48",
+        ".size": "8",
+        ".value_kind": "global_buffer"
+      },
+      {
+        ".offset": "56",
+        ".size": "4",
+        ".value_kind": "by_value"
+      },
+      {
+        ".address_space": "global",
+        ".offset": "64",
+        ".size": "8",
+        ".value_kind": "global_buffer"
+      }
+    ],
+    "demangled": "void speed08_mmac::kernel<128, 1, true>(_Float16 const*, float const*, float const*, _Float16*, int, int, bool, _Float16 const*, int, int const*)"
+  }
+]
