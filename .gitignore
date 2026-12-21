@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+.DS_Store
+Thumbs.db
+# Local data and teammate-only inputs are deliberately not in this repository.

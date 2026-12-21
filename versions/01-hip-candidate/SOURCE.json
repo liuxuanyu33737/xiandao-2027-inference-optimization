@@ -1,0 +1,48 @@
+{
+  "stage": 1,
+  "slug": "hip-candidate",
+  "tag": "stage/01-hip-candidate",
+  "title": "hip-candidate",
+  "source_archive": "hip-candidate.zip",
+  "source_archive_sha256": "297ad1c2ab9dd999294f7ad1d8366794e462d28469ec0b027924370d2770d59e",
+  "source_archive_bytes": 1821667,
+  "source_archive_entries": 9,
+  "included_files": [
+    "requirements.txt",
+    "submission/csrc/build.sh",
+    "submission/csrc/conv2d.hip",
+    "submission/data.py",
+    "submission/main.py",
+    "submission/model.py",
+    "submission/ops.py"
+  ],
+  "excluded_files": [
+    {
+      "path": "submission/csrc/libconv2d.so",
+      "reason": "compiled artifact or model weight (source-only archive)"
+    },
+    {
+      "path": "submission/weights/model.pt",
+      "reason": "compiled artifact or model weight (source-only archive)"
+    }
+  ],
+  "verification": {
+    "source": "repro/early_chain/early_chain_results.json",
+    "build_ok": true,
+    "variants": [
+      "orig",
+      "src"
+    ],
+    "mask_equal": true,
+    "public400_mean6_ms": {
+      "original": 6040.072797499609,
+      "source": 6474.331544667014
+    },
+    "note": "batch 32; all conv through HIP; torch host"
+  },
+  "history_400_or_recorded_ms": "4,380",
+  "reproduced_original_ms": "6,040.1",
+  "reproduced_source_ms": "6,474.3",
+  "dice_320": "0.434674",
+  "dice_split": "旧公开 1280/320"
+}
