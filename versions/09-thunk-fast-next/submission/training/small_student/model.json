@@ -1,0 +1,70 @@
+{
+  "ci": [
+    1,
+    16,
+    16,
+    32,
+    32,
+    32,
+    32,
+    64,
+    96,
+    32,
+    64,
+    32,
+    48,
+    16,
+    16
+  ],
+  "co": [
+    16,
+    16,
+    32,
+    32,
+    32,
+    32,
+    64,
+    64,
+    32,
+    32,
+    32,
+    32,
+    16,
+    16,
+    1
+  ],
+  "parameters": 168434,
+  "weight_bytes": 656772,
+  "arena_mib": 350.0,
+  "widths": [
+    16,
+    32,
+    32,
+    64
+  ],
+  "name": "small17_kd_strong",
+  "torch_metrics": {
+    "cal": {
+      "dice": 0.6563869088874335,
+      "tp": 51614,
+      "fp": 24203,
+      "fn": 29836
+    },
+    "audit": {
+      "dice": 0.6653149186633915,
+      "tp": 57422,
+      "fp": 28805,
+      "fn": 28967
+    },
+    "all320": {
+      "dice": 0.6610586177523546,
+      "tp": 109036,
+      "fp": 53008,
+      "fn": 58803
+    }
+  },
+  "checkpoint": "[REMOTE_WORK_ROOT]/outputs/slurm-1210514/small-train/small17_kd_strong.pt",
+  "submission": "[REMOTE_WORK_ROOT]/outputs/slurm-1210514/small-export/small17_kd_strong/submission",
+  "epoch": 40,
+  "threshold_shift": -0.4
+}

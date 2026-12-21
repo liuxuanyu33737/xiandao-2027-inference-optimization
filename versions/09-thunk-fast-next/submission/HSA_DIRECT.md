@@ -1,0 +1,8 @@
+Application-specific HSA inference (gfx936 / DTK25.04.2).
+The platform's HIP, HSA, compiler libraries and drivers are not copied or modified. The application calls the existing HSA API directly; it is not a replacement libamdhip64/libhsa runtime.
+main(input_path,output_path,device) and relative paths are unchanged. A single scheduler-visible GPU agent is required and checked. Original packed weights and original device machine code are preserved. Only the fixed host dispatch plan changed.
+Each measured process prepares official input, initializes HSA, creates a queue, loads the code object, allocates, uploads, executes every layer, writes the full uint8 result, releases resources, shuts down HSA and exits normally. No daemon, cross-run features/answers or warm context.
+Build CPU host/helper using provided compiler modules, then: bash csrc/build_native_all.sh.
+The supplied lib/model.hsaco is extracted byte-for-byte from the included original lib/libinput_overlap.so; both are our own model artifacts. Original HIP kernel source remains in csrc/. To rebuild the GPU artifact from source: bash csrc/build.sh gfx936; bash csrc/native/extract_gpu.sh; bash csrc/native/build.sh. Extraction regenerates manifest and checks argument offsets/sizes at build time, with standard-library Python only. The provided precompiled HSACO is the verified artifact. Metadata regeneration does not require PyYAML.
+Legacy model/host .so files are retained to permit reproduction/extraction; the new main does not load them. Run maps must show no HIP/COMGR under the new path.
+Direct output writing retains the previous candidate's behavior: close file and remove incomplete output on failure, without atomic replacement of an older output.
