@@ -1,0 +1,20 @@
+{
+  "name": "cw",
+  "parameters": 169010,
+  "batch": 96,
+  "epoch": 10,
+  "training_seed": 19123,
+  "threshold_probability": 0.4077931913638798,
+  "threshold_logit_float32": -0.3730957508087158,
+  "comparison": ">",
+  "input": "NHW float32",
+  "output": "NHW uint8",
+  "sha256_model": "0b92199cd6d5a752e327c79eb3231d9957b4f4b3dacfeb2881daeb32159e7b72",
+  "kernel_shape": [
+    15,
+    3
+  ],
+  "host": "w16c16_scope",
+  "first_batch": 96,
+  "gpu": "widepool"
+}
