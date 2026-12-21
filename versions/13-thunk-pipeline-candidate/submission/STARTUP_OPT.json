@@ -1,0 +1,16 @@
+{
+  "base_archive": "thunk-tail-candidate.zip",
+  "base_sha256": "550e875fac70b781f3c48a79651298342c756ec1e51366c84091bc1077be73ed",
+  "probability_threshold": 0.47,
+  "logit_threshold_float32": -0.1201443150639534,
+  "weights_unchanged": true,
+  "gpu_code_unchanged": true,
+  "expected_validation_dice": 0.6611321981452105,
+  "static_own_cpu_preparation": true,
+  "prefetch_fixed_code_files": true,
+  "overlap_gpu_normalization_with_input_unregistration": true,
+  "ready_dependent_scheduling_only": true,
+  "batch_size": 100,
+  "cpu_allocation": 4,
+  "gpu_allocation": 1
+}

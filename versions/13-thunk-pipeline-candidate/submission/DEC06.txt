@@ -1,0 +1,1 @@
+168434 parameter U-Net; official-data trained checkpoint retained from small17. New LDS four-channel vector layout, registered CPU normalization buffer, native CPython stable-ABI entry. Rebuild GPU then HSA host, finally csrc/build_dec_entry.sh. GCC12.2 and DTK25.04.2 required. The entry uses Py_BuildValue to return None with runtime-correct ownership.

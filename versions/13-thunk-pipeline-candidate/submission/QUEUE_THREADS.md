@@ -1,0 +1,2 @@
+Only cap our own queue-buffer page-touch helper at three participants instead of four. The main thread participates, with at most two helper threads, all within the allocated CPU set. No new concurrent GPU preparation or CPU-affinity changes.
+This leaves the fourth allocated CPU available for existing input/weight preparation. It does not reduce the Slurm CPU allocation. GPU computation, batch100, threshold0.47, input/output format and complete cleanup are unchanged. Rebuild with bash csrc/build_thunk.sh and bash csrc/build_reference.sh.

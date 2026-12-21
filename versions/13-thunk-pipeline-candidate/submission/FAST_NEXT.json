@@ -1,0 +1,13 @@
+{
+  "batch_size": 100,
+  "cpu_allocation": 4,
+  "io_threads": 8,
+  "feature_precision": "fp16",
+  "accumulation": "fp32",
+  "input_readonly": true,
+  "original_weight_sha256": "0e2889ae09527067751931fc87941f7fe2624c4b800d85e385a32f090a1b0df9",
+  "original_validation_dice": 0.6610382720727548,
+  "expected_validation_dice": 0.6611321981452105,
+  "probability_threshold": 0.47,
+  "logit_threshold_float32": -0.1201443150639534
+}

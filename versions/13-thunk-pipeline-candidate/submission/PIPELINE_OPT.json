@@ -1,0 +1,16 @@
+{
+  "base_archive": "thunk-startup-candidate.zip",
+  "base_sha256": "fe6fea9bfd69c1f96e72a7955395431f13f5f2e1162f1033a86534d378ea76a9",
+  "source_record": "pipeline-order-1400057.json",
+  "source_method": "serial3",
+  "probability_threshold": 0.47,
+  "logit_threshold_float32": -0.1201443150639534,
+  "weights_unchanged": true,
+  "gpu_code_unchanged": true,
+  "expected_validation_dice": 0.6611321981452105,
+  "batch_size": 100,
+  "queue_prefault_participants": 3,
+  "cpu_allocation": 4,
+  "gpu_allocation": 1,
+  "change": "Only cap our own queue-buffer page-touch helper at three participants instead of four. The main thread participates, with at most two helper threads, all within the allocated CPU set. No new concurrent GPU preparation or CPU-affinity changes."
+}
