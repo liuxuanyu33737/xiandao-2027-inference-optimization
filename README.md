@@ -39,6 +39,8 @@
 
 版本目录在 [`versions/`](versions/)，每个目录有 `VERSION.md`（这一步做了什么、速度、精度）和 `SOURCE.json`（归档哈希、包含/排除清单、验证来源）。Git 标签为 `stage/01-hip-candidate` 到 `stage/17-sprint13b-cw-1414380`，最终提交内容标签为 `v1.0.0`。完整表格见 [VERSIONS.md](VERSIONS.md)。
 
+每轮复现也有独立分支 `round/01-hip-candidate` 到 `round/17-sprint13b-cw-1414380`：`round/01`–`round/16` 指向对应 `stage/*` 历史快照，`round/17-sprint13b-cw-1414380` 指向最终 `main`。切换分支后，01–16 轮的源码在 `versions/<round>/submission/`；17 轮分支即最终 `main`，含根目录 `submission/`、文档和复现证据。例如：`git switch round/08-thunk-fast-small`。
+
 | 范围 | 主要变化 | 400 张历史速度示例 |
 |---|---|---:|
 | 01–02 | 官方 baseline 的卷积改预编译 HIP，再改成纯原生 HIP U-Net | 4.38 s → 1.04 s |

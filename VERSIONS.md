@@ -35,10 +35,11 @@
 | 17 | [17-sprint13b-cw-1414380](versions/17-sprint13b-cw-1414380/)<br><code>stage/17-sprint13b-cw-1414380</code> | w16c16_scope：首层分块宽 16、同时 16 通道；连续算子用设备范围内存同步；cw 继续训练学生。 | 47.395 | 46.44 | 43.73 | 0.707212 |
 
 
-## 标签与提交
+## 分支、标签与提交
 
 - 第 01 个版本为第一个提交，随后每个版本一个提交和 `stage/NN-<slug>` 标签；最后一个提交加入最终包、文档、脚本和结果，并打 `v1.0.0`。
 - 17 个 `stage/*` 标签指向各自版本的源码；`v1.0.0` 指向当前完整仓库内容。
+- 同时提供 17 个轮次分支 `round/01-hip-candidate` … `round/17-sprint13b-cw-1414380`：`round/01`–`round/16` 指向对应 `stage/*` 快照，`round/17-sprint13b-cw-1414380` 指向最终 `main`（含根目录 `submission/`、文档和复现证据）；`main` 仍是默认分支。
 - 具体构建说明见各 `versions/*/VERSION.md`、`SOURCE.json` 和 [`docs/inference-optimization-report.md`](docs/inference-optimization-report.md)。
 
 
